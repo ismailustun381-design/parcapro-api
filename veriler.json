@@ -9796,5 +9796,162 @@
     ],
     "kaynak_satir": "Renault Laguna II 1.6 16V (2001-2007) WMI: VF1 Kasa: BG0",
     "v6_maks_oem": true
+  },
+  {
+    "id": "renault-laguna-iii-1-5-dci",
+    "marka": "Renault",
+    "model": "Laguna III 1.5 dCi",
+    "yil_baslangic": 2007,
+    "yil_bitis": 2015,
+    "vin_wmi": "VF1",
+    "vin_kasa_kodu": "BT0",
+    "parcalar": [
+      {
+        "kategori": "Yağ",
+        "parca_adi": "5W-30 DPF Uyumlu Partiküllü Motor Yağı (5L) (Elf / Castrol)",
+        "oem_kodu": "5W-30 ACEA C3",
+        "orijinal_marka": "Elf / Castrol",
+        "orijinal_fiyat": 1450,
+        "muadil_marka": "Motul / Liqui Moly",
+        "muadil_fiyat": 1150,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Yağ Filtresi",
+        "parca_adi": "Orijinal Tip Yağ Filtresi (Mais Orijinal)",
+        "oem_kodu": "20072015",
+        "orijinal_marka": "Mais Orijinal",
+        "orijinal_fiyat": 430,
+        "muadil_marka": "Mann Filter",
+        "muadil_fiyat": 260,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Hava Filtresi",
+        "parca_adi": "Motor Hava Filtresi (Mais Orijinal)",
+        "oem_kodu": "20082015",
+        "orijinal_marka": "Mais Orijinal",
+        "orijinal_fiyat": 670,
+        "muadil_marka": "Mann / Filtron",
+        "muadil_fiyat": 390,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Fren Balatası",
+        "parca_adi": "Ön Fren Balata Takımı (Mais Orijinal)",
+        "oem_kodu": "410605055R",
+        "orijinal_marka": "Mais Orijinal",
+        "orijinal_fiyat": 24430,
+        "muadil_marka": "TRW / Ferodo",
+        "muadil_fiyat": 16610,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Fren Diski",
+        "parca_adi": "Ön Fren Diski Takımı (Mais Orijinal)",
+        "oem_kodu": "20082015",
+        "orijinal_marka": "Mais Orijinal",
+        "orijinal_fiyat": 3300,
+        "muadil_marka": "Brembo / Bosch",
+        "muadil_fiyat": 2090,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Triger Seti",
+        "parca_adi": "Triger Kayış / Zincir Seti (Mais Orijinal)",
+        "oem_kodu": "7701477028",
+        "orijinal_marka": "Mais Orijinal",
+        "orijinal_fiyat": 4500,
+        "muadil_marka": "INA / Gates",
+        "muadil_fiyat": 2890,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Devirdaim",
+        "parca_adi": "Devirdaim Su Pompası (Mais Orijinal)",
+        "oem_kodu": "A2C20000754",
+        "orijinal_marka": "Mais Orijinal",
+        "orijinal_fiyat": 1950,
+        "muadil_marka": "Graf / Valeo",
+        "muadil_fiyat": 1200,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Debriyaj Seti",
+        "parca_adi": "Debriyaj Baskı Balata Seti (Mais Orijinal)",
+        "oem_kodu": "302057505R",
+        "orijinal_marka": "Mais Orijinal",
+        "orijinal_fiyat": 6700,
+        "muadil_marka": "LuK / Valeo",
+        "muadil_fiyat": 4340,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Manuel",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Volant (Otomatik)",
+        "parca_adi": "Otomatik Şanzıman Volantı (Mais Orijinal)",
+        "oem_kodu": "123003948R",
+        "orijinal_marka": "Mais Orijinal",
+        "orijinal_fiyat": 2050,
+        "muadil_marka": "LuK / Sachs",
+        "muadil_fiyat": 1390,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Otomatik",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Enjektör",
+        "parca_adi": "Enjektör (Mais Orijinal)",
+        "oem_kodu": "166009445R",
+        "orijinal_marka": "Mais Orijinal",
+        "orijinal_fiyat": 5150,
+        "muadil_marka": "Bosch / Delphi",
+        "muadil_fiyat": 3370,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Motor Takozu",
+        "parca_adi": "Sağ / Üst Motor Takozu (Mais Orijinal)",
+        "oem_kodu": "20082015",
+        "orijinal_marka": "Mais Orijinal",
+        "orijinal_fiyat": 2600,
+        "muadil_marka": "Hutchinson / Corteco",
+        "muadil_fiyat": 1540,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Şanzıman Takozu",
+        "parca_adi": "Alt / Sol Şanzıman Takozu (Mais Orijinal)",
+        "oem_kodu": "75700117",
+        "orijinal_marka": "Mais Orijinal",
+        "orijinal_fiyat": 5440,
+        "muadil_marka": "Lemförder / Swag",
+        "muadil_fiyat": 3700,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      }
+    ],
+    "kaynak_satir": "Renault Laguna III 1.5 dCi (2007-2015) WMI: VF1 Kasa: BT0",
+    "v6_maks_oem": true
   }
 ]
