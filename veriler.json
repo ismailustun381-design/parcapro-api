@@ -6121,5 +6121,162 @@
     ],
     "kaynak_satir": "Peugeot 2008 1.5 BlueHDi (2020-2025) - VIN WMI: VR3, Kasa: USH",
     "v6_maks_oem": true
+  },
+  {
+    "id": "peugeot-3008-1-5-bluehdi",
+    "marka": "Peugeot",
+    "model": "3008 1.5 BlueHDi",
+    "yil_baslangic": 2018,
+    "yil_bitis": 2024,
+    "vin_wmi": "VF3",
+    "vin_kasa_kodu": "M4",
+    "parcalar": [
+      {
+        "kategori": "Yağ",
+        "parca_adi": "5W-30 DPF Uyumlu Partiküllü Motor Yağı (5L) (Castrol / Mobil 1)",
+        "oem_kodu": "5W-30 ACEA C3",
+        "orijinal_marka": "Castrol / Mobil 1",
+        "orijinal_fiyat": 1450,
+        "muadil_marka": "Motul / Liqui Moly",
+        "muadil_fiyat": 1150,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Yağ Filtresi",
+        "parca_adi": "Orijinal Tip Yağ Filtresi (PSA Orijinal)",
+        "oem_kodu": "1624797780",
+        "orijinal_marka": "PSA Orijinal",
+        "orijinal_fiyat": 480,
+        "muadil_marka": "Mann Filter",
+        "muadil_fiyat": 290,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Hava Filtresi",
+        "parca_adi": "Motor Hava Filtresi (PSA Orijinal)",
+        "oem_kodu": "2665119",
+        "orijinal_marka": "PSA Orijinal",
+        "orijinal_fiyat": 520,
+        "muadil_marka": "Mann / Filtron",
+        "muadil_fiyat": 300,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Fren Balatası",
+        "parca_adi": "Ön Fren Balata Takımı (PSA Orijinal)",
+        "oem_kodu": "1695249780",
+        "orijinal_marka": "PSA Orijinal",
+        "orijinal_fiyat": 6360,
+        "muadil_marka": "TRW / Ferodo",
+        "muadil_fiyat": 4330,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Fren Diski",
+        "parca_adi": "Ön Fren Diski Takımı (PSA Orijinal)",
+        "oem_kodu": "1687772080",
+        "orijinal_marka": "PSA Orijinal",
+        "orijinal_fiyat": 3450,
+        "muadil_marka": "Brembo / Bosch",
+        "muadil_fiyat": 2180,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Triger Seti",
+        "parca_adi": "Triger Kayış / Zincir Seti (PSA Orijinal)",
+        "oem_kodu": "1699666580",
+        "orijinal_marka": "PSA Orijinal",
+        "orijinal_fiyat": 4700,
+        "muadil_marka": "INA / Gates",
+        "muadil_fiyat": 3010,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Devirdaim",
+        "parca_adi": "Devirdaim Su Pompası (PSA Orijinal)",
+        "oem_kodu": "1628941780",
+        "orijinal_marka": "PSA Orijinal",
+        "orijinal_fiyat": 1620,
+        "muadil_marka": "Graf / Valeo",
+        "muadil_fiyat": 1100,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Debriyaj Seti",
+        "parca_adi": "Debriyaj Baskı Balata Seti (PSA Orijinal)",
+        "oem_kodu": "PEUGEOT3008",
+        "orijinal_marka": "PSA Orijinal",
+        "orijinal_fiyat": 8500,
+        "muadil_marka": "LuK / Valeo",
+        "muadil_fiyat": 5780,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Manuel",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Volant (Otomatik)",
+        "parca_adi": "Otomatik Şanzıman Volantı (PSA Orijinal)",
+        "oem_kodu": "Sorgulanacak",
+        "orijinal_marka": "PSA Orijinal",
+        "orijinal_fiyat": 11600,
+        "muadil_marka": "LuK / Sachs",
+        "muadil_fiyat": 7860,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Otomatik",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Enjektör",
+        "parca_adi": "Enjektör (PSA Orijinal)",
+        "oem_kodu": "9828959880",
+        "orijinal_marka": "PSA Orijinal",
+        "orijinal_fiyat": 12250,
+        "muadil_marka": "Bosch / Delphi",
+        "muadil_fiyat": 8330,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Motor Takozu",
+        "parca_adi": "Sağ / Üst Motor Takozu (PSA Orijinal)",
+        "oem_kodu": "1622804880",
+        "orijinal_marka": "PSA Orijinal",
+        "orijinal_fiyat": 2450,
+        "muadil_marka": "Hutchinson / Corteco",
+        "muadil_fiyat": 1450,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Şanzıman Takozu",
+        "parca_adi": "Alt / Sol Şanzıman Takozu (PSA Orijinal)",
+        "oem_kodu": "9811786680",
+        "orijinal_marka": "PSA Orijinal",
+        "orijinal_fiyat": 1950,
+        "muadil_marka": "Lemförder / Swag",
+        "muadil_fiyat": 1110,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      }
+    ],
+    "kaynak_satir": "Peugeot 3008 1.5 BlueHDi (2018-2024) - VIN WMI: VF3, Kasa: M4",
+    "v6_maks_oem": true
   }
 ]
