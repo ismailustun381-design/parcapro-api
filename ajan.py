@@ -46,13 +46,19 @@ def arac_bilgisi_ayikla(satir):
   }
 
 
-def webde_ara(sorgu):
+def webde_ara_ve_oem_bul(sorgu):
   try:
     with DDGS() as ddgs:
-      sonuclar = list(ddgs.text(sorgu, region="tr-tr", max_results=5))
-      return "\n".join(
-          [f"- {s.get('title','')}: {s.get('body','')}" for s in sonuclar]
+      sonuclar = list(ddgs.text(sorgu, region="tr-tr", max_results=4))
+      metin = "\n".join(
+          [f"- {s.get('title', '')}: {s.get('body', '')}" for s in sonuclar]
       )
+      # Otomotiv OEM kodlarını (en az 1 rakam içeren 8-13 haneli alfanümerik kodlar) yakala
+      aday_kodlar = re.findall(r"\b(?=[A-Z0-9\-]*\d)[A-Z0-9\-]{8,13}\b", metin.upper())
+      temiz_kodlar = [k for k in aday_kodlar if not k.isdigit() or len(k) in (8, 9, 10)]
+      benzersiz_kodlar = list(dict.fromkeys(temiz_kodlar))[:4]
+      kod_ipucu = f" [Bulunan Olası OEM Kodları: {', '.join(benzersiz_kodlar)}]" if benzersiz_kodlar else ""
+      return metin[:450] + kod_ipucu
   except Exception:
     return ""
 
@@ -65,26 +71,30 @@ def ai_ile_gercek_veri_uret(arac_tanimi, bugun):
   )
   yakit_parcasi = "Enjektör" if temel["dizel_mi"] else "Buji Takımı"
 
-  web_oem = webde_ara(
-      f"{arac_adi} yağ filtresi hava filtresi balata triger devirdaim debriyaj"
-      f" {yakit_parcasi} motor takozu OEM kodu"
-  )
-  web_fiyat = webde_ara(
-      f"{arac_adi} bakım seti fren diski triger seti {yakit_parcasi} fiyatı TL"
-  )
-  time.sleep(1)
+  # 3b modelinin boğulmaması için parça gruplarına özel odaklanmış aramalar
+  arama_bakim = webde_ara_ve_oem_bul(f"{arac_adi} yağ filtresi hava filtresi OEM kodu")
+  time.sleep(0.5)
+  arama_fren = webde_ara_ve_oem_bul(f"{arac_adi} ön fren balatası ön fren diski OEM kodu")
+  time.sleep(0.5)
+  arama_motor = webde_ara_ve_oem_bul(f"{arac_adi} triger seti devirdaim {yakit_parcasi} OEM kodu")
+  time.sleep(0.5)
+  arama_aktarma = webde_ara_ve_oem_bul(f"{arac_adi} debriyaj seti motor takozu şanzıman takozu OEM kodu")
+  time.sleep(0.5)
 
-  prompt = f"""Sen Türkiye otomotiv yedek parça kataloğu uzmanısın. Tablo başlığı, --- çizgisi veya link YAZMA.
+  prompt = f"""Sen Türkiye otomotiv yedek parça kataloğu uzmanısın. Tablo başlığı veya --- çizgisi YAZMA.
 Araç: {arac_adi} (Yakıt: {"Dizel" if temel["dizel_mi"] else "Benzin/Hibrit"})
 
-Güncel Türkiye web arama verileri:
-{web_oem}
-{web_fiyat}
+Web Arama Sonuçları ve Bulunan OEM İpuçları:
+[Bakım]: {arama_bakim}
+[Fren]: {arama_fren}
+[Motor]: {arama_motor}
+[Aktarma]: {arama_aktarma}
 
-Bu araç için SADECE aşağıdaki 12 satırı, her satırda aralara | koyarak yaz (başka hiçbir kelime yazma):
-SatırNumarası | Parça Açıklaması (Yağ için viskoziteyi mutlaka yaz örn: 5W-30 Tam Sentetik Motor Yağı 4L) | Gerçek OEM Kodu | Orijinal Üretici Markası (Örn: Mais, Opar, VW Orijinal, FoMoCo, GM, Toyota Orijinal, Hyundai Mobis, PSA Orijinal, Honda Orijinal ve yağ için Elf/Selenia/Castrol/Motorcraft/Dexos2) | Orijinal Fiyat (Sadece Rakam) | Muadil Marka | Muadil Fiyat (Sadece Rakam) | Şanzıman Uyumu (Tümü veya Manuel veya Otomatik)
+Kurallar:
+1. "Gerçek OEM Kodu" sütununa yukarıdaki arama sonuçlarında geçen gerçek OEM kodunu yaz (Örn: 152085758R, 7701071133, 410608481R). Asla "OEM-8841" veya "..." yazma. Bulamazsan "Sorgulanacak" yaz.
+2. SADECE aşağıdaki 12 satırı aralarına | koyarak yaz:
+SatırNo | Parça Açıklaması | Gerçek OEM Kodu | Orijinal Üretici | Orijinal Fiyat | Muadil Marka | Muadil Fiyat | Şanzıman Uyumu
 
-Sıralama birebir şu 12 satır olsun:
 1 | Motor Yağı (araca uygun viskozite 5W-30 / 0W-20 / 5W-40 belirterek) | ... | ... | ... | ... | ... | Tümü
 2 | Yağ Filtresi | ... | ... | ... | ... | ... | Tümü
 3 | Hava Filtresi | ... | ... | ... | ... | ... | Tümü
@@ -137,7 +147,13 @@ Sıralama birebir şu 12 satır olsun:
         muad_f = int(re.sub(r"[^\d]", "", sutunlar[6]) or 950)
       except Exception:
         orij_f, muad_f = 1500, 950
-      oem = re.sub(r"[^A-Za-z0-9\-]", "", sutunlar[2]) or "OEM-8841"
+
+      ham_oem = re.sub(r"[^A-Za-z0-9\-]", "", sutunlar[2]).upper()
+      if len(ham_oem) < 5 or ham_oem in ["OEM8841", "OEM-8841", "YOK", "BILINMIYOR", "SORGULANACAK"]:
+        oem = "Sorgulanacak"
+      else:
+        oem = ham_oem
+
       orij_marka = sutunlar[3] if sutunlar[3] else f"{temel['marka']} Orijinal"
       muad_marka = sutunlar[5] if sutunlar[5] else "Bosch"
       sanziman = (
@@ -182,35 +198,35 @@ def main():
     try:
       with open(CIKTI_DOSYA, "r", encoding="utf-8") as f:
         mevcut = json.load(f)
-        tum_veriler = [v for v in mevcut if v.get("v2_kategoriler") is True]
+        tum_veriler = [v for v in mevcut if v.get("v3_oem_guclu") is True]
     except Exception:
       tum_veriler = []
 
   islenen_etiketler = {v.get("kaynak_satir") for v in tum_veriler}
 
   print(
-      f"[{bugun}] 10 Kategorili Gerçek OEM & Marka AI Ajanı başladı... Toplam"
+      f"[{bugun}] Güçlü OEM Aramalı AI Ajanı (v3) başladı... Toplam"
       f" {len(araclar)} araç."
   )
   for arac in araclar:
     if arac in islenen_etiketler:
       continue
-    print(f"-> Web taranıyor ve işleniyor: {arac}")
+    print(f"-> Parça grupları webde taranıyor: {arac}")
     try:
       arac_verisi = ai_ile_gercek_veri_uret(arac, bugun)
       arac_verisi["kaynak_satir"] = arac
-      arac_verisi["v2_kategoriler"] = True
+      arac_verisi["v3_oem_guclu"] = True
       tum_veriler.append(arac_verisi)
       with open(CIKTI_DOSYA, "w", encoding="utf-8") as f:
         json.dump(tum_veriler, f, ensure_ascii=False, indent=2)
-      githuba_gonder(f"10 Kategori OEM & Marka: {arac[:25]}")
+      githuba_gonder(f"v3 Gercek OEM & Marka: {arac[:25]}")
       print(
           f"   [OK] ({len(arac_verisi['parcalar'])} parça) Yüklendi: {arac}"
       )
     except Exception as e:
       print(f"   [ATLANDI] ({arac}): {e}")
 
-  print("Tüm araçlar 10 kategori ile güncellendi!")
+  print("Tüm araçlar güçlü OEM verileriyle güncellendi!")
 
 
 main()
