@@ -12779,5 +12779,162 @@
     ],
     "kaynak_satir": "Seat Leon 1.4 TSI (2013-2020) WMI: VSS Kasa: 5F1",
     "v6_maks_oem": true
+  },
+  {
+    "id": "seat-leon-1-6-tdi",
+    "marka": "Seat",
+    "model": "Leon 1.6 TDI",
+    "yil_baslangic": 2013,
+    "yil_bitis": 2020,
+    "vin_wmi": "VSS",
+    "vin_kasa_kodu": "5F1",
+    "parcalar": [
+      {
+        "kategori": "Yağ",
+        "parca_adi": "5W-30 DPF Uyumlu Partiküllü Motor Yağı (5L) (Castrol / Mobil 1)",
+        "oem_kodu": "5W-30 ACEA C3",
+        "orijinal_marka": "Castrol / Mobil 1",
+        "orijinal_fiyat": 1450,
+        "muadil_marka": "Motul / Liqui Moly",
+        "muadil_fiyat": 1150,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Yağ Filtresi",
+        "parca_adi": "Orijinal Tip Yağ Filtresi (VW / Seat Orijinal)",
+        "oem_kodu": "XX264D082S",
+        "orijinal_marka": "VW / Seat Orijinal",
+        "orijinal_fiyat": 530,
+        "muadil_marka": "Mann Filter",
+        "muadil_fiyat": 320,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Hava Filtresi",
+        "parca_adi": "Motor Hava Filtresi (VW / Seat Orijinal)",
+        "oem_kodu": "F026400287",
+        "orijinal_marka": "VW / Seat Orijinal",
+        "orijinal_fiyat": 570,
+        "muadil_marka": "Mann / Filtron",
+        "muadil_fiyat": 330,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Fren Balatası",
+        "parca_adi": "Ön Fren Balata Takımı (VW / Seat Orijinal)",
+        "oem_kodu": "0986494660",
+        "orijinal_marka": "VW / Seat Orijinal",
+        "orijinal_fiyat": 1800,
+        "muadil_marka": "TRW / Ferodo",
+        "muadil_fiyat": 1070,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Fren Diski",
+        "parca_adi": "Ön Fren Diski Takımı (VW / Seat Orijinal)",
+        "oem_kodu": "0986479C47",
+        "orijinal_marka": "VW / Seat Orijinal",
+        "orijinal_fiyat": 3300,
+        "muadil_marka": "Brembo / Bosch",
+        "muadil_fiyat": 2090,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Triger Seti",
+        "parca_adi": "Triger Kayış / Zincir Seti (VW / Seat Orijinal)",
+        "oem_kodu": "530069931",
+        "orijinal_marka": "VW / Seat Orijinal",
+        "orijinal_fiyat": 4500,
+        "muadil_marka": "INA / Gates",
+        "muadil_fiyat": 2890,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Devirdaim",
+        "parca_adi": "Devirdaim Su Pompası (VW / Seat Orijinal)",
+        "oem_kodu": "065121012B",
+        "orijinal_marka": "VW / Seat Orijinal",
+        "orijinal_fiyat": 2000,
+        "muadil_marka": "Graf / Valeo",
+        "muadil_fiyat": 1230,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Debriyaj Seti",
+        "parca_adi": "Debriyaj Baskı Balata Seti (VW / Seat Orijinal)",
+        "oem_kodu": "04L141015D",
+        "orijinal_marka": "VW / Seat Orijinal",
+        "orijinal_fiyat": 6800,
+        "muadil_marka": "LuK / Valeo",
+        "muadil_fiyat": 4400,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Manuel",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Volant (Otomatik)",
+        "parca_adi": "Otomatik Şanzıman Volantı (VW / Seat Orijinal)",
+        "oem_kodu": "04L130101",
+        "orijinal_marka": "VW / Seat Orijinal",
+        "orijinal_fiyat": 11600,
+        "muadil_marka": "LuK / Sachs",
+        "muadil_fiyat": 7860,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Otomatik",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Enjektör",
+        "parca_adi": "Enjektör (VW / Seat Orijinal)",
+        "oem_kodu": "28370681",
+        "orijinal_marka": "VW / Seat Orijinal",
+        "orijinal_fiyat": 5250,
+        "muadil_marka": "Bosch / Delphi",
+        "muadil_fiyat": 3430,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Motor Takozu",
+        "parca_adi": "Sağ / Üst Motor Takozu (VW / Seat Orijinal)",
+        "oem_kodu": "5Q0199555BG",
+        "orijinal_marka": "VW / Seat Orijinal",
+        "orijinal_fiyat": 2350,
+        "muadil_marka": "Hutchinson / Corteco",
+        "muadil_fiyat": 1390,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Şanzıman Takozu",
+        "parca_adi": "Alt / Sol Şanzıman Takozu (VW / Seat Orijinal)",
+        "oem_kodu": "Sorgulanacak",
+        "orijinal_marka": "VW / Seat Orijinal",
+        "orijinal_fiyat": 2000,
+        "muadil_marka": "Lemförder / Swag",
+        "muadil_fiyat": 1140,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      }
+    ],
+    "kaynak_satir": "Seat Leon 1.6 TDI (2013-2020) WMI: VSS Kasa: 5F1",
+    "v6_maks_oem": true
   }
 ]
