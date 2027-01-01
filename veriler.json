@@ -3766,5 +3766,162 @@
     ],
     "kaynak_satir": "Opel Corsa F 1.2 Turbo (2020-2025) - VIN WMI: VXK, Kasa: UPH",
     "v6_maks_oem": true
+  },
+  {
+    "id": "opel-insignia-b-1-6-cdti",
+    "marka": "Opel",
+    "model": "Insignia B 1.6 CDTI",
+    "yil_baslangic": 2017,
+    "yil_bitis": 2022,
+    "vin_wmi": "W0V",
+    "vin_kasa_kodu": "Z18",
+    "parcalar": [
+      {
+        "kategori": "Yağ",
+        "parca_adi": "5W-30 DPF Uyumlu Partiküllü Motor Yağı (5L) (Castrol / Mobil 1)",
+        "oem_kodu": "5W-30 ACEA C3",
+        "orijinal_marka": "Castrol / Mobil 1",
+        "orijinal_fiyat": 1450,
+        "muadil_marka": "Motul / Liqui Moly",
+        "muadil_fiyat": 1150,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Yağ Filtresi",
+        "parca_adi": "Orijinal Tip Yağ Filtresi (GM / PSA Orijinal)",
+        "oem_kodu": "55588497",
+        "orijinal_marka": "GM / PSA Orijinal",
+        "orijinal_fiyat": 530,
+        "muadil_marka": "Mann Filter",
+        "muadil_fiyat": 320,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Hava Filtresi",
+        "parca_adi": "Motor Hava Filtresi (GM / PSA Orijinal)",
+        "oem_kodu": "2734994",
+        "orijinal_marka": "GM / PSA Orijinal",
+        "orijinal_fiyat": 520,
+        "muadil_marka": "Mann / Filtron",
+        "muadil_fiyat": 300,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Fren Balatası",
+        "parca_adi": "Ön Fren Balata Takımı (GM / PSA Orijinal)",
+        "oem_kodu": "1680880180",
+        "orijinal_marka": "GM / PSA Orijinal",
+        "orijinal_fiyat": 1850,
+        "muadil_marka": "TRW / Ferodo",
+        "muadil_fiyat": 1100,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Fren Diski",
+        "parca_adi": "Ön Fren Diski Takımı (GM / PSA Orijinal)",
+        "oem_kodu": "068580000070",
+        "orijinal_marka": "GM / PSA Orijinal",
+        "orijinal_fiyat": 3350,
+        "muadil_marka": "Brembo / Bosch",
+        "muadil_fiyat": 2120,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Triger Seti",
+        "parca_adi": "Triger Kayış / Zincir Seti (GM / PSA Orijinal)",
+        "oem_kodu": "55505562",
+        "orijinal_marka": "GM / PSA Orijinal",
+        "orijinal_fiyat": 4750,
+        "muadil_marka": "INA / Gates",
+        "muadil_fiyat": 3040,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Devirdaim",
+        "parca_adi": "Devirdaim Su Pompası (GM / PSA Orijinal)",
+        "oem_kodu": "55509799",
+        "orijinal_marka": "GM / PSA Orijinal",
+        "orijinal_fiyat": 1850,
+        "muadil_marka": "Graf / Valeo",
+        "muadil_fiyat": 1140,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Debriyaj Seti",
+        "parca_adi": "Debriyaj Baskı Balata Seti (GM / PSA Orijinal)",
+        "oem_kodu": "55485507",
+        "orijinal_marka": "GM / PSA Orijinal",
+        "orijinal_fiyat": 6850,
+        "muadil_marka": "LuK / Valeo",
+        "muadil_fiyat": 4430,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Manuel",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Volant (Otomatik)",
+        "parca_adi": "Otomatik Şanzıman Volantı (GM / PSA Orijinal)",
+        "oem_kodu": "55504335",
+        "orijinal_marka": "GM / PSA Orijinal",
+        "orijinal_fiyat": 11450,
+        "muadil_marka": "LuK / Sachs",
+        "muadil_fiyat": 7770,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Otomatik",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Enjektör",
+        "parca_adi": "Enjektör (GM / PSA Orijinal)",
+        "oem_kodu": "55570012",
+        "orijinal_marka": "GM / PSA Orijinal",
+        "orijinal_fiyat": 5150,
+        "muadil_marka": "Bosch / Delphi",
+        "muadil_fiyat": 3370,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Motor Takozu",
+        "parca_adi": "Sağ / Üst Motor Takozu (GM / PSA Orijinal)",
+        "oem_kodu": "208202001",
+        "orijinal_marka": "GM / PSA Orijinal",
+        "orijinal_fiyat": 2450,
+        "muadil_marka": "Hutchinson / Corteco",
+        "muadil_fiyat": 1450,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Şanzıman Takozu",
+        "parca_adi": "Alt / Sol Şanzıman Takozu (GM / PSA Orijinal)",
+        "oem_kodu": "23356092",
+        "orijinal_marka": "GM / PSA Orijinal",
+        "orijinal_fiyat": 1800,
+        "muadil_marka": "Lemförder / Swag",
+        "muadil_fiyat": 1020,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      }
+    ],
+    "kaynak_satir": "Opel Insignia B 1.6 CDTI (2017-2022) - VIN WMI: W0V, Kasa: Z18",
+    "v6_maks_oem": true
   }
 ]
