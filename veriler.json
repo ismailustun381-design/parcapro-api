@@ -6592,5 +6592,162 @@
     ],
     "kaynak_satir": "Dacia Duster 1.5 Blue dCi (2018-2024) - VIN WMI: VF1, Kasa: HM",
     "v6_maks_oem": true
+  },
+  {
+    "id": "dacia-sandero-stepway-0-9-tce",
+    "marka": "Dacia",
+    "model": "Sandero Stepway 0.9 TCe",
+    "yil_baslangic": 2013,
+    "yil_bitis": 2020,
+    "vin_wmi": "UU1",
+    "vin_kasa_kodu": "5S",
+    "parcalar": [
+      {
+        "kategori": "Yağ",
+        "parca_adi": "5W-30 Tam Sentetik Benzinli Motor Yağı (4L) (Elf / Castrol)",
+        "oem_kodu": "5W-30 API SN/SP",
+        "orijinal_marka": "Elf / Castrol",
+        "orijinal_fiyat": 1450,
+        "muadil_marka": "Motul / Liqui Moly",
+        "muadil_fiyat": 1150,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Yağ Filtresi",
+        "parca_adi": "Orijinal Tip Yağ Filtresi (Mais Orijinal)",
+        "oem_kodu": "Sorgulanacak",
+        "orijinal_marka": "Mais Orijinal",
+        "orijinal_fiyat": 630,
+        "muadil_marka": "Mann Filter",
+        "muadil_fiyat": 380,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Hava Filtresi",
+        "parca_adi": "Motor Hava Filtresi (Mais Orijinal)",
+        "oem_kodu": "165467674R",
+        "orijinal_marka": "Mais Orijinal",
+        "orijinal_fiyat": 720,
+        "muadil_marka": "Mann / Filtron",
+        "muadil_fiyat": 420,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Fren Balatası",
+        "parca_adi": "Ön Fren Balata Takımı (Mais Orijinal)",
+        "oem_kodu": "9908235RMP",
+        "orijinal_marka": "Mais Orijinal",
+        "orijinal_fiyat": 1800,
+        "muadil_marka": "TRW / Ferodo",
+        "muadil_fiyat": 1070,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Fren Diski",
+        "parca_adi": "Ön Fren Diski Takımı (Mais Orijinal)",
+        "oem_kodu": "402063149R",
+        "orijinal_marka": "Mais Orijinal",
+        "orijinal_fiyat": 3450,
+        "muadil_marka": "Brembo / Bosch",
+        "muadil_fiyat": 2180,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Triger Seti",
+        "parca_adi": "Triger Kayış / Zincir Seti (Mais Orijinal)",
+        "oem_kodu": "20092020",
+        "orijinal_marka": "Mais Orijinal",
+        "orijinal_fiyat": 4500,
+        "muadil_marka": "INA / Gates",
+        "muadil_fiyat": 2890,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Devirdaim",
+        "parca_adi": "Devirdaim Su Pompası (Mais Orijinal)",
+        "oem_kodu": "210108030R",
+        "orijinal_marka": "Mais Orijinal",
+        "orijinal_fiyat": 12220,
+        "muadil_marka": "Graf / Valeo",
+        "muadil_fiyat": 8310,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Debriyaj Seti",
+        "parca_adi": "Debriyaj Baskı Balata Seti (Mais Orijinal)",
+        "oem_kodu": "305027561R",
+        "orijinal_marka": "Mais Orijinal",
+        "orijinal_fiyat": 6850,
+        "muadil_marka": "LuK / Valeo",
+        "muadil_fiyat": 4430,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Manuel",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Volant (Otomatik)",
+        "parca_adi": "Otomatik Şanzıman Volantı (Mais Orijinal)",
+        "oem_kodu": "130252372R",
+        "orijinal_marka": "Mais Orijinal",
+        "orijinal_fiyat": 11500,
+        "muadil_marka": "LuK / Sachs",
+        "muadil_fiyat": 7800,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Otomatik",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Buji Takımı",
+        "parca_adi": "Buji Takımı (Mais Orijinal)",
+        "oem_kodu": "224019133R",
+        "orijinal_marka": "Mais Orijinal",
+        "orijinal_fiyat": 1750,
+        "muadil_marka": "NGK / Bosch",
+        "muadil_fiyat": 1070,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Motor Takozu",
+        "parca_adi": "Sağ / Üst Motor Takozu (Mais Orijinal)",
+        "oem_kodu": "110417920R",
+        "orijinal_marka": "Mais Orijinal",
+        "orijinal_fiyat": 2450,
+        "muadil_marka": "Hutchinson / Corteco",
+        "muadil_fiyat": 1450,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Şanzıman Takozu",
+        "parca_adi": "Alt / Sol Şanzıman Takozu (Mais Orijinal)",
+        "oem_kodu": "144108035R",
+        "orijinal_marka": "Mais Orijinal",
+        "orijinal_fiyat": 2000,
+        "muadil_marka": "Lemförder / Swag",
+        "muadil_fiyat": 1140,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      }
+    ],
+    "kaynak_satir": "Dacia Sandero Stepway 0.9 TCe (2013-2020) - VIN WMI: UU1, Kasa: 5S",
+    "v6_maks_oem": true
   }
 ]
