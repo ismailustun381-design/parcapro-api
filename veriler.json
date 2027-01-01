@@ -5664,7 +5664,7 @@
       {
         "kategori": "Triger Seti",
         "parca_adi": "Triger Kayış / Zincir Seti (Hyundai Mobis)",
-        "oem_kodu": "Sorgulanacak",
+        "oem_kodu": "20092024",
         "orijinal_marka": "Hyundai Mobis",
         "orijinal_fiyat": 4550,
         "muadil_marka": "INA / Gates",
@@ -9724,7 +9724,7 @@
       {
         "kategori": "Devirdaim",
         "parca_adi": "Devirdaim Su Pompası (Mais Orijinal)",
-        "oem_kodu": "Sorgulanacak",
+        "oem_kodu": "20012007",
         "orijinal_marka": "Mais Orijinal",
         "orijinal_fiyat": 1850,
         "muadil_marka": "Graf / Valeo",
@@ -9736,7 +9736,7 @@
       {
         "kategori": "Debriyaj Seti",
         "parca_adi": "Debriyaj Baskı Balata Seti (Mais Orijinal)",
-        "oem_kodu": "Sorgulanacak",
+        "oem_kodu": "7701476327",
         "orijinal_marka": "Mais Orijinal",
         "orijinal_fiyat": 6800,
         "muadil_marka": "LuK / Valeo",
@@ -10098,7 +10098,7 @@
       {
         "kategori": "Şanzıman Takozu",
         "parca_adi": "Alt / Sol Şanzıman Takozu (Mais Orijinal)",
-        "oem_kodu": "Sorgulanacak",
+        "oem_kodu": "7700430825",
         "orijinal_marka": "Mais Orijinal",
         "orijinal_fiyat": 1800,
         "muadil_marka": "Lemförder / Swag",
@@ -10328,7 +10328,7 @@
       {
         "kategori": "Fren Diski",
         "parca_adi": "Ön Fren Diski Takımı (Mais Orijinal)",
-        "oem_kodu": "Sorgulanacak",
+        "oem_kodu": "20052015",
         "orijinal_marka": "Mais Orijinal",
         "orijinal_fiyat": 3300,
         "muadil_marka": "Brembo / Bosch",
@@ -11415,7 +11415,7 @@
       {
         "kategori": "Fren Balatası",
         "parca_adi": "Ön Fren Balata Takımı (VW Orijinal)",
-        "oem_kodu": "Sorgulanacak",
+        "oem_kodu": "20042011",
         "orijinal_marka": "VW Orijinal",
         "orijinal_fiyat": 1800,
         "muadil_marka": "TRW / Ferodo",
@@ -11439,7 +11439,7 @@
       {
         "kategori": "Triger Seti",
         "parca_adi": "Triger Kayış / Zincir Seti (VW Orijinal)",
-        "oem_kodu": "Sorgulanacak",
+        "oem_kodu": "20042011",
         "orijinal_marka": "VW Orijinal",
         "orijinal_fiyat": 4550,
         "muadil_marka": "INA / Gates",
@@ -11572,7 +11572,7 @@
       {
         "kategori": "Fren Balatası",
         "parca_adi": "Ön Fren Balata Takımı (VW Orijinal)",
-        "oem_kodu": "Sorgulanacak",
+        "oem_kodu": "20062011",
         "orijinal_marka": "VW Orijinal",
         "orijinal_fiyat": 1900,
         "muadil_marka": "TRW / Ferodo",
@@ -11862,7 +11862,7 @@
       {
         "kategori": "Yağ Filtresi",
         "parca_adi": "Orijinal Tip Yağ Filtresi (VW Orijinal)",
-        "oem_kodu": "Sorgulanacak",
+        "oem_kodu": "20042015",
         "orijinal_marka": "VW Orijinal",
         "orijinal_fiyat": 580,
         "muadil_marka": "Mann Filter",
@@ -12055,7 +12055,7 @@
       {
         "kategori": "Fren Diski",
         "parca_adi": "Ön Fren Diski Takımı (VW Orijinal)",
-        "oem_kodu": "Sorgulanacak",
+        "oem_kodu": "0603AVT",
         "orijinal_marka": "VW Orijinal",
         "orijinal_fiyat": 3500,
         "muadil_marka": "Brembo / Bosch",
@@ -12755,7 +12755,7 @@
       {
         "kategori": "Motor Takozu",
         "parca_adi": "Sağ / Üst Motor Takozu (VW / Seat Orijinal)",
-        "oem_kodu": "Sorgulanacak",
+        "oem_kodu": "5Q0199555R",
         "orijinal_marka": "VW / Seat Orijinal",
         "orijinal_fiyat": 2600,
         "muadil_marka": "Hutchinson / Corteco",
@@ -12924,7 +12924,7 @@
       {
         "kategori": "Şanzıman Takozu",
         "parca_adi": "Alt / Sol Şanzıman Takozu (VW / Seat Orijinal)",
-        "oem_kodu": "Sorgulanacak",
+        "oem_kodu": "4414001",
         "orijinal_marka": "VW / Seat Orijinal",
         "orijinal_fiyat": 2000,
         "muadil_marka": "Lemförder / Swag",
@@ -13033,7 +13033,7 @@
       {
         "kategori": "Debriyaj Seti",
         "parca_adi": "Debriyaj Baskı Balata Seti (VW / Audi Orijinal)",
-        "oem_kodu": "Sorgulanacak",
+        "oem_kodu": "0AM198140K",
         "orijinal_marka": "VW / Audi Orijinal",
         "orijinal_fiyat": 6950,
         "muadil_marka": "LuK / Valeo",
@@ -13178,7 +13178,7 @@
       {
         "kategori": "Devirdaim",
         "parca_adi": "Devirdaim Su Pompası (VW / Audi Orijinal)",
-        "oem_kodu": "Sorgulanacak",
+        "oem_kodu": "059121012B",
         "orijinal_marka": "VW / Audi Orijinal",
         "orijinal_fiyat": 1950,
         "muadil_marka": "Graf / Valeo",
@@ -13758,7 +13758,7 @@
       {
         "kategori": "Hava Filtresi",
         "parca_adi": "Motor Hava Filtresi (GM / PSA Orijinal)",
-        "oem_kodu": "Sorgulanacak",
+        "oem_kodu": "55506840",
         "orijinal_marka": "GM / PSA Orijinal",
         "orijinal_fiyat": 620,
         "muadil_marka": "Mann / Filtron",
@@ -13903,7 +13903,7 @@
       {
         "kategori": "Yağ Filtresi",
         "parca_adi": "Orijinal Tip Yağ Filtresi (GM / PSA Orijinal)",
-        "oem_kodu": "Sorgulanacak",
+        "oem_kodu": "HU6019Z",
         "orijinal_marka": "GM / PSA Orijinal",
         "orijinal_fiyat": 380,
         "muadil_marka": "Mann Filter",
@@ -14108,7 +14108,7 @@
       {
         "kategori": "Triger Seti",
         "parca_adi": "Triger Kayış / Zincir Seti (GM / PSA Orijinal)",
-        "oem_kodu": "Sorgulanacak",
+        "oem_kodu": "5636455",
         "orijinal_marka": "GM / PSA Orijinal",
         "orijinal_fiyat": 4700,
         "muadil_marka": "INA / Gates",
