@@ -87,8 +87,11 @@ def akakce_cimri_guncelle(dosya_yolu="veriler.json"):
   )
 
   for idx, arac in enumerate(veriler, 1):
-    if arac.get("marka_bazli_piyasa_fiyat") is True:
-      continue
+    if (
+        arac.get("marka_bazli_piyasa_fiyat") is True
+        or arac.get("sasi_varyasyon_kopyasi") is True
+    ):
+      continue 
 
     arac_adi = f"{arac['marka']} {arac['model']}"
     gorevler = [
