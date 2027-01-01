@@ -2039,5 +2039,162 @@
     ],
     "kaynak_satir": "Volkswagen Passat B8 1.6 TDI (2015-2022) - VIN WMI: WVW, Kasa: 3G",
     "v6_maks_oem": true
+  },
+  {
+    "id": "volkswagen-polo-1-4-tdi",
+    "marka": "Volkswagen",
+    "model": "Polo 1.4 TDI",
+    "yil_baslangic": 2014,
+    "yil_bitis": 2017,
+    "vin_wmi": "WVW",
+    "vin_kasa_kodu": "6C",
+    "parcalar": [
+      {
+        "kategori": "Yağ",
+        "parca_adi": "5W-30 DPF Uyumlu Partiküllü Motor Yağı (5L) (Castrol / Mobil 1)",
+        "oem_kodu": "5W-30 ACEA C3",
+        "orijinal_marka": "Castrol / Mobil 1",
+        "orijinal_fiyat": 1450,
+        "muadil_marka": "Motul / Liqui Moly",
+        "muadil_fiyat": 1150,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Yağ Filtresi",
+        "parca_adi": "Orijinal Tip Yağ Filtresi (VW Orijinal)",
+        "oem_kodu": "03L115561A",
+        "orijinal_marka": "VW Orijinal",
+        "orijinal_fiyat": 630,
+        "muadil_marka": "Mann Filter",
+        "muadil_fiyat": 380,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Hava Filtresi",
+        "parca_adi": "Motor Hava Filtresi (VW Orijinal)",
+        "oem_kodu": "6C0129620D",
+        "orijinal_marka": "VW Orijinal",
+        "orijinal_fiyat": 720,
+        "muadil_marka": "Mann / Filtron",
+        "muadil_fiyat": 420,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Fren Balatası",
+        "parca_adi": "Ön Fren Balata Takımı (VW Orijinal)",
+        "oem_kodu": "20062010",
+        "orijinal_marka": "VW Orijinal",
+        "orijinal_fiyat": 1950,
+        "muadil_marka": "TRW / Ferodo",
+        "muadil_fiyat": 1160,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Fren Diski",
+        "parca_adi": "Ön Fren Diski Takımı (VW Orijinal)",
+        "oem_kodu": "20052010",
+        "orijinal_marka": "VW Orijinal",
+        "orijinal_fiyat": 3350,
+        "muadil_marka": "Brembo / Bosch",
+        "muadil_fiyat": 2120,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Triger Seti",
+        "parca_adi": "Triger Kayış / Zincir Seti (VW Orijinal)",
+        "oem_kodu": "03C109469K",
+        "orijinal_marka": "VW Orijinal",
+        "orijinal_fiyat": 27460,
+        "muadil_marka": "INA / Gates",
+        "muadil_fiyat": 18670,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Devirdaim",
+        "parca_adi": "Devirdaim Su Pompası (VW Orijinal)",
+        "oem_kodu": "04B121011D",
+        "orijinal_marka": "VW Orijinal",
+        "orijinal_fiyat": 2100,
+        "muadil_marka": "Graf / Valeo",
+        "muadil_fiyat": 1290,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Debriyaj Seti",
+        "parca_adi": "Debriyaj Baskı Balata Seti (VW Orijinal)",
+        "oem_kodu": "20062010",
+        "orijinal_marka": "VW Orijinal",
+        "orijinal_fiyat": 11240,
+        "muadil_marka": "LuK / Valeo",
+        "muadil_fiyat": 7650,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Manuel",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Volant (Otomatik)",
+        "parca_adi": "Otomatik Şanzıman Volantı (VW Orijinal)",
+        "oem_kodu": "6C0419091",
+        "orijinal_marka": "VW Orijinal",
+        "orijinal_fiyat": 11600,
+        "muadil_marka": "LuK / Sachs",
+        "muadil_fiyat": 7860,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Otomatik",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Enjektör",
+        "parca_adi": "Enjektör (VW Orijinal)",
+        "oem_kodu": "04B130277J",
+        "orijinal_marka": "VW Orijinal",
+        "orijinal_fiyat": 18230,
+        "muadil_marka": "Bosch / Delphi",
+        "muadil_fiyat": 12400,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Motor Takozu",
+        "parca_adi": "Sağ / Üst Motor Takozu (VW Orijinal)",
+        "oem_kodu": "20062010",
+        "orijinal_marka": "VW Orijinal",
+        "orijinal_fiyat": 2550,
+        "muadil_marka": "Hutchinson / Corteco",
+        "muadil_fiyat": 1510,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Şanzıman Takozu",
+        "parca_adi": "Alt / Sol Şanzıman Takozu (VW Orijinal)",
+        "oem_kodu": "20062010",
+        "orijinal_marka": "VW Orijinal",
+        "orijinal_fiyat": 5490,
+        "muadil_marka": "Lemförder / Swag",
+        "muadil_fiyat": 3730,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      }
+    ],
+    "kaynak_satir": "Volkswagen Polo 1.4 TDI (2014-2017) - VIN WMI: WVW, Kasa: 6C",
+    "v6_maks_oem": true
   }
 ]
