@@ -2510,5 +2510,162 @@
     ],
     "kaynak_satir": "Ford Focus 3 1.5 TDCi (2015-2018) - VIN WMI: WF0, Kasa: DYB",
     "v6_maks_oem": true
+  },
+  {
+    "id": "ford-focus-4-1-5-ecoblue",
+    "marka": "Ford",
+    "model": "Focus 4 1.5 EcoBlue",
+    "yil_baslangic": 2018,
+    "yil_bitis": 2024,
+    "vin_wmi": "WF0",
+    "vin_kasa_kodu": "DEH",
+    "parcalar": [
+      {
+        "kategori": "Yağ",
+        "parca_adi": "5W-30 DPF Uyumlu Partiküllü Motor Yağı (5L) (Castrol / Mobil 1)",
+        "oem_kodu": "5W-30 ACEA C3",
+        "orijinal_marka": "Castrol / Mobil 1",
+        "orijinal_fiyat": 1450,
+        "muadil_marka": "Motul / Liqui Moly",
+        "muadil_fiyat": 1150,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Yağ Filtresi",
+        "parca_adi": "Orijinal Tip Yağ Filtresi (FoMoCo Orijinal)",
+        "oem_kodu": "MANHU5001Z",
+        "orijinal_marka": "FoMoCo Orijinal",
+        "orijinal_fiyat": 580,
+        "muadil_marka": "Mann Filter",
+        "muadil_fiyat": 350,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Hava Filtresi",
+        "parca_adi": "Motor Hava Filtresi (FoMoCo Orijinal)",
+        "oem_kodu": "Sorgulanacak",
+        "orijinal_marka": "FoMoCo Orijinal",
+        "orijinal_fiyat": 520,
+        "muadil_marka": "Mann / Filtron",
+        "muadil_fiyat": 300,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Fren Balatası",
+        "parca_adi": "Ön Fren Balata Takımı (FoMoCo Orijinal)",
+        "oem_kodu": "20052017",
+        "orijinal_marka": "FoMoCo Orijinal",
+        "orijinal_fiyat": 1750,
+        "muadil_marka": "TRW / Ferodo",
+        "muadil_fiyat": 1040,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Fren Diski",
+        "parca_adi": "Ön Fren Diski Takımı (FoMoCo Orijinal)",
+        "oem_kodu": "Sorgulanacak",
+        "orijinal_marka": "FoMoCo Orijinal",
+        "orijinal_fiyat": 3400,
+        "muadil_marka": "Brembo / Bosch",
+        "muadil_fiyat": 2150,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Triger Seti",
+        "parca_adi": "Triger Kayış / Zincir Seti (FoMoCo Orijinal)",
+        "oem_kodu": "59C3500",
+        "orijinal_marka": "FoMoCo Orijinal",
+        "orijinal_fiyat": 1880,
+        "muadil_marka": "INA / Gates",
+        "muadil_fiyat": 1280,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Devirdaim",
+        "parca_adi": "Devirdaim Su Pompası (FoMoCo Orijinal)",
+        "oem_kodu": "0445010780",
+        "orijinal_marka": "FoMoCo Orijinal",
+        "orijinal_fiyat": 9940,
+        "muadil_marka": "Graf / Valeo",
+        "muadil_fiyat": 6760,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Debriyaj Seti",
+        "parca_adi": "Debriyaj Baskı Balata Seti (FoMoCo Orijinal)",
+        "oem_kodu": "FOCU2018",
+        "orijinal_marka": "FoMoCo Orijinal",
+        "orijinal_fiyat": 5590,
+        "muadil_marka": "LuK / Valeo",
+        "muadil_fiyat": 3800,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Manuel",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Volant (Otomatik)",
+        "parca_adi": "Otomatik Şanzıman Volantı (FoMoCo Orijinal)",
+        "oem_kodu": "JX7B3600ME",
+        "orijinal_marka": "FoMoCo Orijinal",
+        "orijinal_fiyat": 11600,
+        "muadil_marka": "LuK / Sachs",
+        "muadil_fiyat": 7860,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Otomatik",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Enjektör",
+        "parca_adi": "Enjektör (FoMoCo Orijinal)",
+        "oem_kodu": "MT765J281AA",
+        "orijinal_marka": "FoMoCo Orijinal",
+        "orijinal_fiyat": 55690,
+        "muadil_marka": "Bosch / Delphi",
+        "muadil_fiyat": 37870,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Motor Takozu",
+        "parca_adi": "Sağ / Üst Motor Takozu (FoMoCo Orijinal)",
+        "oem_kodu": "DE2374003",
+        "orijinal_marka": "FoMoCo Orijinal",
+        "orijinal_fiyat": 11420,
+        "muadil_marka": "Hutchinson / Corteco",
+        "muadil_fiyat": 7760,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Şanzıman Takozu",
+        "parca_adi": "Alt / Sol Şanzıman Takozu (FoMoCo Orijinal)",
+        "oem_kodu": "Sorgulanacak",
+        "orijinal_marka": "FoMoCo Orijinal",
+        "orijinal_fiyat": 1850,
+        "muadil_marka": "Lemförder / Swag",
+        "muadil_fiyat": 1050,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      }
+    ],
+    "kaynak_satir": "Ford Focus 4 1.5 EcoBlue (2018-2024) - VIN WMI: WF0, Kasa: DEH",
+    "v6_maks_oem": true
   }
 ]
