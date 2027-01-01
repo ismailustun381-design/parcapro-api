@@ -50,6 +50,25 @@ GERCEK_VIN_HARITASI = {
     "peugeot 2008": ("VF3", ["U", "CU"]),
     "citroen c-elysee": ("VF7", ["DD"]),
 }
+"renault clio 3": ("VF1", ["BR0", "CR0", "KR0"]),
+    "renault clio iii": ("VF1", ["BR0", "CR0", "KR0"]),
+    "renault scenic": ("VF1", ["JM0", "JZ0"]),
+    "renault kangoo": ("VF1", ["KW0", "FW0"]),
+    "volkswagen jetta": ("WVW", ["162", "1K2"]),
+    "volkswagen caddy": ("WV1", ["2KN", "SAA", "2KA"]),
+    "volkswagen transporter": ("WV1", ["7E0", "SGH", "7H0"]),
+    "skoda octavia": ("TMB", ["5E3", "5E5", "NX3"]),
+    "skoda superb": ("TMB", ["3V3", "3V5"]),
+    "seat leon": ("VSS", ["5F1", "5F5", "KL1"]),
+    "audi a3": ("WAU", ["8V1", "8VA", "8Y"]),
+    "audi a4": ("WAU", ["B8", "B9", "8K", "8W"]),
+    "peugeot 301": ("VF3", ["DD"]),
+    "peugeot partner": ("VF3", ["B9"]),
+    "citroen berlingo": ("VF7", ["B9"]),
+    "hyundai accent": ("NLH", ["RB", "MC"]),
+    "kia sportage": ("U5Y", ["QLE", "QL"]),
+}
+
 
 VIN_YIL_KODLARI = {
     "A": 2010, "B": 2011, "C": 2012, "D": 2013, "E": 2014,

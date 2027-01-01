@@ -48,3 +48,43 @@ Honda Civic FE1 1.5 VTEC Turbo (2021-2025) - VIN WMI: JHM, Kasa: FE1
 Honda City 1.5 i-VTEC (2021-2025) - VIN WMI: MRH, Kasa: GN2
 Honda Jazz 1.5 e:HEV Hybrid (2020-2025) - VIN WMI: JHM, Kasa: GR3
 Honda CR-V 1.5 VTEC Turbo (2018-2023) - VIN WMI: JHM, Kasa: RW1
+Renault Clio III 1.5 dCi (2006-2012) WMI: VF1 Kasa: BR0
+Renault Clio III 1.2 16V (2006-2012) WMI: VF1 Kasa: BR0
+Renault Scenic II 1.5 dCi (2003-2009) WMI: VF1 Kasa: JM0
+Renault Scenic III 1.5 dCi (2009-2016) WMI: VF1 Kasa: JZ0
+Renault Laguna II 1.6 16V (2001-2007) WMI: VF1 Kasa: BG0
+Renault Laguna III 1.5 dCi (2007-2015) WMI: VF1 Kasa: BT0
+Renault Kangoo 1.5 dCi (2008-2021) WMI: VF1 Kasa: KW0
+Renault Trafic 1.6 dCi (2014-2022) WMI: VF1 Kasa: JG0
+Dacia Logan 1.5 dCi (2005-2012) WMI: UU1 Kasa: LS0
+Dacia Dokker 1.5 dCi (2012-2021) WMI: UU1 Kasa: FE0
+Fiat Punto 1.3 Multijet (2006-2018) WMI: ZFA Kasa: 199
+Fiat Punto 1.4 Fire (2006-2018) WMI: ZFA Kasa: 199
+Fiat Bravo 1.6 Multijet (2007-2014) WMI: ZFA Kasa: 198
+Fiat Palio 1.3 Multijet (2004-2011) WMI: ZFA Kasa: 178
+Fiat Albea 1.3 Multijet (2004-2012) WMI: ZFA Kasa: 178
+Volkswagen Jetta 1.6 TDI (2011-2018) WMI: WVW Kasa: 162
+Volkswagen Jetta 1.4 TSI (2011-2018) WMI: WVW Kasa: 162
+Volkswagen Caddy 1.6 TDI (2010-2015) WMI: WV1 Kasa: 2KN
+Volkswagen Caddy 2.0 TDI (2015-2020) WMI: WV1 Kasa: SAA
+Volkswagen Transporter T5 2.0 TDI (2010-2015) WMI: WV1 Kasa: 7E0
+Volkswagen Transporter T6 2.0 TDI (2015-2020) WMI: WV1 Kasa: SGH
+Skoda Octavia 1.6 TDI (2013-2020) WMI: TMB Kasa: 5E3
+Skoda Superb 1.6 TDI (2015-2023) WMI: TMB Kasa: 3V3
+Seat Leon 1.4 TSI (2013-2020) WMI: VSS Kasa: 5F1
+Seat Leon 1.6 TDI (2013-2020) WMI: VSS Kasa: 5F1
+Audi A3 1.6 TDI (2013-2020) WMI: WAU Kasa: 8V1
+Audi A4 2.0 TDI (2012-2019) WMI: WAU Kasa: B8
+Ford Transit Custom 2.0 EcoBlue (2016-2023) WMI: WF0 Kasa: TTF
+Ford Connect 1.8 TDCi (2006-2013) WMI: WF0 Kasa: PU2
+Ford Mondeo 1.6 TDCi (2011-2015) WMI: WF0 Kasa: BA7
+Opel Insignia 1.6 CDTI (2014-2017) WMI: W0L Kasa: G09
+Opel Mokka 1.6 CDTI (2014-2019) WMI: W0L Kasa: J13
+Opel Vectra C 1.6 16V (2002-2008) WMI: W0L Kasa: Z02
+Peugeot 301 1.6 HDi (2012-2017) WMI: VF3 Kasa: DD
+Peugeot Partner Tepee 1.6 HDi (2008-2018) WMI: VF3 Kasa: B9
+Citroen Berlingo 1.6 HDi (2008-2018) WMI: VF7 Kasa: B9
+Citroen C4 1.6 HDi (2011-2018) WMI: VF7 Kasa: NC
+Hyundai Accent Blue 1.6 CRDi (2011-2018) WMI: NLH Kasa: RB
+Hyundai Accent Era 1.5 CRDi (2006-2012) WMI: NLH Kasa: MC
+Kia Sportage 1.6 CRDi (2018-2022) WMI: U5Y Kasa: QLE
