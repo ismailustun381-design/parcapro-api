@@ -35,7 +35,7 @@
       {
         "kategori": "Hava Filtresi",
         "parca_adi": "Motor Hava Filtresi (Mais Orijinal)",
-        "oem_kodu": "Sorgulanacak",
+        "oem_kodu": "165468296R",
         "orijinal_marka": "Mais Orijinal",
         "orijinal_fiyat": 570,
         "muadil_marka": "Mann / Filtron",
@@ -47,7 +47,7 @@
       {
         "kategori": "Fren Balatası",
         "parca_adi": "Ön Fren Balata Takımı (Mais Orijinal)",
-        "oem_kodu": "Sorgulanacak",
+        "oem_kodu": "410603407R",
         "orijinal_marka": "Mais Orijinal",
         "orijinal_fiyat": 1850,
         "muadil_marka": "TRW / Ferodo",
@@ -107,7 +107,7 @@
       {
         "kategori": "Volant (Otomatik)",
         "parca_adi": "Otomatik Şanzıman Volantı (Mais Orijinal)",
-        "oem_kodu": "Sorgulanacak",
+        "oem_kodu": "123100461R",
         "orijinal_marka": "Mais Orijinal",
         "orijinal_fiyat": 11450,
         "muadil_marka": "LuK / Sachs",
