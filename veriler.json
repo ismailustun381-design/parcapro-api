@@ -13878,5 +13878,162 @@
     ],
     "kaynak_satir": "Opel Insignia 1.6 CDTI (2014-2017) WMI: W0L Kasa: G09",
     "v6_maks_oem": true
+  },
+  {
+    "id": "opel-mokka-1-6-cdti",
+    "marka": "Opel",
+    "model": "Mokka 1.6 CDTI",
+    "yil_baslangic": 2014,
+    "yil_bitis": 2019,
+    "vin_wmi": "W0L",
+    "vin_kasa_kodu": "J13",
+    "parcalar": [
+      {
+        "kategori": "Yağ",
+        "parca_adi": "5W-30 DPF Uyumlu Partiküllü Motor Yağı (5L) (Castrol / Mobil 1)",
+        "oem_kodu": "5W-30 ACEA C3",
+        "orijinal_marka": "Castrol / Mobil 1",
+        "orijinal_fiyat": 1450,
+        "muadil_marka": "Motul / Liqui Moly",
+        "muadil_fiyat": 1150,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Yağ Filtresi",
+        "parca_adi": "Orijinal Tip Yağ Filtresi (GM / PSA Orijinal)",
+        "oem_kodu": "Sorgulanacak",
+        "orijinal_marka": "GM / PSA Orijinal",
+        "orijinal_fiyat": 380,
+        "muadil_marka": "Mann Filter",
+        "muadil_fiyat": 230,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Hava Filtresi",
+        "parca_adi": "Motor Hava Filtresi (GM / PSA Orijinal)",
+        "oem_kodu": "06010218",
+        "orijinal_marka": "GM / PSA Orijinal",
+        "orijinal_fiyat": 520,
+        "muadil_marka": "Mann / Filtron",
+        "muadil_fiyat": 300,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Fren Balatası",
+        "parca_adi": "Ön Fren Balata Takımı (GM / PSA Orijinal)",
+        "oem_kodu": "3604660RMP",
+        "orijinal_marka": "GM / PSA Orijinal",
+        "orijinal_fiyat": 1800,
+        "muadil_marka": "TRW / Ferodo",
+        "muadil_fiyat": 1070,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Fren Diski",
+        "parca_adi": "Ön Fren Diski Takımı (GM / PSA Orijinal)",
+        "oem_kodu": "Sorgulanacak",
+        "orijinal_marka": "GM / PSA Orijinal",
+        "orijinal_fiyat": 13480,
+        "muadil_marka": "Brembo / Bosch",
+        "muadil_fiyat": 9170,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Triger Seti",
+        "parca_adi": "Triger Kayış / Zincir Seti (GM / PSA Orijinal)",
+        "oem_kodu": "Sorgulanacak",
+        "orijinal_marka": "GM / PSA Orijinal",
+        "orijinal_fiyat": 4700,
+        "muadil_marka": "INA / Gates",
+        "muadil_fiyat": 3010,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Devirdaim",
+        "parca_adi": "Devirdaim Su Pompası (GM / PSA Orijinal)",
+        "oem_kodu": "55496778",
+        "orijinal_marka": "GM / PSA Orijinal",
+        "orijinal_fiyat": 1850,
+        "muadil_marka": "Graf / Valeo",
+        "muadil_fiyat": 1140,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Debriyaj Seti",
+        "parca_adi": "Debriyaj Baskı Balata Seti (GM / PSA Orijinal)",
+        "oem_kodu": "55513162",
+        "orijinal_marka": "GM / PSA Orijinal",
+        "orijinal_fiyat": 6950,
+        "muadil_marka": "LuK / Valeo",
+        "muadil_fiyat": 4490,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Manuel",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Volant (Otomatik)",
+        "parca_adi": "Otomatik Şanzıman Volantı (GM / PSA Orijinal)",
+        "oem_kodu": "577F0262R",
+        "orijinal_marka": "GM / PSA Orijinal",
+        "orijinal_fiyat": 11400,
+        "muadil_marka": "LuK / Sachs",
+        "muadil_fiyat": 7740,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Otomatik",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Enjektör",
+        "parca_adi": "Enjektör (GM / PSA Orijinal)",
+        "oem_kodu": "55490702",
+        "orijinal_marka": "GM / PSA Orijinal",
+        "orijinal_fiyat": 5200,
+        "muadil_marka": "Bosch / Delphi",
+        "muadil_fiyat": 3400,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Motor Takozu",
+        "parca_adi": "Sağ / Üst Motor Takozu (GM / PSA Orijinal)",
+        "oem_kodu": "95273474",
+        "orijinal_marka": "GM / PSA Orijinal",
+        "orijinal_fiyat": 2350,
+        "muadil_marka": "Hutchinson / Corteco",
+        "muadil_fiyat": 1390,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Şanzıman Takozu",
+        "parca_adi": "Alt / Sol Şanzıman Takozu (GM / PSA Orijinal)",
+        "oem_kodu": "95248684",
+        "orijinal_marka": "GM / PSA Orijinal",
+        "orijinal_fiyat": 1900,
+        "muadil_marka": "Lemförder / Swag",
+        "muadil_fiyat": 1080,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      }
+    ],
+    "kaynak_satir": "Opel Mokka 1.6 CDTI (2014-2019) WMI: W0L Kasa: J13",
+    "v6_maks_oem": true
   }
 ]
