@@ -11680,5 +11680,162 @@
     ],
     "kaynak_satir": "Volkswagen Jetta 1.4 TSI (2011-2018) WMI: WVW Kasa: 162",
     "v6_maks_oem": true
+  },
+  {
+    "id": "volkswagen-caddy-1-6-tdi",
+    "marka": "Volkswagen",
+    "model": "Caddy 1.6 TDI",
+    "yil_baslangic": 2010,
+    "yil_bitis": 2015,
+    "vin_wmi": "WV1",
+    "vin_kasa_kodu": "2KN",
+    "parcalar": [
+      {
+        "kategori": "Yağ",
+        "parca_adi": "5W-30 DPF Uyumlu Partiküllü Motor Yağı (5L) (Castrol / Mobil 1)",
+        "oem_kodu": "5W-30 ACEA C3",
+        "orijinal_marka": "Castrol / Mobil 1",
+        "orijinal_fiyat": 1450,
+        "muadil_marka": "Motul / Liqui Moly",
+        "muadil_fiyat": 1150,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Yağ Filtresi",
+        "parca_adi": "Orijinal Tip Yağ Filtresi (VW Orijinal)",
+        "oem_kodu": "20042015",
+        "orijinal_marka": "VW Orijinal",
+        "orijinal_fiyat": 530,
+        "muadil_marka": "Mann Filter",
+        "muadil_fiyat": 320,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Hava Filtresi",
+        "parca_adi": "Motor Hava Filtresi (VW Orijinal)",
+        "oem_kodu": "3126080RMP",
+        "orijinal_marka": "VW Orijinal",
+        "orijinal_fiyat": 720,
+        "muadil_marka": "Mann / Filtron",
+        "muadil_fiyat": 420,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Fren Balatası",
+        "parca_adi": "Ön Fren Balata Takımı (VW Orijinal)",
+        "oem_kodu": "20052015",
+        "orijinal_marka": "VW Orijinal",
+        "orijinal_fiyat": 1850,
+        "muadil_marka": "TRW / Ferodo",
+        "muadil_fiyat": 1100,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Fren Diski",
+        "parca_adi": "Ön Fren Diski Takımı (VW Orijinal)",
+        "oem_kodu": "NK314788",
+        "orijinal_marka": "VW Orijinal",
+        "orijinal_fiyat": 3500,
+        "muadil_marka": "Brembo / Bosch",
+        "muadil_fiyat": 2210,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Triger Seti",
+        "parca_adi": "Triger Kayış / Zincir Seti (VW Orijinal)",
+        "oem_kodu": "CT1139WP6",
+        "orijinal_marka": "VW Orijinal",
+        "orijinal_fiyat": 4600,
+        "muadil_marka": "INA / Gates",
+        "muadil_fiyat": 2950,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Devirdaim",
+        "parca_adi": "Devirdaim Su Pompası (VW Orijinal)",
+        "oem_kodu": "5N0965561A",
+        "orijinal_marka": "VW Orijinal",
+        "orijinal_fiyat": 2100,
+        "muadil_marka": "Graf / Valeo",
+        "muadil_fiyat": 1290,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Debriyaj Seti",
+        "parca_adi": "Debriyaj Baskı Balata Seti (VW Orijinal)",
+        "oem_kodu": "02A141165M",
+        "orijinal_marka": "VW Orijinal",
+        "orijinal_fiyat": 6950,
+        "muadil_marka": "LuK / Valeo",
+        "muadil_fiyat": 4490,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Manuel",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Volant (Otomatik)",
+        "parca_adi": "Otomatik Şanzıman Volantı (VW Orijinal)",
+        "oem_kodu": "03L105266CQ",
+        "orijinal_marka": "VW Orijinal",
+        "orijinal_fiyat": 11400,
+        "muadil_marka": "LuK / Sachs",
+        "muadil_fiyat": 7740,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Otomatik",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Enjektör",
+        "parca_adi": "Enjektör (VW Orijinal)",
+        "oem_kodu": "5050100319378",
+        "orijinal_marka": "VW Orijinal",
+        "orijinal_fiyat": 5350,
+        "muadil_marka": "Bosch / Delphi",
+        "muadil_fiyat": 3490,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Motor Takozu",
+        "parca_adi": "Sağ / Üst Motor Takozu (VW Orijinal)",
+        "oem_kodu": "N91246701",
+        "orijinal_marka": "VW Orijinal",
+        "orijinal_fiyat": 2450,
+        "muadil_marka": "Hutchinson / Corteco",
+        "muadil_fiyat": 1450,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Şanzıman Takozu",
+        "parca_adi": "Alt / Sol Şanzıman Takozu (VW Orijinal)",
+        "oem_kodu": "1K0199555M",
+        "orijinal_marka": "VW Orijinal",
+        "orijinal_fiyat": 1800,
+        "muadil_marka": "Lemförder / Swag",
+        "muadil_fiyat": 1020,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      }
+    ],
+    "kaynak_satir": "Volkswagen Caddy 1.6 TDI (2010-2015) WMI: WV1 Kasa: 2KN",
+    "v6_maks_oem": true
   }
 ]
