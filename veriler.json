@@ -1819,12 +1819,12 @@
         "parca_adi": "5W-30 DPF Uyumlu Partiküllü Motor Yağı (5L) (Castrol / Mobil 1)",
         "oem_kodu": "5W-30 ACEA C3",
         "orijinal_marka": "Castrol / Mobil 1",
-        "orijinal_fiyat": 4190,
+        "orijinal_fiyat": 2064,
         "muadil_marka": "Motul / Liqui Moly",
-        "muadil_fiyat": 3020,
+        "muadil_fiyat": 1767,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Yağ Filtresi",
@@ -1836,7 +1836,7 @@
         "muadil_fiyat": 420,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Hava Filtresi",
@@ -1848,7 +1848,7 @@
         "muadil_fiyat": 520,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Fren Balatası",
@@ -1860,31 +1860,31 @@
         "muadil_fiyat": 1450,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Fren Diski",
         "parca_adi": "Ön Fren Diski Takımı (VW Orijinal)",
         "oem_kodu": "NK314788SET",
         "orijinal_marka": "VW Orijinal",
-        "orijinal_fiyat": 4600,
+        "orijinal_fiyat": 2533,
         "muadil_marka": "Brembo / Bosch",
         "muadil_fiyat": 2900,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Triger Seti",
         "parca_adi": "Triger Kayış / Zincir Seti (VW Orijinal)",
         "oem_kodu": "K015678XS",
         "orijinal_marka": "VW Orijinal",
-        "orijinal_fiyat": 5190,
+        "orijinal_fiyat": 10902,
         "muadil_marka": "INA / Gates",
-        "muadil_fiyat": 3740,
+        "muadil_fiyat": 4500,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Devirdaim",
@@ -1896,7 +1896,7 @@
         "muadil_fiyat": 1650,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Debriyaj Seti",
@@ -1905,22 +1905,22 @@
         "orijinal_marka": "VW Orijinal",
         "orijinal_fiyat": 9200,
         "muadil_marka": "LuK / Valeo",
-        "muadil_fiyat": 5800,
+        "muadil_fiyat": 12409,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Manuel",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Volant (Otomatik)",
         "parca_adi": "Otomatik Şanzıman Volantı (VW Orijinal)",
         "oem_kodu": "3021600288",
         "orijinal_marka": "VW Orijinal",
-        "orijinal_fiyat": 15500,
+        "orijinal_fiyat": 35990,
         "muadil_marka": "LuK / Sachs",
         "muadil_fiyat": 10200,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Otomatik",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Enjektör",
@@ -1932,7 +1932,7 @@
         "muadil_fiyat": 13330,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Motor Takozu",
@@ -1944,19 +1944,19 @@
         "muadil_fiyat": 1950,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Şanzıman Takozu",
         "parca_adi": "Alt / Sol Şanzıman Takozu (VW Orijinal)",
         "oem_kodu": "5Q0199855N",
         "orijinal_marka": "VW Orijinal",
-        "orijinal_fiyat": 2400,
+        "orijinal_fiyat": 1788,
         "muadil_marka": "Lemförder / Swag",
         "muadil_fiyat": 1450,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       }
     ],
     "kaynak_satir": "Volkswagen Golf 7 1.6 TDI (2013-2020) - VIN WMI: WVW, Kasa: AU",
@@ -1985,7 +1985,8 @@
       "P": 2023,
       "R": 2024,
       "S": 2025
-    }
+    },
+    "marka_bazli_piyasa_fiyat": true
   },
   {
     "id": "volkswagen-golf-8-1-0-etsi",
@@ -2001,12 +2002,12 @@
         "parca_adi": "5W-30 Tam Sentetik Benzinli Motor Yağı (4L) (Castrol / Mobil 1)",
         "oem_kodu": "5W-30 API SN/SP",
         "orijinal_marka": "Castrol / Mobil 1",
-        "orijinal_fiyat": 4190,
+        "orijinal_fiyat": 2799,
         "muadil_marka": "Motul / Liqui Moly",
-        "muadil_fiyat": 3020,
+        "muadil_fiyat": 1625,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Yağ Filtresi",
@@ -2018,7 +2019,7 @@
         "muadil_fiyat": 420,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Hava Filtresi",
@@ -2030,7 +2031,7 @@
         "muadil_fiyat": 520,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Fren Balatası",
@@ -2039,70 +2040,70 @@
         "orijinal_marka": "VW Orijinal",
         "orijinal_fiyat": 2450,
         "muadil_marka": "TRW / Ferodo",
-        "muadil_fiyat": 1450,
+        "muadil_fiyat": 2474,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Fren Diski",
         "parca_adi": "Ön Fren Diski Takımı (VW Orijinal)",
         "oem_kodu": "DDF1305C",
         "orijinal_marka": "VW Orijinal",
-        "orijinal_fiyat": 4600,
+        "orijinal_fiyat": 12409,
         "muadil_marka": "Brembo / Bosch",
         "muadil_fiyat": 2900,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Triger Seti",
         "parca_adi": "Triger Kayış / Zincir Seti (VW Orijinal)",
         "oem_kodu": "05C198119",
         "orijinal_marka": "VW Orijinal",
-        "orijinal_fiyat": 6200,
+        "orijinal_fiyat": 3110,
         "muadil_marka": "INA / Gates",
         "muadil_fiyat": 3950,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Devirdaim",
         "parca_adi": "Devirdaim Su Pompası (VW Orijinal)",
         "oem_kodu": "GB11265",
         "orijinal_marka": "VW Orijinal",
-        "orijinal_fiyat": 36120,
+        "orijinal_fiyat": 21981,
         "muadil_marka": "Graf / Valeo",
-        "muadil_fiyat": 26010,
+        "muadil_fiyat": 13750,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Debriyaj Seti",
         "parca_adi": "Debriyaj Baskı Balata Seti (VW Orijinal)",
         "oem_kodu": "05C105266",
         "orijinal_marka": "VW Orijinal",
-        "orijinal_fiyat": 9200,
+        "orijinal_fiyat": 11816,
         "muadil_marka": "LuK / Valeo",
-        "muadil_fiyat": 5800,
+        "muadil_fiyat": 12409,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Manuel",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Volant (Otomatik)",
         "parca_adi": "Otomatik Şanzıman Volantı (VW Orijinal)",
         "oem_kodu": "5H0419089",
         "orijinal_marka": "VW Orijinal",
-        "orijinal_fiyat": 15500,
+        "orijinal_fiyat": 11816,
         "muadil_marka": "LuK / Sachs",
-        "muadil_fiyat": 10200,
+        "muadil_fiyat": 4500,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Otomatik",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Buji Takımı",
@@ -2114,7 +2115,7 @@
         "muadil_fiyat": 1350,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Motor Takozu",
@@ -2126,7 +2127,7 @@
         "muadil_fiyat": 1950,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Şanzıman Takozu",
@@ -2138,7 +2139,7 @@
         "muadil_fiyat": 1450,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       }
     ],
     "kaynak_satir": "Volkswagen Golf 8 1.0 eTSI (2020-2025) - VIN WMI: WVW, Kasa: CD",
@@ -2167,7 +2168,8 @@
       "P": 2023,
       "R": 2024,
       "S": 2025
-    }
+    },
+    "marka_bazli_piyasa_fiyat": true
   },
   {
     "id": "volkswagen-passat-b8-1-6-tdi",
@@ -2183,12 +2185,12 @@
         "parca_adi": "5W-30 DPF Uyumlu Partiküllü Motor Yağı (5L) (Castrol / Mobil 1)",
         "oem_kodu": "5W-30 ACEA C3",
         "orijinal_marka": "Castrol / Mobil 1",
-        "orijinal_fiyat": 2600,
+        "orijinal_fiyat": 2750,
         "muadil_marka": "Motul / Liqui Moly",
-        "muadil_fiyat": 2950,
+        "muadil_fiyat": 1625,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Yağ Filtresi",
@@ -2200,7 +2202,7 @@
         "muadil_fiyat": 420,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Hava Filtresi",
@@ -2212,7 +2214,7 @@
         "muadil_fiyat": 520,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Fren Balatası",
@@ -2221,58 +2223,58 @@
         "orijinal_marka": "VW Orijinal",
         "orijinal_fiyat": 2450,
         "muadil_marka": "TRW / Ferodo",
-        "muadil_fiyat": 1450,
+        "muadil_fiyat": 2474,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Fren Diski",
         "parca_adi": "Ön Fren Diski Takımı (VW Orijinal)",
         "oem_kodu": "5C0698151A",
         "orijinal_marka": "VW Orijinal",
-        "orijinal_fiyat": 4600,
+        "orijinal_fiyat": 9301,
         "muadil_marka": "Brembo / Bosch",
         "muadil_fiyat": 2900,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Triger Seti",
         "parca_adi": "Triger Kayış / Zincir Seti (VW Orijinal)",
         "oem_kodu": "88KW120HP",
         "orijinal_marka": "VW Orijinal",
-        "orijinal_fiyat": 6040,
+        "orijinal_fiyat": 2533,
         "muadil_marka": "INA / Gates",
-        "muadil_fiyat": 4350,
+        "muadil_fiyat": 4500,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Devirdaim",
         "parca_adi": "Devirdaim Su Pompası (VW Orijinal)",
         "oem_kodu": "88KW120HP",
         "orijinal_marka": "VW Orijinal",
-        "orijinal_fiyat": 2650,
+        "orijinal_fiyat": 1650,
         "muadil_marka": "Graf / Valeo",
-        "muadil_fiyat": 1650,
+        "muadil_fiyat": 1590,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Debriyaj Seti",
         "parca_adi": "Debriyaj Baskı Balata Seti (VW Orijinal)",
         "oem_kodu": "ADV1830129",
         "orijinal_marka": "VW Orijinal",
-        "orijinal_fiyat": 4380,
+        "orijinal_fiyat": 2533,
         "muadil_marka": "LuK / Valeo",
         "muadil_fiyat": 3150,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Manuel",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Volant (Otomatik)",
@@ -2284,7 +2286,7 @@
         "muadil_fiyat": 1800,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Otomatik",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Enjektör",
@@ -2293,10 +2295,10 @@
         "orijinal_marka": "VW Orijinal",
         "orijinal_fiyat": 28890,
         "muadil_marka": "Bosch / Delphi",
-        "muadil_fiyat": 20800,
+        "muadil_fiyat": 41860,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Motor Takozu",
@@ -2308,7 +2310,7 @@
         "muadil_fiyat": 1950,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Şanzıman Takozu",
@@ -2320,7 +2322,7 @@
         "muadil_fiyat": 1450,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       }
     ],
     "kaynak_satir": "Volkswagen Passat B8 1.6 TDI (2015-2022) - VIN WMI: WVW, Kasa: 3G",
@@ -2349,7 +2351,8 @@
       "P": 2023,
       "R": 2024,
       "S": 2025
-    }
+    },
+    "marka_bazli_piyasa_fiyat": true
   },
   {
     "id": "volkswagen-polo-1-4-tdi",
@@ -2365,12 +2368,12 @@
         "parca_adi": "5W-30 DPF Uyumlu Partiküllü Motor Yağı (5L) (Castrol / Mobil 1)",
         "oem_kodu": "5W-30 ACEA C3",
         "orijinal_marka": "Castrol / Mobil 1",
-        "orijinal_fiyat": 2600,
+        "orijinal_fiyat": 2799,
         "muadil_marka": "Motul / Liqui Moly",
         "muadil_fiyat": 2950,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Yağ Filtresi",
@@ -2382,7 +2385,7 @@
         "muadil_fiyat": 420,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Hava Filtresi",
@@ -2394,7 +2397,7 @@
         "muadil_fiyat": 520,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Fren Balatası",
@@ -2406,7 +2409,7 @@
         "muadil_fiyat": 1450,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Fren Diski",
@@ -2418,43 +2421,43 @@
         "muadil_fiyat": 2900,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Triger Seti",
         "parca_adi": "Triger Kayış / Zincir Seti (VW Orijinal)",
         "oem_kodu": "03C109469K",
         "orijinal_marka": "VW Orijinal",
-        "orijinal_fiyat": 6200,
+        "orijinal_fiyat": 3885,
         "muadil_marka": "INA / Gates",
         "muadil_fiyat": 3950,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Devirdaim",
         "parca_adi": "Devirdaim Su Pompası (VW Orijinal)",
         "oem_kodu": "04B121011D",
         "orijinal_marka": "VW Orijinal",
-        "orijinal_fiyat": 2650,
+        "orijinal_fiyat": 1835,
         "muadil_marka": "Graf / Valeo",
-        "muadil_fiyat": 1650,
+        "muadil_fiyat": 2184,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Debriyaj Seti",
         "parca_adi": "Debriyaj Baskı Balata Seti (VW Orijinal)",
         "oem_kodu": "04B141025",
         "orijinal_marka": "VW Orijinal",
-        "orijinal_fiyat": 9200,
+        "orijinal_fiyat": 9405,
         "muadil_marka": "LuK / Valeo",
-        "muadil_fiyat": 5800,
+        "muadil_fiyat": 12409,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Manuel",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Volant (Otomatik)",
@@ -2466,7 +2469,7 @@
         "muadil_fiyat": 10200,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Otomatik",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Enjektör",
@@ -2478,7 +2481,7 @@
         "muadil_fiyat": 13180,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Motor Takozu",
@@ -2487,22 +2490,22 @@
         "orijinal_marka": "VW Orijinal",
         "orijinal_fiyat": 3200,
         "muadil_marka": "Hutchinson / Corteco",
-        "muadil_fiyat": 1950,
+        "muadil_fiyat": 1399,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Şanzıman Takozu",
         "parca_adi": "Alt / Sol Şanzıman Takozu (VW Orijinal)",
         "oem_kodu": "6Q0199851AR",
         "orijinal_marka": "VW Orijinal",
-        "orijinal_fiyat": 2400,
+        "orijinal_fiyat": 1788,
         "muadil_marka": "Lemförder / Swag",
         "muadil_fiyat": 1450,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       }
     ],
     "kaynak_satir": "Volkswagen Polo 1.4 TDI (2014-2017) - VIN WMI: WVW, Kasa: 6C",
@@ -2530,7 +2533,8 @@
       "P": 2023,
       "R": 2024,
       "S": 2025
-    }
+    },
+    "marka_bazli_piyasa_fiyat": true
   },
   {
     "id": "volkswagen-tiguan-1-5-tsi",
@@ -2546,24 +2550,24 @@
         "parca_adi": "5W-30 Tam Sentetik Benzinli Motor Yağı (4L) (Castrol / Mobil 1)",
         "oem_kodu": "5W-30 API SN/SP",
         "orijinal_marka": "Castrol / Mobil 1",
-        "orijinal_fiyat": 2600,
+        "orijinal_fiyat": 2750,
         "muadil_marka": "Motul / Liqui Moly",
         "muadil_fiyat": 2950,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Yağ Filtresi",
         "parca_adi": "Orijinal Tip Yağ Filtresi (VW Orijinal)",
         "oem_kodu": "90140025",
         "orijinal_marka": "VW Orijinal",
-        "orijinal_fiyat": 650,
+        "orijinal_fiyat": 1665,
         "muadil_marka": "Mann Filter",
         "muadil_fiyat": 420,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Hava Filtresi",
@@ -2575,43 +2579,43 @@
         "muadil_fiyat": 520,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Fren Balatası",
         "parca_adi": "Ön Fren Balata Takımı (VW Orijinal)",
         "oem_kodu": "MGA56403",
         "orijinal_marka": "VW Orijinal",
-        "orijinal_fiyat": 2450,
+        "orijinal_fiyat": 3885,
         "muadil_marka": "TRW / Ferodo",
         "muadil_fiyat": 1450,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Fren Diski",
         "parca_adi": "Ön Fren Diski Takımı (VW Orijinal)",
         "oem_kodu": "BG5166C",
         "orijinal_marka": "VW Orijinal",
-        "orijinal_fiyat": 13490,
+        "orijinal_fiyat": 12409,
         "muadil_marka": "Brembo / Bosch",
-        "muadil_fiyat": 9710,
+        "muadil_fiyat": 12409,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Triger Seti",
         "parca_adi": "Triger Kayış / Zincir Seti (VW Orijinal)",
         "oem_kodu": "K055680XS",
         "orijinal_marka": "VW Orijinal",
-        "orijinal_fiyat": 6200,
+        "orijinal_fiyat": 3885,
         "muadil_marka": "INA / Gates",
-        "muadil_fiyat": 3950,
+        "muadil_fiyat": 4500,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Devirdaim",
@@ -2620,46 +2624,46 @@
         "orijinal_marka": "VW Orijinal",
         "orijinal_fiyat": 2650,
         "muadil_marka": "Graf / Valeo",
-        "muadil_fiyat": 1650,
+        "muadil_fiyat": 4500,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Debriyaj Seti",
         "parca_adi": "Debriyaj Baskı Balata Seti (VW Orijinal)",
         "oem_kodu": "Sorgulanacak",
         "orijinal_marka": "VW Orijinal",
-        "orijinal_fiyat": 9200,
+        "orijinal_fiyat": 9950,
         "muadil_marka": "LuK / Valeo",
-        "muadil_fiyat": 5800,
+        "muadil_fiyat": 8376,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Manuel",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Volant (Otomatik)",
         "parca_adi": "Otomatik Şanzıman Volantı (VW Orijinal)",
         "oem_kodu": "5H0419089EQ",
         "orijinal_marka": "VW Orijinal",
-        "orijinal_fiyat": 15500,
+        "orijinal_fiyat": 13750,
         "muadil_marka": "LuK / Sachs",
-        "muadil_fiyat": 10200,
+        "muadil_fiyat": 12409,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Otomatik",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Buji Takımı",
         "parca_adi": "Buji Takımı (VW Orijinal)",
         "oem_kodu": "05E905602",
         "orijinal_marka": "VW Orijinal",
-        "orijinal_fiyat": 2200,
+        "orijinal_fiyat": 3885,
         "muadil_marka": "NGK / Bosch",
         "muadil_fiyat": 1350,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Motor Takozu",
@@ -2671,7 +2675,7 @@
         "muadil_fiyat": 1950,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Şanzıman Takozu",
@@ -2683,7 +2687,7 @@
         "muadil_fiyat": 1450,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       }
     ],
     "kaynak_satir": "Volkswagen Tiguan 1.5 TSI (2018-2024) - VIN WMI: WVG, Kasa: AD1",
@@ -2709,7 +2713,8 @@
       "P": 2023,
       "R": 2024,
       "S": 2025
-    }
+    },
+    "marka_bazli_piyasa_fiyat": true
   },
   {
     "id": "ford-focus-3-1-5-tdci",
@@ -2725,12 +2730,12 @@
         "parca_adi": "5W-30 DPF Uyumlu Partiküllü Motor Yağı (5L) (Castrol / Mobil 1)",
         "oem_kodu": "5W-30 ACEA C3",
         "orijinal_marka": "Castrol / Mobil 1",
-        "orijinal_fiyat": 4190,
+        "orijinal_fiyat": 2750,
         "muadil_marka": "Motul / Liqui Moly",
-        "muadil_fiyat": 3020,
+        "muadil_fiyat": 1625,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Yağ Filtresi",
@@ -2742,7 +2747,7 @@
         "muadil_fiyat": 420,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Hava Filtresi",
@@ -2754,19 +2759,19 @@
         "muadil_fiyat": 520,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Fren Balatası",
         "parca_adi": "Ön Fren Balata Takımı (FoMoCo Orijinal)",
         "oem_kodu": "VKBP80151",
         "orijinal_marka": "FoMoCo Orijinal",
-        "orijinal_fiyat": 2450,
+        "orijinal_fiyat": 1770,
         "muadil_marka": "TRW / Ferodo",
         "muadil_fiyat": 1450,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Fren Diski",
@@ -2778,19 +2783,19 @@
         "muadil_fiyat": 2900,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Triger Seti",
         "parca_adi": "Triger Kayış / Zincir Seti (FoMoCo Orijinal)",
         "oem_kodu": "1684448180",
         "orijinal_marka": "FoMoCo Orijinal",
-        "orijinal_fiyat": 6200,
+        "orijinal_fiyat": 10533,
         "muadil_marka": "INA / Gates",
         "muadil_fiyat": 3950,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Devirdaim",
@@ -2802,19 +2807,19 @@
         "muadil_fiyat": 1650,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Debriyaj Seti",
         "parca_adi": "Debriyaj Baskı Balata Seti (FoMoCo Orijinal)",
         "oem_kodu": "AV617A564BF",
         "orijinal_marka": "FoMoCo Orijinal",
-        "orijinal_fiyat": 9200,
+        "orijinal_fiyat": 5626,
         "muadil_marka": "LuK / Valeo",
         "muadil_fiyat": 5800,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Manuel",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Volant (Otomatik)",
@@ -2826,7 +2831,7 @@
         "muadil_fiyat": 10200,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Otomatik",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Enjektör",
@@ -2838,7 +2843,7 @@
         "muadil_fiyat": 4900,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Motor Takozu",
@@ -2850,7 +2855,7 @@
         "muadil_fiyat": 1950,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Şanzıman Takozu",
@@ -2862,7 +2867,7 @@
         "muadil_fiyat": 1450,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       }
     ],
     "kaynak_satir": "Ford Focus 3 1.5 TDCi (2015-2018) - VIN WMI: WF0, Kasa: DYB",
@@ -2891,7 +2896,8 @@
       "P": 2023,
       "R": 2024,
       "S": 2025
-    }
+    },
+    "marka_bazli_piyasa_fiyat": true
   },
   {
     "id": "ford-focus-4-1-5-ecoblue",
@@ -2907,12 +2913,12 @@
         "parca_adi": "5W-30 DPF Uyumlu Partiküllü Motor Yağı (5L) (Castrol / Mobil 1)",
         "oem_kodu": "5W-30 ACEA C3",
         "orijinal_marka": "Castrol / Mobil 1",
-        "orijinal_fiyat": 2600,
+        "orijinal_fiyat": 2750,
         "muadil_marka": "Motul / Liqui Moly",
-        "muadil_fiyat": 2950,
+        "muadil_fiyat": 1625,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Yağ Filtresi",
@@ -2921,10 +2927,10 @@
         "orijinal_marka": "FoMoCo Orijinal",
         "orijinal_fiyat": 1750,
         "muadil_marka": "Mann Filter",
-        "muadil_fiyat": 1260,
+        "muadil_fiyat": 1700,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Hava Filtresi",
@@ -2936,7 +2942,7 @@
         "muadil_fiyat": 520,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Fren Balatası",
@@ -2948,19 +2954,19 @@
         "muadil_fiyat": 1450,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Fren Diski",
         "parca_adi": "Ön Fren Diski Takımı (FoMoCo Orijinal)",
         "oem_kodu": "100012429517",
         "orijinal_marka": "FoMoCo Orijinal",
-        "orijinal_fiyat": 4600,
+        "orijinal_fiyat": 9405,
         "muadil_marka": "Brembo / Bosch",
         "muadil_fiyat": 2900,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Triger Seti",
@@ -2969,82 +2975,82 @@
         "orijinal_marka": "FoMoCo Orijinal",
         "orijinal_fiyat": 6200,
         "muadil_marka": "INA / Gates",
-        "muadil_fiyat": 3950,
+        "muadil_fiyat": 9499,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Devirdaim",
         "parca_adi": "Devirdaim Su Pompası (FoMoCo Orijinal)",
         "oem_kodu": "0445010780",
         "orijinal_marka": "FoMoCo Orijinal",
-        "orijinal_fiyat": 2650,
+        "orijinal_fiyat": 3255,
         "muadil_marka": "Graf / Valeo",
         "muadil_fiyat": 1650,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Debriyaj Seti",
         "parca_adi": "Debriyaj Baskı Balata Seti (FoMoCo Orijinal)",
         "oem_kodu": "FOCU2018",
         "orijinal_marka": "FoMoCo Orijinal",
-        "orijinal_fiyat": 9200,
+        "orijinal_fiyat": 7739,
         "muadil_marka": "LuK / Valeo",
         "muadil_fiyat": 5800,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Manuel",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Volant (Otomatik)",
         "parca_adi": "Otomatik Şanzıman Volantı (FoMoCo Orijinal)",
         "oem_kodu": "JX7B3600ME",
         "orijinal_marka": "FoMoCo Orijinal",
-        "orijinal_fiyat": 15500,
+        "orijinal_fiyat": 10902,
         "muadil_marka": "LuK / Sachs",
         "muadil_fiyat": 10200,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Otomatik",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Enjektör",
         "parca_adi": "Enjektör (FoMoCo Orijinal)",
         "oem_kodu": "MT765J281AA",
         "orijinal_marka": "FoMoCo Orijinal",
-        "orijinal_fiyat": 7800,
+        "orijinal_fiyat": 6879,
         "muadil_marka": "Bosch / Delphi",
         "muadil_fiyat": 4900,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Motor Takozu",
         "parca_adi": "Sağ / Üst Motor Takozu (FoMoCo Orijinal)",
         "oem_kodu": "DE2374003",
         "orijinal_marka": "FoMoCo Orijinal",
-        "orijinal_fiyat": 3200,
+        "orijinal_fiyat": 2500,
         "muadil_marka": "Hutchinson / Corteco",
         "muadil_fiyat": 1950,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Şanzıman Takozu",
         "parca_adi": "Alt / Sol Şanzıman Takozu (FoMoCo Orijinal)",
         "oem_kodu": "49219088",
         "orijinal_marka": "FoMoCo Orijinal",
-        "orijinal_fiyat": 2400,
+        "orijinal_fiyat": 4500,
         "muadil_marka": "Lemförder / Swag",
         "muadil_fiyat": 1450,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       }
     ],
     "kaynak_satir": "Ford Focus 4 1.5 EcoBlue (2018-2024) - VIN WMI: WF0, Kasa: DEH",
@@ -3073,7 +3079,8 @@
       "P": 2023,
       "R": 2024,
       "S": 2025
-    }
+    },
+    "marka_bazli_piyasa_fiyat": true
   },
   {
     "id": "ford-fiesta-1-4-tdci",
@@ -3089,12 +3096,12 @@
         "parca_adi": "5W-30 DPF Uyumlu Partiküllü Motor Yağı (5L) (Castrol / Mobil 1)",
         "oem_kodu": "5W-30 ACEA C3",
         "orijinal_marka": "Castrol / Mobil 1",
-        "orijinal_fiyat": 4190,
+        "orijinal_fiyat": 2750,
         "muadil_marka": "Motul / Liqui Moly",
         "muadil_fiyat": 3020,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Yağ Filtresi",
@@ -3106,19 +3113,19 @@
         "muadil_fiyat": 420,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Hava Filtresi",
         "parca_adi": "Motor Hava Filtresi (FoMoCo Orijinal)",
         "oem_kodu": "8V219601AA",
         "orijinal_marka": "FoMoCo Orijinal",
-        "orijinal_fiyat": 850,
+        "orijinal_fiyat": 1453,
         "muadil_marka": "Mann / Filtron",
         "muadil_fiyat": 520,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Fren Balatası",
@@ -3127,22 +3134,22 @@
         "orijinal_marka": "FoMoCo Orijinal",
         "orijinal_fiyat": 2450,
         "muadil_marka": "TRW / Ferodo",
-        "muadil_fiyat": 1450,
+        "muadil_fiyat": 2339,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Fren Diski",
         "parca_adi": "Ön Fren Diski Takımı (FoMoCo Orijinal)",
         "oem_kodu": "20092010",
         "orijinal_marka": "FoMoCo Orijinal",
-        "orijinal_fiyat": 4600,
+        "orijinal_fiyat": 10533,
         "muadil_marka": "Brembo / Bosch",
         "muadil_fiyat": 2900,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Triger Seti",
@@ -3154,19 +3161,19 @@
         "muadil_fiyat": 3950,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Devirdaim",
         "parca_adi": "Devirdaim Su Pompası (FoMoCo Orijinal)",
         "oem_kodu": "20022009",
         "orijinal_marka": "FoMoCo Orijinal",
-        "orijinal_fiyat": 2650,
+        "orijinal_fiyat": 4159,
         "muadil_marka": "Graf / Valeo",
         "muadil_fiyat": 1650,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Debriyaj Seti",
@@ -3175,10 +3182,10 @@
         "orijinal_marka": "FoMoCo Orijinal",
         "orijinal_fiyat": 9200,
         "muadil_marka": "LuK / Valeo",
-        "muadil_fiyat": 5800,
+        "muadil_fiyat": 9279,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Manuel",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Volant (Otomatik)",
@@ -3187,22 +3194,22 @@
         "orijinal_marka": "FoMoCo Orijinal",
         "orijinal_fiyat": 15500,
         "muadil_marka": "LuK / Sachs",
-        "muadil_fiyat": 10200,
+        "muadil_fiyat": 16295,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Otomatik",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Enjektör",
         "parca_adi": "Enjektör (FoMoCo Orijinal)",
         "oem_kodu": "9663429280",
         "orijinal_marka": "FoMoCo Orijinal",
-        "orijinal_fiyat": 7800,
+        "orijinal_fiyat": 4500,
         "muadil_marka": "Bosch / Delphi",
         "muadil_fiyat": 4900,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Motor Takozu",
@@ -3214,7 +3221,7 @@
         "muadil_fiyat": 1950,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Şanzıman Takozu",
@@ -3226,7 +3233,7 @@
         "muadil_fiyat": 1450,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       }
     ],
     "kaynak_satir": "Ford Fiesta 1.4 TDCi (2009-2017) - VIN WMI: WF0, Kasa: JA8",
@@ -3254,7 +3261,8 @@
       "P": 2023,
       "R": 2024,
       "S": 2025
-    }
+    },
+    "marka_bazli_piyasa_fiyat": true
   },
   {
     "id": "ford-courier-1-5-tdci",
@@ -3275,7 +3283,7 @@
         "muadil_fiyat": 2950,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Yağ Filtresi",
@@ -3287,7 +3295,7 @@
         "muadil_fiyat": 420,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Hava Filtresi",
@@ -3299,7 +3307,7 @@
         "muadil_fiyat": 520,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Fren Balatası",
@@ -3311,7 +3319,7 @@
         "muadil_fiyat": 1450,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Fren Diski",
@@ -3323,7 +3331,7 @@
         "muadil_fiyat": 2900,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Triger Seti",
@@ -3332,10 +3340,10 @@
         "orijinal_marka": "FoMoCo Orijinal",
         "orijinal_fiyat": 17660,
         "muadil_marka": "INA / Gates",
-        "muadil_fiyat": 12710,
+        "muadil_fiyat": 9301,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Devirdaim",
@@ -3347,7 +3355,7 @@
         "muadil_fiyat": 1370,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Debriyaj Seti",
@@ -3356,34 +3364,34 @@
         "orijinal_marka": "FoMoCo Orijinal",
         "orijinal_fiyat": 9200,
         "muadil_marka": "LuK / Valeo",
-        "muadil_fiyat": 5800,
+        "muadil_fiyat": 14348,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Manuel",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Volant (Otomatik)",
         "parca_adi": "Otomatik Şanzıman Volantı (FoMoCo Orijinal)",
         "oem_kodu": "9810698080",
         "orijinal_marka": "FoMoCo Orijinal",
-        "orijinal_fiyat": 15500,
+        "orijinal_fiyat": 10533,
         "muadil_marka": "LuK / Sachs",
-        "muadil_fiyat": 10200,
+        "muadil_fiyat": 12409,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Otomatik",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Enjektör",
         "parca_adi": "Enjektör (FoMoCo Orijinal)",
         "oem_kodu": "0445110489",
         "orijinal_marka": "FoMoCo Orijinal",
-        "orijinal_fiyat": 7800,
+        "orijinal_fiyat": 16740,
         "muadil_marka": "Bosch / Delphi",
         "muadil_fiyat": 4900,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Motor Takozu",
@@ -3392,10 +3400,10 @@
         "orijinal_marka": "FoMoCo Orijinal",
         "orijinal_fiyat": 3200,
         "muadil_marka": "Hutchinson / Corteco",
-        "muadil_fiyat": 1950,
+        "muadil_fiyat": 4438,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Şanzıman Takozu",
@@ -3404,10 +3412,10 @@
         "orijinal_marka": "FoMoCo Orijinal",
         "orijinal_fiyat": 1880,
         "muadil_marka": "Lemförder / Swag",
-        "muadil_fiyat": 1350,
+        "muadil_fiyat": 1349,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       }
     ],
     "kaynak_satir": "Ford Courier 1.5 TDCi (2014-2023) - VIN WMI: WF0, Kasa: B460",
@@ -3433,7 +3441,8 @@
       "P": 2023,
       "R": 2024,
       "S": 2025
-    }
+    },
+    "marka_bazli_piyasa_fiyat": true
   },
   {
     "id": "ford-puma-1-0-ecoboost",
@@ -3449,12 +3458,12 @@
         "parca_adi": "5W-30 Tam Sentetik Benzinli Motor Yağı (4L) (Castrol / Mobil 1)",
         "oem_kodu": "5W-30 API SN/SP",
         "orijinal_marka": "Castrol / Mobil 1",
-        "orijinal_fiyat": 4190,
+        "orijinal_fiyat": 2750,
         "muadil_marka": "Motul / Liqui Moly",
         "muadil_fiyat": 3020,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Yağ Filtresi",
@@ -3466,7 +3475,7 @@
         "muadil_fiyat": 420,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Hava Filtresi",
@@ -3478,7 +3487,7 @@
         "muadil_fiyat": 520,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Fren Balatası",
@@ -3490,19 +3499,19 @@
         "muadil_fiyat": 1450,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Fren Diski",
         "parca_adi": "Ön Fren Diski Takımı (FoMoCo Orijinal)",
         "oem_kodu": "2384229",
         "orijinal_marka": "FoMoCo Orijinal",
-        "orijinal_fiyat": 4600,
+        "orijinal_fiyat": 2500,
         "muadil_marka": "Brembo / Bosch",
         "muadil_fiyat": 2900,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Triger Seti",
@@ -3514,7 +3523,7 @@
         "muadil_fiyat": 3950,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Devirdaim",
@@ -3526,7 +3535,7 @@
         "muadil_fiyat": 1650,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Debriyaj Seti",
@@ -3538,43 +3547,43 @@
         "muadil_fiyat": 5800,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Manuel",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Volant (Otomatik)",
         "parca_adi": "Otomatik Şanzıman Volantı (FoMoCo Orijinal)",
         "oem_kodu": "PBCM5G6090GF",
         "orijinal_marka": "FoMoCo Orijinal",
-        "orijinal_fiyat": 15500,
+        "orijinal_fiyat": 13750,
         "muadil_marka": "LuK / Sachs",
-        "muadil_fiyat": 10200,
+        "muadil_fiyat": 12409,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Otomatik",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Buji Takımı",
         "parca_adi": "Buji Takımı (FoMoCo Orijinal)",
         "oem_kodu": "H6BG12405AA",
         "orijinal_marka": "FoMoCo Orijinal",
-        "orijinal_fiyat": 2200,
+        "orijinal_fiyat": 3255,
         "muadil_marka": "NGK / Bosch",
         "muadil_fiyat": 1350,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Motor Takozu",
         "parca_adi": "Sağ / Üst Motor Takozu (FoMoCo Orijinal)",
         "oem_kodu": "2009270",
         "orijinal_marka": "FoMoCo Orijinal",
-        "orijinal_fiyat": 3200,
+        "orijinal_fiyat": 4500,
         "muadil_marka": "Hutchinson / Corteco",
         "muadil_fiyat": 1950,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Şanzıman Takozu",
@@ -3586,7 +3595,7 @@
         "muadil_fiyat": 4010,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       }
     ],
     "kaynak_satir": "Ford Puma 1.0 EcoBoost (2020-2025) - VIN WMI: WF0, Kasa: J2K",
@@ -3611,7 +3620,8 @@
       "P": 2023,
       "R": 2024,
       "S": 2025
-    }
+    },
+    "marka_bazli_piyasa_fiyat": true
   },
   {
     "id": "opel-astra-j-1-6-cdti",
