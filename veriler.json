@@ -626,5 +626,162 @@
     ],
     "kaynak_satir": "Renault Clio V 1.0 TCe (2019-2025) - VIN WMI: VF1, Kasa: BJA",
     "v6_maks_oem": true
+  },
+  {
+    "id": "renault-fluence-1-5-dci",
+    "marka": "Renault",
+    "model": "Fluence 1.5 dCi",
+    "yil_baslangic": 2009,
+    "yil_bitis": 2016,
+    "vin_wmi": "VF1",
+    "vin_kasa_kodu": "L30",
+    "parcalar": [
+      {
+        "kategori": "Yağ",
+        "parca_adi": "5W-30 DPF Uyumlu Partiküllü Motor Yağı (5L) (Elf / Castrol)",
+        "oem_kodu": "5W-30 ACEA C3",
+        "orijinal_marka": "Elf / Castrol",
+        "orijinal_fiyat": 1450,
+        "muadil_marka": "Motul / Liqui Moly",
+        "muadil_fiyat": 1150,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Yağ Filtresi",
+        "parca_adi": "Orijinal Tip Yağ Filtresi (Mais Orijinal)",
+        "oem_kodu": "8200768927",
+        "orijinal_marka": "Mais Orijinal",
+        "orijinal_fiyat": 480,
+        "muadil_marka": "Mann Filter",
+        "muadil_fiyat": 290,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Hava Filtresi",
+        "parca_adi": "Motor Hava Filtresi (Mais Orijinal)",
+        "oem_kodu": "8200820859",
+        "orijinal_marka": "Mais Orijinal",
+        "orijinal_fiyat": 770,
+        "muadil_marka": "Mann / Filtron",
+        "muadil_fiyat": 450,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Fren Balatası",
+        "parca_adi": "Ön Fren Balata Takımı (Mais Orijinal)",
+        "oem_kodu": "0986494441",
+        "orijinal_marka": "Mais Orijinal",
+        "orijinal_fiyat": 2000,
+        "muadil_marka": "TRW / Ferodo",
+        "muadil_fiyat": 1190,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Fren Diski",
+        "parca_adi": "Ön Fren Diski Takımı (Mais Orijinal)",
+        "oem_kodu": "402060010R",
+        "orijinal_marka": "Mais Orijinal",
+        "orijinal_fiyat": 3400,
+        "muadil_marka": "Brembo / Bosch",
+        "muadil_fiyat": 2150,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Triger Seti",
+        "parca_adi": "Triger Kayış / Zincir Seti (Mais Orijinal)",
+        "oem_kodu": "7701477028",
+        "orijinal_marka": "Mais Orijinal",
+        "orijinal_fiyat": 4750,
+        "muadil_marka": "INA / Gates",
+        "muadil_fiyat": 3040,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Devirdaim",
+        "parca_adi": "Devirdaim Su Pompası (Mais Orijinal)",
+        "oem_kodu": "20092013",
+        "orijinal_marka": "Mais Orijinal",
+        "orijinal_fiyat": 1950,
+        "muadil_marka": "Graf / Valeo",
+        "muadil_fiyat": 1200,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Debriyaj Seti",
+        "parca_adi": "Debriyaj Baskı Balata Seti (Mais Orijinal)",
+        "oem_kodu": "20092013",
+        "orijinal_marka": "Mais Orijinal",
+        "orijinal_fiyat": 6700,
+        "muadil_marka": "LuK / Valeo",
+        "muadil_fiyat": 4340,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Manuel",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Volant (Otomatik)",
+        "parca_adi": "Otomatik Şanzıman Volantı (Mais Orijinal)",
+        "oem_kodu": "920410803",
+        "orijinal_marka": "Mais Orijinal",
+        "orijinal_fiyat": 11400,
+        "muadil_marka": "LuK / Sachs",
+        "muadil_fiyat": 7740,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Otomatik",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Enjektör",
+        "parca_adi": "Enjektör (Mais Orijinal)",
+        "oem_kodu": "20092016",
+        "orijinal_marka": "Mais Orijinal",
+        "orijinal_fiyat": 5300,
+        "muadil_marka": "Bosch / Delphi",
+        "muadil_fiyat": 3460,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Motor Takozu",
+        "parca_adi": "Sağ / Üst Motor Takozu (Mais Orijinal)",
+        "oem_kodu": "RGEM35035",
+        "orijinal_marka": "Mais Orijinal",
+        "orijinal_fiyat": 2600,
+        "muadil_marka": "Hutchinson / Corteco",
+        "muadil_fiyat": 1540,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Şanzıman Takozu",
+        "parca_adi": "Alt / Sol Şanzıman Takozu (Mais Orijinal)",
+        "oem_kodu": "20092013",
+        "orijinal_marka": "Mais Orijinal",
+        "orijinal_fiyat": 2000,
+        "muadil_marka": "Lemförder / Swag",
+        "muadil_fiyat": 1140,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      }
+    ],
+    "kaynak_satir": "Renault Fluence 1.5 dCi (2009-2016) - VIN WMI: VF1, Kasa: L30",
+    "v6_maks_oem": true
   }
 ]
