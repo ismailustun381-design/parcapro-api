@@ -1,4 +1,50 @@
 Renault Megane IV 1.3 TCe (2018-2025) - VIN WMI: VF1, Kasa: RFB
 Renault Megane II 1.5 dCi (2003-2009) - VIN WMI: VF1, Kasa: BM0
+Renault Clio IV 1.5 dCi (2012-2019) - VIN WMI: VF1, Kasa: BH
+Renault Clio V 1.0 TCe (2019-2025) - VIN WMI: VF1, Kasa: BJA
+Renault Fluence 1.5 dCi (2009-2016) - VIN WMI: VF1, Kasa: L30
 Fiat Egea 1.3 Multijet (2015-2025) - VIN WMI: ZFA, Kasa: 356
+Fiat Egea 1.4 Fire (2015-2025) - VIN WMI: ZFA, Kasa: 356
+Fiat Linea 1.3 Multijet (2007-2017) - VIN WMI: ZFA, Kasa: 323
+Fiat Doblo III 1.6 Multijet (2010-2022) - VIN WMI: ZFA, Kasa: 263
+Fiat Fiorino 1.3 Multijet (2008-2024) - VIN WMI: ZFA, Kasa: 225
 Volkswagen Golf 7 1.6 TDI (2013-2020) - VIN WMI: WVW, Kasa: AU
+Volkswagen Golf 8 1.0 eTSI (2020-2025) - VIN WMI: WVW, Kasa: CD
+Volkswagen Passat B8 1.6 TDI (2015-2022) - VIN WMI: WVW, Kasa: 3G
+Volkswagen Polo 1.4 TDI (2014-2017) - VIN WMI: WVW, Kasa: 6C
+Volkswagen Tiguan 1.5 TSI (2018-2024) - VIN WMI: WVG, Kasa: AD1
+Ford Focus 3 1.5 TDCi (2015-2018) - VIN WMI: WF0, Kasa: DYB
+Ford Focus 4 1.5 EcoBlue (2018-2024) - VIN WMI: WF0, Kasa: DEH
+Ford Fiesta 1.4 TDCi (2009-2017) - VIN WMI: WF0, Kasa: JA8
+Ford Courier 1.5 TDCi (2014-2023) - VIN WMI: WF0, Kasa: B460
+Ford Puma 1.0 EcoBoost (2020-2025) - VIN WMI: WF0, Kasa: J2K
+Opel Astra J 1.6 CDTI (2010-2016) - VIN WMI: W0L, Kasa: P10
+Opel Astra K 1.6 CDTI (2016-2021) - VIN WMI: W0V, Kasa: B16
+Opel Corsa E 1.4 Benzin (2015-2019) - VIN WMI: W0L, Kasa: X15
+Opel Corsa F 1.2 Turbo (2020-2025) - VIN WMI: VXK, Kasa: UPH
+Opel Insignia B 1.6 CDTI (2017-2022) - VIN WMI: W0V, Kasa: Z18
+Toyota Corolla 1.6 Valvematic (2013-2018) - VIN WMI: NMT, Kasa: E180
+Toyota Corolla 1.5 Dream (2019-2025) - VIN WMI: NMT, Kasa: E210
+Toyota Corolla 1.8 Hybrid (2019-2025) - VIN WMI: NMT, Kasa: ZWE211
+Toyota Yaris 1.5 Hybrid (2020-2025) - VIN WMI: VNK, Kasa: XP210
+Toyota C-HR 1.8 Hybrid (2017-2024) - VIN WMI: NMT, Kasa: ZYX10
+Hyundai i20 1.4 MPI (2014-2020) - VIN WMI: NLH, Kasa: GB
+Hyundai i20 1.4 MPI Yeni (2020-2025) - VIN WMI: NLH, Kasa: BC3
+Hyundai Accent Blue 1.6 CRDi (2011-2018) - VIN WMI: KMH, Kasa: RB
+Hyundai Tucson 1.6 CRDi (2018-2021) - VIN WMI: TMA, Kasa: TL
+Hyundai Bayon 1.4 MPI (2021-2025) - VIN WMI: NLH, Kasa: BC3C
+Peugeot 301 1.6 HDi (2012-2020) - VIN WMI: VF3, Kasa: DD
+Peugeot 208 1.2 PureTech (2019-2025) - VIN WMI: VR3, Kasa: UPH
+Peugeot 308 1.5 BlueHDi (2018-2021) - VIN WMI: VF3, Kasa: L3
+Peugeot 2008 1.5 BlueHDi (2020-2025) - VIN WMI: VR3, Kasa: USH
+Peugeot 3008 1.5 BlueHDi (2018-2024) - VIN WMI: VF3, Kasa: M4
+Dacia Duster 1.5 dCi (2013-2017) - VIN WMI: UU1, Kasa: HS
+Dacia Duster 1.5 Blue dCi (2018-2024) - VIN WMI: VF1, Kasa: HM
+Dacia Sandero Stepway 0.9 TCe (2013-2020) - VIN WMI: UU1, Kasa: 5S
+Dacia Sandero Stepway 1.0 TCe (2021-2025) - VIN WMI: UU1, Kasa: DJF
+Dacia Lodgy 1.5 dCi (2013-2021) - VIN WMI: UU1, Kasa: JS
+Honda Civic FC5 1.6 i-VTEC (2016-2021) - VIN WMI: NLA, Kasa: FC5
+Honda Civic FE1 1.5 VTEC Turbo (2021-2025) - VIN WMI: JHM, Kasa: FE1
+Honda City 1.5 i-VTEC (2021-2025) - VIN WMI: MRH, Kasa: GN2
+Honda Jazz 1.5 e:HEV Hybrid (2020-2025) - VIN WMI: JHM, Kasa: GR3
+Honda CR-V 1.5 VTEC Turbo (2018-2023) - VIN WMI: JHM, Kasa: RW1

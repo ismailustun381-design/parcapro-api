@@ -73,5 +73,31 @@
         "son_guncelleme": "2027-01-01"
       }
     ]
+  },
+  {
+    "id": "arac-id",
+    "marka": "Renault",
+    "model": "Megane II 1.5 dCi",
+    "yil_baslangic": 2003,
+    "yil_bitis": 2009,
+    "vin_wmi": "VF1",
+    "vin_kasa_kodu": "BM0",
+    "parcalar": [
+      {
+        "kategori": "Motor Yağı",
+        "parca_adi": "5W-30 Motor Yağı 4L",
+        "oem_kodu": "7711943681",
+        "orijinal_fiyat": 1450,
+        "muadil_marka": "Castrol",
+        "muadil_fiyat": 1100,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "satici_adi": "Yetkili Satıcı",
+        "satis_linki": "https://google.com",
+        "sponsorlu": true,
+        "son_guncelleme": "2027-01-01"
+      }
+    ],
+    "kaynak_satir": "Renault Megane II 1.5 dCi (2003-2009) - VIN WMI: VF1, Kasa: BM0"
   }
 ]
