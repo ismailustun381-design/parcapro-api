@@ -8,7 +8,7 @@ import requests
 os.chdir(r"C:\Users\İ7\Desktop\parcapro-api")
 
 OLLAMA_URL = "http://localhost:11434/api/generate"
-MODEL_NAME = "qwen2.5:1.5b"
+MODEL_NAME = "qwen2.5:3b"
 HEDEF_DOSYA = "hedef_araclar.txt"
 CIKTI_DOSYA = "veriler.json"
 
@@ -25,11 +25,32 @@ def mevcut_verileri_oku():
       return []
   return []
 
+def arac_bilgisi_ayikla(satir):
+  marka = satir.split()[0]
+  model = satir.split("(")[0].replace(marka, "", 1).strip()
+  yillar = re.search(r"\((\d{4})-(\d{4})\)", satir)
+  yil_bas = int(yillar.group(1)) if yillar else 2015
+  yil_bit = int(yillar.group(2)) if yillar else 2025
+  wmi = re.search(r"WMI:\s*([A-Z0-9]+)", satir)
+  kasa = re.search(r"Kasa:\s*([A-Z0-9]+)", satir)
+  arac_id = re.sub(r"[^a-z0-9]+", "-", f"{marka}-{model}".lower()).strip("-")
+  return {
+      "id": arac_id,
+      "marka": marka,
+      "model": model,
+      "yil_baslangic": yil_bas,
+      "yil_bitis": yil_bit,
+      "vin_wmi": wmi.group(1) if wmi else "VF1",
+      "vin_kasa_kodu": kasa.group(1) if kasa else "GEN",
+  }
+
 def ai_ile_veri_uret(arac_tanimi, bugun):
-  prompt = f"""Sadece JSON ver. Başka yazı yazma.
-Araç: {arac_tanimi}
-Şu formatta 5 parça (Motor Yağı, Yağ Filtresi, Hava Filtresi, Ön Fren Balatası, Debriyaj Seti) oluştur:
-{{"id":"arac-id","marka":"Marka","model":"Model","yil_baslangic":2018,"yil_bitis":2025,"vin_wmi":"VF1","vin_kasa_kodu":"RFB","parcalar":[{{"kategori":"Motor Yağı","parca_adi":"5W-30 Motor Yağı 4L","oem_kodu":"7711943681","orijinal_fiyat":1450,"muadil_marka":"Castrol","muadil_fiyat":1100,"kasa_uyumu":"Tümü","sanziman_uyumu":"Tümü","satici_adi":"Yetkili Satıcı","satis_linki":"https://google.com","sponsorlu":true,"son_guncelleme":"{bugun}"}}]}}"""
+  temel = arac_bilgisi_ayikla(arac_tanimi)
+  prompt = f"""Sen Türkiye otomotiv yedek parça kataloğu uzmanısın.
+Araç: {temel['marka']} {temel['model']} ({temel['yil_baslangic']}-{temel['yil_bitis']})
+
+Bu araç için Türkiye piyasasına uygun 8 temel bakım ve yedek parçasını (Motor Yağı, Yağ Filtresi, Hava Filtresi, Polen Filtresi, Ön Fren Balatası, Ön Fren Diski, Manuel Debriyaj Seti, Otomatik Kavrama Seti) SADECE şu 7 sütunlu formatta 8 satır olarak yaz, başka hiçbir açıklama yazma:
+Kategori | Parça Adı | Gerçekçi OEM Kodu | Orijinal Fiyat (Sadece Rakam) | Muadil Marka | Muadil Fiyat (Sadece Rakam) | Şanzıman Uyumu (Tümü veya Manuel veya Otomatik)"""
 
   yanit = requests.post(
       OLLAMA_URL,
@@ -37,15 +58,40 @@ Araç: {arac_tanimi}
           "model": MODEL_NAME,
           "prompt": prompt,
           "stream": False,
-          "options": {"num_predict": 650, "temperature": 0.1},
+          "options": {"num_predict": 2500, "temperature": 0.2},
       },
-      timeout=180,
+      timeout=900,
   )
   metin = yanit.json().get("response", "")
-  eslesme = re.search(r"\{.*\}", metin, re.DOTALL)
-  if eslesme:
-    return json.loads(eslesme.group(0))
-  raise ValueError("JSON ayıklanamadı")
+  parcalar = []
+  for satir in metin.splitlines():
+    if "|" in satir:
+      sutunlar = [s.strip() for s in satir.split("|")]
+      if len(sutunlar) >= 6:
+        try:
+          orij_f = int(re.sub(r"[^\d]", "", sutunlar[3]) or 1200)
+          muad_f = int(re.sub(r"[^\d]", "", sutunlar[5]) or 850)
+        except Exception:
+          orij_f, muad_f = 1200, 850
+        oem = sutunlar[2] if sutunlar[2] else "OEM-8841"
+        parcalar.append({
+            "kategori": sutunlar[0],
+            "parca_adi": sutunlar[1],
+            "oem_kodu": oem,
+            "orijinal_fiyat": orij_f,
+            "muadil_marka": sutunlar[4],
+            "muadil_fiyat": muad_f,
+            "kasa_uyumu": "Tümü",
+            "sanziman_uyumu": sutunlar[6] if len(sutunlar) > 6 else "Tümü",
+            "satici_adi": "Yetkili Satıcı",
+            "satis_linki": f"https://google.com{oem}",
+            "sponsorlu": True,
+            "son_guncelleme": bugun,
+        })
+  if not parcalar:
+    raise ValueError("Satır üretilemedi")
+  temel["parcalar"] = parcalar
+  return temel
 
 def githuba_gonder(mesaj):
   subprocess.run(["git", "add", "."], check=False)
@@ -58,7 +104,10 @@ def main():
   tum_veriler = mevcut_verileri_oku()
   islenen_etiketler = {v.get("kaynak_satir") for v in tum_veriler}
 
-  print(f"[{bugun}] Turbo AI Ajan başladı... Toplam {len(araclar)} araç.")
+  print(
+      f"[{bugun}] Yüksek Kapasiteli AI Ajan başladı... Toplam {len(araclar)}"
+      " araç."
+  )
   for arac in araclar:
     if arac in islenen_etiketler:
       continue
@@ -70,7 +119,10 @@ def main():
       with open(CIKTI_DOSYA, "w", encoding="utf-8") as f:
         json.dump(tum_veriler, f, ensure_ascii=False, indent=2)
       githuba_gonder(f"Eklendi: {arac[:25]}")
-      print(f"   [OK] Canlı siteye gönderildi: {arac}")
+      print(
+          f"   [OK] ({len(arac_verisi['parcalar'])} parça) Canlı siteye"
+          f" gönderildi: {arac}"
+      )
     except Exception as e:
       print(f"   [ATLANDI] ({arac}): {e}")
 
