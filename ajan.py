@@ -293,5 +293,7 @@ main()
 # from fiyat_ve_oem_dogrula import fiyat_ve_sahte_kod_duzelt
 # fiyat_ve_sahte_kod_duzelt()
 
-from piyasa_fiyat_eklenti import akakce_cimri_guncelle
-akakce_cimri_guncelle()
+#from piyasa_fiyat_eklenti import akakce_cimri_guncelle
+#akakce_cimri_guncelle()
+from tum_sasi_varyasyonlari import tum_sasi_varyasyonlarini_yukle
+tum_sasi_varyasyonlarini_yukle()

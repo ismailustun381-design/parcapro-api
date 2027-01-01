@@ -96,7 +96,7 @@ def akakce_cimri_guncelle(dosya_yolu="veriler.json"):
     ]
 
     # 12 parçayı aynı anda paralel olarak tarar
-    with ThreadPoolExecutor(max_workers=6) as havuz:
+    with ThreadPoolExecutor(max_workers=2) as havuz:
       arac["parcalar"] = list(havuz.map(tek_parca_fiyat_guncelle, gorevler))
 
     arac["marka_bazli_piyasa_fiyat"] = True
