@@ -15134,5 +15134,162 @@
     ],
     "kaynak_satir": "Hyundai Accent Era 1.5 CRDi (2006-2012) WMI: NLH Kasa: MC",
     "v6_maks_oem": true
+  },
+  {
+    "id": "kia-sportage-1-6-crdi",
+    "marka": "Kia",
+    "model": "Sportage 1.6 CRDi",
+    "yil_baslangic": 2018,
+    "yil_bitis": 2022,
+    "vin_wmi": "U5Y",
+    "vin_kasa_kodu": "QLE",
+    "parcalar": [
+      {
+        "kategori": "Yağ",
+        "parca_adi": "5W-30 DPF Uyumlu Partiküllü Motor Yağı (5L) (Castrol / Mobil 1)",
+        "oem_kodu": "5W-30 ACEA C3",
+        "orijinal_marka": "Castrol / Mobil 1",
+        "orijinal_fiyat": 1450,
+        "muadil_marka": "Motul / Liqui Moly",
+        "muadil_fiyat": 1150,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Yağ Filtresi",
+        "parca_adi": "Orijinal Tip Yağ Filtresi (Kia Mobis)",
+        "oem_kodu": "2630035505",
+        "orijinal_marka": "Kia Mobis",
+        "orijinal_fiyat": 630,
+        "muadil_marka": "Mann Filter",
+        "muadil_fiyat": 380,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Hava Filtresi",
+        "parca_adi": "Motor Hava Filtresi (Kia Mobis)",
+        "oem_kodu": "F026400185",
+        "orijinal_marka": "Kia Mobis",
+        "orijinal_fiyat": 720,
+        "muadil_marka": "Mann / Filtron",
+        "muadil_fiyat": 420,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Fren Balatası",
+        "parca_adi": "Ön Fren Balata Takımı (Kia Mobis)",
+        "oem_kodu": "19972026",
+        "orijinal_marka": "Kia Mobis",
+        "orijinal_fiyat": 1750,
+        "muadil_marka": "TRW / Ferodo",
+        "muadil_fiyat": 1040,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Fren Diski",
+        "parca_adi": "Ön Fren Diski Takımı (Kia Mobis)",
+        "oem_kodu": "SDK6295",
+        "orijinal_marka": "Kia Mobis",
+        "orijinal_fiyat": 3550,
+        "muadil_marka": "Brembo / Bosch",
+        "muadil_fiyat": 2240,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Triger Seti",
+        "parca_adi": "Triger Kayış / Zincir Seti (Kia Mobis)",
+        "oem_kodu": "K015696XS",
+        "orijinal_marka": "Kia Mobis",
+        "orijinal_fiyat": 4550,
+        "muadil_marka": "INA / Gates",
+        "muadil_fiyat": 2920,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Devirdaim",
+        "parca_adi": "Devirdaim Su Pompası (Kia Mobis)",
+        "oem_kodu": "210100753R",
+        "orijinal_marka": "Kia Mobis",
+        "orijinal_fiyat": 11840,
+        "muadil_marka": "Graf / Valeo",
+        "muadil_fiyat": 8050,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Debriyaj Seti",
+        "parca_adi": "Debriyaj Baskı Balata Seti (Kia Mobis)",
+        "oem_kodu": "412002D220",
+        "orijinal_marka": "Kia Mobis",
+        "orijinal_fiyat": 6700,
+        "muadil_marka": "LuK / Valeo",
+        "muadil_fiyat": 4340,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Manuel",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Volant (Otomatik)",
+        "parca_adi": "Otomatik Şanzıman Volantı (Kia Mobis)",
+        "oem_kodu": "232002A700",
+        "orijinal_marka": "Kia Mobis",
+        "orijinal_fiyat": 11500,
+        "muadil_marka": "LuK / Sachs",
+        "muadil_fiyat": 7800,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Otomatik",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Enjektör",
+        "parca_adi": "Enjektör (Kia Mobis)",
+        "oem_kodu": "338002U000",
+        "orijinal_marka": "Kia Mobis",
+        "orijinal_fiyat": 5200,
+        "muadil_marka": "Bosch / Delphi",
+        "muadil_fiyat": 3400,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Motor Takozu",
+        "parca_adi": "Sağ / Üst Motor Takozu (Kia Mobis)",
+        "oem_kodu": "21830D9200",
+        "orijinal_marka": "Kia Mobis",
+        "orijinal_fiyat": 2550,
+        "muadil_marka": "Hutchinson / Corteco",
+        "muadil_fiyat": 1510,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Şanzıman Takozu",
+        "parca_adi": "Alt / Sol Şanzıman Takozu (Kia Mobis)",
+        "oem_kodu": "1280992184",
+        "orijinal_marka": "Kia Mobis",
+        "orijinal_fiyat": 1800,
+        "muadil_marka": "Lemförder / Swag",
+        "muadil_fiyat": 1020,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      }
+    ],
+    "kaynak_satir": "Kia Sportage 1.6 CRDi (2018-2022) WMI: U5Y Kasa: QLE",
+    "v6_maks_oem": true
   }
 ]
