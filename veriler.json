@@ -155,5 +155,162 @@
     ],
     "kaynak_satir": "Renault Megane IV 1.3 TCe (2018-2025) - VIN WMI: VF1, Kasa: RFB",
     "v5_tam_veri": true
+  },
+  {
+    "id": "renault-megane-ii-1-5-dci",
+    "marka": "Renault",
+    "model": "Megane II 1.5 dCi",
+    "yil_baslangic": 2003,
+    "yil_bitis": 2009,
+    "vin_wmi": "VF1",
+    "vin_kasa_kodu": "BM0",
+    "parcalar": [
+      {
+        "kategori": "Yağ",
+        "parca_adi": "5W-30 DPF Uyumlu Partiküllü Motor Yağı (5L)",
+        "oem_kodu": "5W-30 ACEA C3",
+        "orijinal_marka": "Elf / Castrol",
+        "orijinal_fiyat": 1450,
+        "muadil_marka": "Motul / Liqui Moly",
+        "muadil_fiyat": 1150,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Yağ Filtresi",
+        "parca_adi": "Orijinal Tip Yağ Filtresi",
+        "oem_kodu": "8200768927",
+        "orijinal_marka": "Mais Orijinal",
+        "orijinal_fiyat": 380,
+        "muadil_marka": "Mann Filter",
+        "muadil_fiyat": 230,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Hava Filtresi",
+        "parca_adi": "Motor Hava Filtresi",
+        "oem_kodu": "Sorgulanacak",
+        "orijinal_marka": "Mais Orijinal",
+        "orijinal_fiyat": 570,
+        "muadil_marka": "Mann / Filtron",
+        "muadil_fiyat": 330,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Fren Balatası",
+        "parca_adi": "Ön Fren Balata Takımı (4'lü)",
+        "oem_kodu": "410601237R",
+        "orijinal_marka": "Mais Orijinal",
+        "orijinal_fiyat": 1950,
+        "muadil_marka": "TRW / Ferodo",
+        "muadil_fiyat": 1160,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Fren Diski",
+        "parca_adi": "Ön Fren Diski Takımı (2 Adet)",
+        "oem_kodu": "402065650R",
+        "orijinal_marka": "Mais Orijinal",
+        "orijinal_fiyat": 3400,
+        "muadil_marka": "Brembo / Bosch",
+        "muadil_fiyat": 2150,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Triger Seti",
+        "parca_adi": "Triger Kayış / Zincir Seti",
+        "oem_kodu": "K015578XS",
+        "orijinal_marka": "Mais Orijinal",
+        "orijinal_fiyat": 2640,
+        "muadil_marka": "INA / Gates",
+        "muadil_fiyat": 1800,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Devirdaim",
+        "parca_adi": "Devirdaim Su Pompası",
+        "oem_kodu": "7701478031",
+        "orijinal_marka": "Mais Orijinal",
+        "orijinal_fiyat": 3560,
+        "muadil_marka": "Graf / Valeo",
+        "muadil_fiyat": 2420,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Debriyaj Seti",
+        "parca_adi": "Debriyaj Baskı Balata Seti",
+        "oem_kodu": "7701476934",
+        "orijinal_marka": "Mais Orijinal",
+        "orijinal_fiyat": 6950,
+        "muadil_marka": "LuK / Valeo",
+        "muadil_fiyat": 4490,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Manuel",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Volant (Otomatik)",
+        "parca_adi": "Otomatik Şanzıman Volantı",
+        "oem_kodu": "7701474643",
+        "orijinal_marka": "Mais Orijinal",
+        "orijinal_fiyat": 1350,
+        "muadil_marka": "LuK / Sachs",
+        "muadil_fiyat": 920,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Otomatik",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Enjektör",
+        "parca_adi": "Enjektör (4 Adet / Takım)",
+        "oem_kodu": "Sorgulanacak",
+        "orijinal_marka": "Mais Orijinal",
+        "orijinal_fiyat": 5250,
+        "muadil_marka": "Bosch / Delphi",
+        "muadil_fiyat": 3430,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Motor Takozu",
+        "parca_adi": "Sağ / Üst Motor Kulağı Takozu",
+        "oem_kodu": "8200592642",
+        "orijinal_marka": "Mais Orijinal",
+        "orijinal_fiyat": 3690,
+        "muadil_marka": "Hutchinson / Corteco",
+        "muadil_fiyat": 2510,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Şanzıman Takozu",
+        "parca_adi": "Alt / Sol Şanzıman Takozu",
+        "oem_kodu": "Sorgulanacak",
+        "orijinal_marka": "Mais Orijinal",
+        "orijinal_fiyat": 1950,
+        "muadil_marka": "Lemförder / Swag",
+        "muadil_fiyat": 1110,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      }
+    ],
+    "kaynak_satir": "Renault Megane II 1.5 dCi (2003-2009) - VIN WMI: VF1, Kasa: BM0",
+    "v5_tam_veri": true
   }
 ]
