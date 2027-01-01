@@ -154,7 +154,32 @@
       }
     ],
     "kaynak_satir": "Renault Megane IV 1.3 TCe (2018-2025) - VIN WMI: VF1, Kasa: RFB",
-    "v6_maks_oem": true
+    "v6_maks_oem": true,
+    "vin_vds_listesi": [
+      "RFB",
+      "RFA",
+      "B9A",
+      "K9A",
+      "L9A"
+    ],
+    "vin_yil_haritasi": {
+      "A": 2010,
+      "B": 2011,
+      "C": 2012,
+      "D": 2013,
+      "E": 2014,
+      "F": 2015,
+      "G": 2016,
+      "H": 2017,
+      "J": 2018,
+      "K": 2019,
+      "L": 2020,
+      "M": 2021,
+      "N": 2022,
+      "P": 2023,
+      "R": 2024,
+      "S": 2025
+    }
   },
   {
     "id": "renault-megane-ii-1-5-dci",
@@ -311,7 +336,32 @@
       }
     ],
     "kaynak_satir": "Renault Megane II 1.5 dCi (2003-2009) - VIN WMI: VF1, Kasa: BM0",
-    "v6_maks_oem": true
+    "v6_maks_oem": true,
+    "vin_vds_listesi": [
+      "BM0",
+      "CM0",
+      "LM0",
+      "KM0",
+      "EM0"
+    ],
+    "vin_yil_haritasi": {
+      "A": 2010,
+      "B": 2011,
+      "C": 2012,
+      "D": 2013,
+      "E": 2014,
+      "F": 2015,
+      "G": 2016,
+      "H": 2017,
+      "J": 2018,
+      "K": 2019,
+      "L": 2020,
+      "M": 2021,
+      "N": 2022,
+      "P": 2023,
+      "R": 2024,
+      "S": 2025
+    }
   },
   {
     "id": "renault-clio-iv-1-5-dci",
@@ -468,7 +518,31 @@
       }
     ],
     "kaynak_satir": "Renault Clio IV 1.5 dCi (2012-2019) - VIN WMI: VF1, Kasa: BH",
-    "v6_maks_oem": true
+    "v6_maks_oem": true,
+    "vin_vds_listesi": [
+      "BH",
+      "KH",
+      "5R",
+      "X98"
+    ],
+    "vin_yil_haritasi": {
+      "A": 2010,
+      "B": 2011,
+      "C": 2012,
+      "D": 2013,
+      "E": 2014,
+      "F": 2015,
+      "G": 2016,
+      "H": 2017,
+      "J": 2018,
+      "K": 2019,
+      "L": 2020,
+      "M": 2021,
+      "N": 2022,
+      "P": 2023,
+      "R": 2024,
+      "S": 2025
+    }
   },
   {
     "id": "renault-clio-v-1-0-tce",
@@ -625,7 +699,30 @@
       }
     ],
     "kaynak_satir": "Renault Clio V 1.0 TCe (2019-2025) - VIN WMI: VF1, Kasa: BJA",
-    "v6_maks_oem": true
+    "v6_maks_oem": true,
+    "vin_vds_listesi": [
+      "BJA",
+      "RJA",
+      "XJA"
+    ],
+    "vin_yil_haritasi": {
+      "A": 2010,
+      "B": 2011,
+      "C": 2012,
+      "D": 2013,
+      "E": 2014,
+      "F": 2015,
+      "G": 2016,
+      "H": 2017,
+      "J": 2018,
+      "K": 2019,
+      "L": 2020,
+      "M": 2021,
+      "N": 2022,
+      "P": 2023,
+      "R": 2024,
+      "S": 2025
+    }
   },
   {
     "id": "renault-fluence-1-5-dci",
@@ -782,7 +879,29 @@
       }
     ],
     "kaynak_satir": "Renault Fluence 1.5 dCi (2009-2016) - VIN WMI: VF1, Kasa: L30",
-    "v6_maks_oem": true
+    "v6_maks_oem": true,
+    "vin_vds_listesi": [
+      "L30",
+      "LZ"
+    ],
+    "vin_yil_haritasi": {
+      "A": 2010,
+      "B": 2011,
+      "C": 2012,
+      "D": 2013,
+      "E": 2014,
+      "F": 2015,
+      "G": 2016,
+      "H": 2017,
+      "J": 2018,
+      "K": 2019,
+      "L": 2020,
+      "M": 2021,
+      "N": 2022,
+      "P": 2023,
+      "R": 2024,
+      "S": 2025
+    }
   },
   {
     "id": "fiat-egea-1-3-multijet",
@@ -939,7 +1058,28 @@
       }
     ],
     "kaynak_satir": "Fiat Egea 1.3 Multijet (2015-2025) - VIN WMI: ZFA, Kasa: 356",
-    "v6_maks_oem": true
+    "v6_maks_oem": true,
+    "vin_vds_listesi": [
+      "356"
+    ],
+    "vin_yil_haritasi": {
+      "A": 2010,
+      "B": 2011,
+      "C": 2012,
+      "D": 2013,
+      "E": 2014,
+      "F": 2015,
+      "G": 2016,
+      "H": 2017,
+      "J": 2018,
+      "K": 2019,
+      "L": 2020,
+      "M": 2021,
+      "N": 2022,
+      "P": 2023,
+      "R": 2024,
+      "S": 2025
+    }
   },
   {
     "id": "fiat-egea-1-4-fire",
@@ -1096,7 +1236,28 @@
       }
     ],
     "kaynak_satir": "Fiat Egea 1.4 Fire (2015-2025) - VIN WMI: ZFA, Kasa: 356",
-    "v6_maks_oem": true
+    "v6_maks_oem": true,
+    "vin_vds_listesi": [
+      "356"
+    ],
+    "vin_yil_haritasi": {
+      "A": 2010,
+      "B": 2011,
+      "C": 2012,
+      "D": 2013,
+      "E": 2014,
+      "F": 2015,
+      "G": 2016,
+      "H": 2017,
+      "J": 2018,
+      "K": 2019,
+      "L": 2020,
+      "M": 2021,
+      "N": 2022,
+      "P": 2023,
+      "R": 2024,
+      "S": 2025
+    }
   },
   {
     "id": "fiat-linea-1-3-multijet",
@@ -1253,7 +1414,29 @@
       }
     ],
     "kaynak_satir": "Fiat Linea 1.3 Multijet (2007-2017) - VIN WMI: ZFA, Kasa: 323",
-    "v6_maks_oem": true
+    "v6_maks_oem": true,
+    "vin_vds_listesi": [
+      "323",
+      "110"
+    ],
+    "vin_yil_haritasi": {
+      "A": 2010,
+      "B": 2011,
+      "C": 2012,
+      "D": 2013,
+      "E": 2014,
+      "F": 2015,
+      "G": 2016,
+      "H": 2017,
+      "J": 2018,
+      "K": 2019,
+      "L": 2020,
+      "M": 2021,
+      "N": 2022,
+      "P": 2023,
+      "R": 2024,
+      "S": 2025
+    }
   },
   {
     "id": "fiat-doblo-iii-1-6-multijet",
@@ -1410,7 +1593,29 @@
       }
     ],
     "kaynak_satir": "Fiat Doblo III 1.6 Multijet (2010-2022) - VIN WMI: ZFA, Kasa: 263",
-    "v6_maks_oem": true
+    "v6_maks_oem": true,
+    "vin_vds_listesi": [
+      "263",
+      "152"
+    ],
+    "vin_yil_haritasi": {
+      "A": 2010,
+      "B": 2011,
+      "C": 2012,
+      "D": 2013,
+      "E": 2014,
+      "F": 2015,
+      "G": 2016,
+      "H": 2017,
+      "J": 2018,
+      "K": 2019,
+      "L": 2020,
+      "M": 2021,
+      "N": 2022,
+      "P": 2023,
+      "R": 2024,
+      "S": 2025
+    }
   },
   {
     "id": "fiat-fiorino-1-3-multijet",
@@ -1567,7 +1772,28 @@
       }
     ],
     "kaynak_satir": "Fiat Fiorino 1.3 Multijet (2008-2024) - VIN WMI: ZFA, Kasa: 225",
-    "v6_maks_oem": true
+    "v6_maks_oem": true,
+    "vin_vds_listesi": [
+      "225"
+    ],
+    "vin_yil_haritasi": {
+      "A": 2010,
+      "B": 2011,
+      "C": 2012,
+      "D": 2013,
+      "E": 2014,
+      "F": 2015,
+      "G": 2016,
+      "H": 2017,
+      "J": 2018,
+      "K": 2019,
+      "L": 2020,
+      "M": 2021,
+      "N": 2022,
+      "P": 2023,
+      "R": 2024,
+      "S": 2025
+    }
   },
   {
     "id": "volkswagen-golf-7-1-6-tdi",
@@ -1724,7 +1950,32 @@
       }
     ],
     "kaynak_satir": "Volkswagen Golf 7 1.6 TDI (2013-2020) - VIN WMI: WVW, Kasa: AU",
-    "v6_maks_oem": true
+    "v6_maks_oem": true,
+    "vin_vds_listesi": [
+      "AU",
+      "AU1",
+      "5G1",
+      "CD1",
+      "1K1"
+    ],
+    "vin_yil_haritasi": {
+      "A": 2010,
+      "B": 2011,
+      "C": 2012,
+      "D": 2013,
+      "E": 2014,
+      "F": 2015,
+      "G": 2016,
+      "H": 2017,
+      "J": 2018,
+      "K": 2019,
+      "L": 2020,
+      "M": 2021,
+      "N": 2022,
+      "P": 2023,
+      "R": 2024,
+      "S": 2025
+    }
   },
   {
     "id": "volkswagen-golf-8-1-0-etsi",
@@ -1881,7 +2132,32 @@
       }
     ],
     "kaynak_satir": "Volkswagen Golf 8 1.0 eTSI (2020-2025) - VIN WMI: WVW, Kasa: CD",
-    "v6_maks_oem": true
+    "v6_maks_oem": true,
+    "vin_vds_listesi": [
+      "CD",
+      "AU1",
+      "5G1",
+      "CD1",
+      "1K1"
+    ],
+    "vin_yil_haritasi": {
+      "A": 2010,
+      "B": 2011,
+      "C": 2012,
+      "D": 2013,
+      "E": 2014,
+      "F": 2015,
+      "G": 2016,
+      "H": 2017,
+      "J": 2018,
+      "K": 2019,
+      "L": 2020,
+      "M": 2021,
+      "N": 2022,
+      "P": 2023,
+      "R": 2024,
+      "S": 2025
+    }
   },
   {
     "id": "volkswagen-passat-b8-1-6-tdi",
@@ -2038,7 +2314,32 @@
       }
     ],
     "kaynak_satir": "Volkswagen Passat B8 1.6 TDI (2015-2022) - VIN WMI: WVW, Kasa: 3G",
-    "v6_maks_oem": true
+    "v6_maks_oem": true,
+    "vin_vds_listesi": [
+      "3G",
+      "3G2",
+      "3G5",
+      "3C2",
+      "3C5"
+    ],
+    "vin_yil_haritasi": {
+      "A": 2010,
+      "B": 2011,
+      "C": 2012,
+      "D": 2013,
+      "E": 2014,
+      "F": 2015,
+      "G": 2016,
+      "H": 2017,
+      "J": 2018,
+      "K": 2019,
+      "L": 2020,
+      "M": 2021,
+      "N": 2022,
+      "P": 2023,
+      "R": 2024,
+      "S": 2025
+    }
   },
   {
     "id": "volkswagen-polo-1-4-tdi",
@@ -2195,7 +2496,31 @@
       }
     ],
     "kaynak_satir": "Volkswagen Polo 1.4 TDI (2014-2017) - VIN WMI: WVW, Kasa: 6C",
-    "v6_maks_oem": true
+    "v6_maks_oem": true,
+    "vin_vds_listesi": [
+      "6C",
+      "AW1",
+      "6R1",
+      "6C1"
+    ],
+    "vin_yil_haritasi": {
+      "A": 2010,
+      "B": 2011,
+      "C": 2012,
+      "D": 2013,
+      "E": 2014,
+      "F": 2015,
+      "G": 2016,
+      "H": 2017,
+      "J": 2018,
+      "K": 2019,
+      "L": 2020,
+      "M": 2021,
+      "N": 2022,
+      "P": 2023,
+      "R": 2024,
+      "S": 2025
+    }
   },
   {
     "id": "volkswagen-tiguan-1-5-tsi",
@@ -2352,7 +2677,29 @@
       }
     ],
     "kaynak_satir": "Volkswagen Tiguan 1.5 TSI (2018-2024) - VIN WMI: WVG, Kasa: AD1",
-    "v6_maks_oem": true
+    "v6_maks_oem": true,
+    "vin_vds_listesi": [
+      "AD1",
+      "5N"
+    ],
+    "vin_yil_haritasi": {
+      "A": 2010,
+      "B": 2011,
+      "C": 2012,
+      "D": 2013,
+      "E": 2014,
+      "F": 2015,
+      "G": 2016,
+      "H": 2017,
+      "J": 2018,
+      "K": 2019,
+      "L": 2020,
+      "M": 2021,
+      "N": 2022,
+      "P": 2023,
+      "R": 2024,
+      "S": 2025
+    }
   },
   {
     "id": "ford-focus-3-1-5-tdci",
@@ -2509,7 +2856,32 @@
       }
     ],
     "kaynak_satir": "Ford Focus 3 1.5 TDCi (2015-2018) - VIN WMI: WF0, Kasa: DYB",
-    "v6_maks_oem": true
+    "v6_maks_oem": true,
+    "vin_vds_listesi": [
+      "DYB",
+      "WXX",
+      "AXX",
+      "BXX",
+      "C519"
+    ],
+    "vin_yil_haritasi": {
+      "A": 2010,
+      "B": 2011,
+      "C": 2012,
+      "D": 2013,
+      "E": 2014,
+      "F": 2015,
+      "G": 2016,
+      "H": 2017,
+      "J": 2018,
+      "K": 2019,
+      "L": 2020,
+      "M": 2021,
+      "N": 2022,
+      "P": 2023,
+      "R": 2024,
+      "S": 2025
+    }
   },
   {
     "id": "ford-focus-4-1-5-ecoblue",
@@ -2666,7 +3038,32 @@
       }
     ],
     "kaynak_satir": "Ford Focus 4 1.5 EcoBlue (2018-2024) - VIN WMI: WF0, Kasa: DEH",
-    "v6_maks_oem": true
+    "v6_maks_oem": true,
+    "vin_vds_listesi": [
+      "DEH",
+      "WXX",
+      "AXX",
+      "BXX",
+      "C519"
+    ],
+    "vin_yil_haritasi": {
+      "A": 2010,
+      "B": 2011,
+      "C": 2012,
+      "D": 2013,
+      "E": 2014,
+      "F": 2015,
+      "G": 2016,
+      "H": 2017,
+      "J": 2018,
+      "K": 2019,
+      "L": 2020,
+      "M": 2021,
+      "N": 2022,
+      "P": 2023,
+      "R": 2024,
+      "S": 2025
+    }
   },
   {
     "id": "ford-fiesta-1-4-tdci",
@@ -2823,7 +3220,31 @@
       }
     ],
     "kaynak_satir": "Ford Fiesta 1.4 TDCi (2009-2017) - VIN WMI: WF0, Kasa: JA8",
-    "v6_maks_oem": true
+    "v6_maks_oem": true,
+    "vin_vds_listesi": [
+      "JA8",
+      "JXX",
+      "DXX",
+      "CE1"
+    ],
+    "vin_yil_haritasi": {
+      "A": 2010,
+      "B": 2011,
+      "C": 2012,
+      "D": 2013,
+      "E": 2014,
+      "F": 2015,
+      "G": 2016,
+      "H": 2017,
+      "J": 2018,
+      "K": 2019,
+      "L": 2020,
+      "M": 2021,
+      "N": 2022,
+      "P": 2023,
+      "R": 2024,
+      "S": 2025
+    }
   },
   {
     "id": "ford-courier-1-5-tdci",
@@ -2980,7 +3401,29 @@
       }
     ],
     "kaynak_satir": "Ford Courier 1.5 TDCi (2014-2023) - VIN WMI: WF0, Kasa: B460",
-    "v6_maks_oem": true
+    "v6_maks_oem": true,
+    "vin_vds_listesi": [
+      "B460",
+      "XXG"
+    ],
+    "vin_yil_haritasi": {
+      "A": 2010,
+      "B": 2011,
+      "C": 2012,
+      "D": 2013,
+      "E": 2014,
+      "F": 2015,
+      "G": 2016,
+      "H": 2017,
+      "J": 2018,
+      "K": 2019,
+      "L": 2020,
+      "M": 2021,
+      "N": 2022,
+      "P": 2023,
+      "R": 2024,
+      "S": 2025
+    }
   },
   {
     "id": "ford-puma-1-0-ecoboost",
@@ -3137,7 +3580,28 @@
       }
     ],
     "kaynak_satir": "Ford Puma 1.0 EcoBoost (2020-2025) - VIN WMI: WF0, Kasa: J2K",
-    "v6_maks_oem": true
+    "v6_maks_oem": true,
+    "vin_vds_listesi": [
+      "J2K"
+    ],
+    "vin_yil_haritasi": {
+      "A": 2010,
+      "B": 2011,
+      "C": 2012,
+      "D": 2013,
+      "E": 2014,
+      "F": 2015,
+      "G": 2016,
+      "H": 2017,
+      "J": 2018,
+      "K": 2019,
+      "L": 2020,
+      "M": 2021,
+      "N": 2022,
+      "P": 2023,
+      "R": 2024,
+      "S": 2025
+    }
   },
   {
     "id": "opel-astra-j-1-6-cdti",
@@ -3294,7 +3758,31 @@
       }
     ],
     "kaynak_satir": "Opel Astra J 1.6 CDTI (2010-2016) - VIN WMI: W0L, Kasa: P10",
-    "v6_maks_oem": true
+    "v6_maks_oem": true,
+    "vin_vds_listesi": [
+      "P10",
+      "B16",
+      "J",
+      "K"
+    ],
+    "vin_yil_haritasi": {
+      "A": 2010,
+      "B": 2011,
+      "C": 2012,
+      "D": 2013,
+      "E": 2014,
+      "F": 2015,
+      "G": 2016,
+      "H": 2017,
+      "J": 2018,
+      "K": 2019,
+      "L": 2020,
+      "M": 2021,
+      "N": 2022,
+      "P": 2023,
+      "R": 2024,
+      "S": 2025
+    }
   },
   {
     "id": "opel-astra-k-1-6-cdti",
@@ -3302,7 +3790,7 @@
     "model": "Astra K 1.6 CDTI",
     "yil_baslangic": 2016,
     "yil_bitis": 2021,
-    "vin_wmi": "W0V",
+    "vin_wmi": "W0L",
     "vin_kasa_kodu": "B16",
     "parcalar": [
       {
@@ -3451,7 +3939,31 @@
       }
     ],
     "kaynak_satir": "Opel Astra K 1.6 CDTI (2016-2021) - VIN WMI: W0V, Kasa: B16",
-    "v6_maks_oem": true
+    "v6_maks_oem": true,
+    "vin_vds_listesi": [
+      "B16",
+      "P10",
+      "J",
+      "K"
+    ],
+    "vin_yil_haritasi": {
+      "A": 2010,
+      "B": 2011,
+      "C": 2012,
+      "D": 2013,
+      "E": 2014,
+      "F": 2015,
+      "G": 2016,
+      "H": 2017,
+      "J": 2018,
+      "K": 2019,
+      "L": 2020,
+      "M": 2021,
+      "N": 2022,
+      "P": 2023,
+      "R": 2024,
+      "S": 2025
+    }
   },
   {
     "id": "opel-corsa-e-1-4-benzin",
@@ -3459,7 +3971,7 @@
     "model": "Corsa E 1.4 Benzin",
     "yil_baslangic": 2015,
     "yil_bitis": 2019,
-    "vin_wmi": "W0L",
+    "vin_wmi": "W0V",
     "vin_kasa_kodu": "X15",
     "parcalar": [
       {
@@ -3608,7 +4120,31 @@
       }
     ],
     "kaynak_satir": "Opel Corsa E 1.4 Benzin (2015-2019) - VIN WMI: W0L, Kasa: X15",
-    "v6_maks_oem": true
+    "v6_maks_oem": true,
+    "vin_vds_listesi": [
+      "X15",
+      "F",
+      "E",
+      "D"
+    ],
+    "vin_yil_haritasi": {
+      "A": 2010,
+      "B": 2011,
+      "C": 2012,
+      "D": 2013,
+      "E": 2014,
+      "F": 2015,
+      "G": 2016,
+      "H": 2017,
+      "J": 2018,
+      "K": 2019,
+      "L": 2020,
+      "M": 2021,
+      "N": 2022,
+      "P": 2023,
+      "R": 2024,
+      "S": 2025
+    }
   },
   {
     "id": "opel-corsa-f-1-2-turbo",
@@ -3616,7 +4152,7 @@
     "model": "Corsa F 1.2 Turbo",
     "yil_baslangic": 2020,
     "yil_bitis": 2025,
-    "vin_wmi": "VXK",
+    "vin_wmi": "W0V",
     "vin_kasa_kodu": "UPH",
     "parcalar": [
       {
@@ -3765,7 +4301,32 @@
       }
     ],
     "kaynak_satir": "Opel Corsa F 1.2 Turbo (2020-2025) - VIN WMI: VXK, Kasa: UPH",
-    "v6_maks_oem": true
+    "v6_maks_oem": true,
+    "vin_vds_listesi": [
+      "UPH",
+      "X15",
+      "F",
+      "E",
+      "D"
+    ],
+    "vin_yil_haritasi": {
+      "A": 2010,
+      "B": 2011,
+      "C": 2012,
+      "D": 2013,
+      "E": 2014,
+      "F": 2015,
+      "G": 2016,
+      "H": 2017,
+      "J": 2018,
+      "K": 2019,
+      "L": 2020,
+      "M": 2021,
+      "N": 2022,
+      "P": 2023,
+      "R": 2024,
+      "S": 2025
+    }
   },
   {
     "id": "opel-insignia-b-1-6-cdti",
@@ -3922,7 +4483,28 @@
       }
     ],
     "kaynak_satir": "Opel Insignia B 1.6 CDTI (2017-2022) - VIN WMI: W0V, Kasa: Z18",
-    "v6_maks_oem": true
+    "v6_maks_oem": true,
+    "vin_vds_listesi": [
+      "Z18"
+    ],
+    "vin_yil_haritasi": {
+      "A": 2010,
+      "B": 2011,
+      "C": 2012,
+      "D": 2013,
+      "E": 2014,
+      "F": 2015,
+      "G": 2016,
+      "H": 2017,
+      "J": 2018,
+      "K": 2019,
+      "L": 2020,
+      "M": 2021,
+      "N": 2022,
+      "P": 2023,
+      "R": 2024,
+      "S": 2025
+    }
   },
   {
     "id": "toyota-corolla-1-6-valvematic",
@@ -4079,7 +4661,33 @@
       }
     ],
     "kaynak_satir": "Toyota Corolla 1.6 Valvematic (2013-2018) - VIN WMI: NMT, Kasa: E180",
-    "v6_maks_oem": true
+    "v6_maks_oem": true,
+    "vin_vds_listesi": [
+      "E180",
+      "EA1",
+      "BE3",
+      "ZRE",
+      "ZWE",
+      "E210"
+    ],
+    "vin_yil_haritasi": {
+      "A": 2010,
+      "B": 2011,
+      "C": 2012,
+      "D": 2013,
+      "E": 2014,
+      "F": 2015,
+      "G": 2016,
+      "H": 2017,
+      "J": 2018,
+      "K": 2019,
+      "L": 2020,
+      "M": 2021,
+      "N": 2022,
+      "P": 2023,
+      "R": 2024,
+      "S": 2025
+    }
   },
   {
     "id": "toyota-corolla-1-5-dream",
@@ -4236,7 +4844,32 @@
       }
     ],
     "kaynak_satir": "Toyota Corolla 1.5 Dream (2019-2025) - VIN WMI: NMT, Kasa: E210",
-    "v6_maks_oem": true
+    "v6_maks_oem": true,
+    "vin_vds_listesi": [
+      "E210",
+      "EA1",
+      "BE3",
+      "ZRE",
+      "ZWE"
+    ],
+    "vin_yil_haritasi": {
+      "A": 2010,
+      "B": 2011,
+      "C": 2012,
+      "D": 2013,
+      "E": 2014,
+      "F": 2015,
+      "G": 2016,
+      "H": 2017,
+      "J": 2018,
+      "K": 2019,
+      "L": 2020,
+      "M": 2021,
+      "N": 2022,
+      "P": 2023,
+      "R": 2024,
+      "S": 2025
+    }
   },
   {
     "id": "toyota-corolla-1-8-hybrid",
@@ -4393,7 +5026,33 @@
       }
     ],
     "kaynak_satir": "Toyota Corolla 1.8 Hybrid (2019-2025) - VIN WMI: NMT, Kasa: ZWE211",
-    "v6_maks_oem": true
+    "v6_maks_oem": true,
+    "vin_vds_listesi": [
+      "ZWE211",
+      "EA1",
+      "BE3",
+      "ZRE",
+      "ZWE",
+      "E210"
+    ],
+    "vin_yil_haritasi": {
+      "A": 2010,
+      "B": 2011,
+      "C": 2012,
+      "D": 2013,
+      "E": 2014,
+      "F": 2015,
+      "G": 2016,
+      "H": 2017,
+      "J": 2018,
+      "K": 2019,
+      "L": 2020,
+      "M": 2021,
+      "N": 2022,
+      "P": 2023,
+      "R": 2024,
+      "S": 2025
+    }
   },
   {
     "id": "toyota-yaris-1-5-hybrid",
@@ -4550,7 +5209,28 @@
       }
     ],
     "kaynak_satir": "Toyota Yaris 1.5 Hybrid (2020-2025) - VIN WMI: VNK, Kasa: XP210",
-    "v6_maks_oem": true
+    "v6_maks_oem": true,
+    "vin_vds_listesi": [
+      "XP210"
+    ],
+    "vin_yil_haritasi": {
+      "A": 2010,
+      "B": 2011,
+      "C": 2012,
+      "D": 2013,
+      "E": 2014,
+      "F": 2015,
+      "G": 2016,
+      "H": 2017,
+      "J": 2018,
+      "K": 2019,
+      "L": 2020,
+      "M": 2021,
+      "N": 2022,
+      "P": 2023,
+      "R": 2024,
+      "S": 2025
+    }
   },
   {
     "id": "toyota-c-hr-1-8-hybrid",
@@ -4707,7 +5387,30 @@
       }
     ],
     "kaynak_satir": "Toyota C-HR 1.8 Hybrid (2017-2024) - VIN WMI: NMT, Kasa: ZYX10",
-    "v6_maks_oem": true
+    "v6_maks_oem": true,
+    "vin_vds_listesi": [
+      "ZYX10",
+      "KY1",
+      "ZYX"
+    ],
+    "vin_yil_haritasi": {
+      "A": 2010,
+      "B": 2011,
+      "C": 2012,
+      "D": 2013,
+      "E": 2014,
+      "F": 2015,
+      "G": 2016,
+      "H": 2017,
+      "J": 2018,
+      "K": 2019,
+      "L": 2020,
+      "M": 2021,
+      "N": 2022,
+      "P": 2023,
+      "R": 2024,
+      "S": 2025
+    }
   },
   {
     "id": "hyundai-i20-1-4-mpi",
@@ -4864,7 +5567,30 @@
       }
     ],
     "kaynak_satir": "Hyundai i20 1.4 MPI (2014-2020) - VIN WMI: NLH, Kasa: GB",
-    "v6_maks_oem": true
+    "v6_maks_oem": true,
+    "vin_vds_listesi": [
+      "GB",
+      "BC3",
+      "PB"
+    ],
+    "vin_yil_haritasi": {
+      "A": 2010,
+      "B": 2011,
+      "C": 2012,
+      "D": 2013,
+      "E": 2014,
+      "F": 2015,
+      "G": 2016,
+      "H": 2017,
+      "J": 2018,
+      "K": 2019,
+      "L": 2020,
+      "M": 2021,
+      "N": 2022,
+      "P": 2023,
+      "R": 2024,
+      "S": 2025
+    }
   },
   {
     "id": "hyundai-i20-1-4-mpi-yeni",
@@ -5021,7 +5747,30 @@
       }
     ],
     "kaynak_satir": "Hyundai i20 1.4 MPI Yeni (2020-2025) - VIN WMI: NLH, Kasa: BC3",
-    "v6_maks_oem": true
+    "v6_maks_oem": true,
+    "vin_vds_listesi": [
+      "BC3",
+      "GB",
+      "PB"
+    ],
+    "vin_yil_haritasi": {
+      "A": 2010,
+      "B": 2011,
+      "C": 2012,
+      "D": 2013,
+      "E": 2014,
+      "F": 2015,
+      "G": 2016,
+      "H": 2017,
+      "J": 2018,
+      "K": 2019,
+      "L": 2020,
+      "M": 2021,
+      "N": 2022,
+      "P": 2023,
+      "R": 2024,
+      "S": 2025
+    }
   },
   {
     "id": "hyundai-accent-blue-1-6-crdi",
@@ -5178,7 +5927,28 @@
       }
     ],
     "kaynak_satir": "Hyundai Accent Blue 1.6 CRDi (2011-2018) - VIN WMI: KMH, Kasa: RB",
-    "v6_maks_oem": true
+    "v6_maks_oem": true,
+    "vin_vds_listesi": [
+      "RB"
+    ],
+    "vin_yil_haritasi": {
+      "A": 2010,
+      "B": 2011,
+      "C": 2012,
+      "D": 2013,
+      "E": 2014,
+      "F": 2015,
+      "G": 2016,
+      "H": 2017,
+      "J": 2018,
+      "K": 2019,
+      "L": 2020,
+      "M": 2021,
+      "N": 2022,
+      "P": 2023,
+      "R": 2024,
+      "S": 2025
+    }
   },
   {
     "id": "hyundai-tucson-1-6-crdi",
@@ -5335,7 +6105,30 @@
       }
     ],
     "kaynak_satir": "Hyundai Tucson 1.6 CRDi (2018-2021) - VIN WMI: TMA, Kasa: TL",
-    "v6_maks_oem": true
+    "v6_maks_oem": true,
+    "vin_vds_listesi": [
+      "TL",
+      "J3",
+      "NX4"
+    ],
+    "vin_yil_haritasi": {
+      "A": 2010,
+      "B": 2011,
+      "C": 2012,
+      "D": 2013,
+      "E": 2014,
+      "F": 2015,
+      "G": 2016,
+      "H": 2017,
+      "J": 2018,
+      "K": 2019,
+      "L": 2020,
+      "M": 2021,
+      "N": 2022,
+      "P": 2023,
+      "R": 2024,
+      "S": 2025
+    }
   },
   {
     "id": "hyundai-bayon-1-4-mpi",
@@ -5492,7 +6285,28 @@
       }
     ],
     "kaynak_satir": "Hyundai Bayon 1.4 MPI (2021-2025) - VIN WMI: NLH, Kasa: BC3C",
-    "v6_maks_oem": true
+    "v6_maks_oem": true,
+    "vin_vds_listesi": [
+      "BC3C"
+    ],
+    "vin_yil_haritasi": {
+      "A": 2010,
+      "B": 2011,
+      "C": 2012,
+      "D": 2013,
+      "E": 2014,
+      "F": 2015,
+      "G": 2016,
+      "H": 2017,
+      "J": 2018,
+      "K": 2019,
+      "L": 2020,
+      "M": 2021,
+      "N": 2022,
+      "P": 2023,
+      "R": 2024,
+      "S": 2025
+    }
   },
   {
     "id": "peugeot-301-1-6-hdi",
@@ -5649,7 +6463,28 @@
       }
     ],
     "kaynak_satir": "Peugeot 301 1.6 HDi (2012-2020) - VIN WMI: VF3, Kasa: DD",
-    "v6_maks_oem": true
+    "v6_maks_oem": true,
+    "vin_vds_listesi": [
+      "DD"
+    ],
+    "vin_yil_haritasi": {
+      "A": 2010,
+      "B": 2011,
+      "C": 2012,
+      "D": 2013,
+      "E": 2014,
+      "F": 2015,
+      "G": 2016,
+      "H": 2017,
+      "J": 2018,
+      "K": 2019,
+      "L": 2020,
+      "M": 2021,
+      "N": 2022,
+      "P": 2023,
+      "R": 2024,
+      "S": 2025
+    }
   },
   {
     "id": "peugeot-208-1-2-puretech",
@@ -5657,7 +6492,7 @@
     "model": "208 1.2 PureTech",
     "yil_baslangic": 2019,
     "yil_bitis": 2025,
-    "vin_wmi": "VR3",
+    "vin_wmi": "VF3",
     "vin_kasa_kodu": "UPH",
     "parcalar": [
       {
@@ -5806,7 +6641,31 @@
       }
     ],
     "kaynak_satir": "Peugeot 208 1.2 PureTech (2019-2025) - VIN WMI: VR3, Kasa: UPH",
-    "v6_maks_oem": true
+    "v6_maks_oem": true,
+    "vin_vds_listesi": [
+      "UPH",
+      "UB",
+      "UP",
+      "CA"
+    ],
+    "vin_yil_haritasi": {
+      "A": 2010,
+      "B": 2011,
+      "C": 2012,
+      "D": 2013,
+      "E": 2014,
+      "F": 2015,
+      "G": 2016,
+      "H": 2017,
+      "J": 2018,
+      "K": 2019,
+      "L": 2020,
+      "M": 2021,
+      "N": 2022,
+      "P": 2023,
+      "R": 2024,
+      "S": 2025
+    }
   },
   {
     "id": "peugeot-308-1-5-bluehdi",
@@ -5963,7 +6822,31 @@
       }
     ],
     "kaynak_satir": "Peugeot 308 1.5 BlueHDi (2018-2021) - VIN WMI: VF3, Kasa: L3",
-    "v6_maks_oem": true
+    "v6_maks_oem": true,
+    "vin_vds_listesi": [
+      "L3",
+      "LC",
+      "LR",
+      "FP"
+    ],
+    "vin_yil_haritasi": {
+      "A": 2010,
+      "B": 2011,
+      "C": 2012,
+      "D": 2013,
+      "E": 2014,
+      "F": 2015,
+      "G": 2016,
+      "H": 2017,
+      "J": 2018,
+      "K": 2019,
+      "L": 2020,
+      "M": 2021,
+      "N": 2022,
+      "P": 2023,
+      "R": 2024,
+      "S": 2025
+    }
   },
   {
     "id": "peugeot-2008-1-5-bluehdi",
@@ -5971,7 +6854,7 @@
     "model": "2008 1.5 BlueHDi",
     "yil_baslangic": 2020,
     "yil_bitis": 2025,
-    "vin_wmi": "VR3",
+    "vin_wmi": "VF3",
     "vin_kasa_kodu": "USH",
     "parcalar": [
       {
@@ -6120,7 +7003,30 @@
       }
     ],
     "kaynak_satir": "Peugeot 2008 1.5 BlueHDi (2020-2025) - VIN WMI: VR3, Kasa: USH",
-    "v6_maks_oem": true
+    "v6_maks_oem": true,
+    "vin_vds_listesi": [
+      "USH",
+      "U",
+      "CU"
+    ],
+    "vin_yil_haritasi": {
+      "A": 2010,
+      "B": 2011,
+      "C": 2012,
+      "D": 2013,
+      "E": 2014,
+      "F": 2015,
+      "G": 2016,
+      "H": 2017,
+      "J": 2018,
+      "K": 2019,
+      "L": 2020,
+      "M": 2021,
+      "N": 2022,
+      "P": 2023,
+      "R": 2024,
+      "S": 2025
+    }
   },
   {
     "id": "peugeot-3008-1-5-bluehdi",
@@ -6277,7 +7183,30 @@
       }
     ],
     "kaynak_satir": "Peugeot 3008 1.5 BlueHDi (2018-2024) - VIN WMI: VF3, Kasa: M4",
-    "v6_maks_oem": true
+    "v6_maks_oem": true,
+    "vin_vds_listesi": [
+      "M4",
+      "MC",
+      "MR"
+    ],
+    "vin_yil_haritasi": {
+      "A": 2010,
+      "B": 2011,
+      "C": 2012,
+      "D": 2013,
+      "E": 2014,
+      "F": 2015,
+      "G": 2016,
+      "H": 2017,
+      "J": 2018,
+      "K": 2019,
+      "L": 2020,
+      "M": 2021,
+      "N": 2022,
+      "P": 2023,
+      "R": 2024,
+      "S": 2025
+    }
   },
   {
     "id": "dacia-duster-1-5-dci",
@@ -6434,7 +7363,31 @@
       }
     ],
     "kaynak_satir": "Dacia Duster 1.5 dCi (2013-2017) - VIN WMI: UU1, Kasa: HS",
-    "v6_maks_oem": true
+    "v6_maks_oem": true,
+    "vin_vds_listesi": [
+      "HS",
+      "HJD",
+      "HSD",
+      "DJF"
+    ],
+    "vin_yil_haritasi": {
+      "A": 2010,
+      "B": 2011,
+      "C": 2012,
+      "D": 2013,
+      "E": 2014,
+      "F": 2015,
+      "G": 2016,
+      "H": 2017,
+      "J": 2018,
+      "K": 2019,
+      "L": 2020,
+      "M": 2021,
+      "N": 2022,
+      "P": 2023,
+      "R": 2024,
+      "S": 2025
+    }
   },
   {
     "id": "dacia-duster-1-5-blue-dci",
@@ -6442,7 +7395,7 @@
     "model": "Duster 1.5 Blue dCi",
     "yil_baslangic": 2018,
     "yil_bitis": 2024,
-    "vin_wmi": "VF1",
+    "vin_wmi": "UU1",
     "vin_kasa_kodu": "HM",
     "parcalar": [
       {
@@ -6591,7 +7544,31 @@
       }
     ],
     "kaynak_satir": "Dacia Duster 1.5 Blue dCi (2018-2024) - VIN WMI: VF1, Kasa: HM",
-    "v6_maks_oem": true
+    "v6_maks_oem": true,
+    "vin_vds_listesi": [
+      "HM",
+      "HJD",
+      "HSD",
+      "DJF"
+    ],
+    "vin_yil_haritasi": {
+      "A": 2010,
+      "B": 2011,
+      "C": 2012,
+      "D": 2013,
+      "E": 2014,
+      "F": 2015,
+      "G": 2016,
+      "H": 2017,
+      "J": 2018,
+      "K": 2019,
+      "L": 2020,
+      "M": 2021,
+      "N": 2022,
+      "P": 2023,
+      "R": 2024,
+      "S": 2025
+    }
   },
   {
     "id": "dacia-sandero-stepway-0-9-tce",
@@ -6748,7 +7725,30 @@
       }
     ],
     "kaynak_satir": "Dacia Sandero Stepway 0.9 TCe (2013-2020) - VIN WMI: UU1, Kasa: 5S",
-    "v6_maks_oem": true
+    "v6_maks_oem": true,
+    "vin_vds_listesi": [
+      "5S",
+      "B8",
+      "DJF"
+    ],
+    "vin_yil_haritasi": {
+      "A": 2010,
+      "B": 2011,
+      "C": 2012,
+      "D": 2013,
+      "E": 2014,
+      "F": 2015,
+      "G": 2016,
+      "H": 2017,
+      "J": 2018,
+      "K": 2019,
+      "L": 2020,
+      "M": 2021,
+      "N": 2022,
+      "P": 2023,
+      "R": 2024,
+      "S": 2025
+    }
   },
   {
     "id": "dacia-sandero-stepway-1-0-tce",
@@ -6905,7 +7905,30 @@
       }
     ],
     "kaynak_satir": "Dacia Sandero Stepway 1.0 TCe (2021-2025) - VIN WMI: UU1, Kasa: DJF",
-    "v6_maks_oem": true
+    "v6_maks_oem": true,
+    "vin_vds_listesi": [
+      "DJF",
+      "B8",
+      "5S"
+    ],
+    "vin_yil_haritasi": {
+      "A": 2010,
+      "B": 2011,
+      "C": 2012,
+      "D": 2013,
+      "E": 2014,
+      "F": 2015,
+      "G": 2016,
+      "H": 2017,
+      "J": 2018,
+      "K": 2019,
+      "L": 2020,
+      "M": 2021,
+      "N": 2022,
+      "P": 2023,
+      "R": 2024,
+      "S": 2025
+    }
   },
   {
     "id": "dacia-lodgy-1-5-dci",
@@ -7062,7 +8085,29 @@
       }
     ],
     "kaynak_satir": "Dacia Lodgy 1.5 dCi (2013-2021) - VIN WMI: UU1, Kasa: JS",
-    "v6_maks_oem": true
+    "v6_maks_oem": true,
+    "vin_vds_listesi": [
+      "JS",
+      "J92"
+    ],
+    "vin_yil_haritasi": {
+      "A": 2010,
+      "B": 2011,
+      "C": 2012,
+      "D": 2013,
+      "E": 2014,
+      "F": 2015,
+      "G": 2016,
+      "H": 2017,
+      "J": 2018,
+      "K": 2019,
+      "L": 2020,
+      "M": 2021,
+      "N": 2022,
+      "P": 2023,
+      "R": 2024,
+      "S": 2025
+    }
   },
   {
     "id": "honda-civic-fc5-1-6-i-vtec",
@@ -7219,7 +8264,32 @@
       }
     ],
     "kaynak_satir": "Honda Civic FC5 1.6 i-VTEC (2016-2021) - VIN WMI: NLA, Kasa: FC5",
-    "v6_maks_oem": true
+    "v6_maks_oem": true,
+    "vin_vds_listesi": [
+      "FC5",
+      "FC",
+      "FE",
+      "FK",
+      "FB"
+    ],
+    "vin_yil_haritasi": {
+      "A": 2010,
+      "B": 2011,
+      "C": 2012,
+      "D": 2013,
+      "E": 2014,
+      "F": 2015,
+      "G": 2016,
+      "H": 2017,
+      "J": 2018,
+      "K": 2019,
+      "L": 2020,
+      "M": 2021,
+      "N": 2022,
+      "P": 2023,
+      "R": 2024,
+      "S": 2025
+    }
   },
   {
     "id": "honda-civic-fe1-1-5-vtec-turbo",
@@ -7227,7 +8297,7 @@
     "model": "Civic FE1 1.5 VTEC Turbo",
     "yil_baslangic": 2021,
     "yil_bitis": 2025,
-    "vin_wmi": "JHM",
+    "vin_wmi": "NLA",
     "vin_kasa_kodu": "FE1",
     "parcalar": [
       {
@@ -7376,7 +8446,32 @@
       }
     ],
     "kaynak_satir": "Honda Civic FE1 1.5 VTEC Turbo (2021-2025) - VIN WMI: JHM, Kasa: FE1",
-    "v6_maks_oem": true
+    "v6_maks_oem": true,
+    "vin_vds_listesi": [
+      "FE1",
+      "FC",
+      "FE",
+      "FK",
+      "FB"
+    ],
+    "vin_yil_haritasi": {
+      "A": 2010,
+      "B": 2011,
+      "C": 2012,
+      "D": 2013,
+      "E": 2014,
+      "F": 2015,
+      "G": 2016,
+      "H": 2017,
+      "J": 2018,
+      "K": 2019,
+      "L": 2020,
+      "M": 2021,
+      "N": 2022,
+      "P": 2023,
+      "R": 2024,
+      "S": 2025
+    }
   },
   {
     "id": "honda-city-1-5-i-vtec",
@@ -7384,7 +8479,7 @@
     "model": "City 1.5 i-VTEC",
     "yil_baslangic": 2021,
     "yil_bitis": 2025,
-    "vin_wmi": "MRH",
+    "vin_wmi": "NLA",
     "vin_kasa_kodu": "GN2",
     "parcalar": [
       {
@@ -7533,7 +8628,29 @@
       }
     ],
     "kaynak_satir": "Honda City 1.5 i-VTEC (2021-2025) - VIN WMI: MRH, Kasa: GN2",
-    "v6_maks_oem": true
+    "v6_maks_oem": true,
+    "vin_vds_listesi": [
+      "GN2",
+      "GM"
+    ],
+    "vin_yil_haritasi": {
+      "A": 2010,
+      "B": 2011,
+      "C": 2012,
+      "D": 2013,
+      "E": 2014,
+      "F": 2015,
+      "G": 2016,
+      "H": 2017,
+      "J": 2018,
+      "K": 2019,
+      "L": 2020,
+      "M": 2021,
+      "N": 2022,
+      "P": 2023,
+      "R": 2024,
+      "S": 2025
+    }
   },
   {
     "id": "honda-jazz-1-5-e-hev-hybrid",
@@ -7690,7 +8807,30 @@
       }
     ],
     "kaynak_satir": "Honda Jazz 1.5 e:HEV Hybrid (2020-2025) - VIN WMI: JHM, Kasa: GR3",
-    "v6_maks_oem": true
+    "v6_maks_oem": true,
+    "vin_vds_listesi": [
+      "GR3",
+      "GR",
+      "GK"
+    ],
+    "vin_yil_haritasi": {
+      "A": 2010,
+      "B": 2011,
+      "C": 2012,
+      "D": 2013,
+      "E": 2014,
+      "F": 2015,
+      "G": 2016,
+      "H": 2017,
+      "J": 2018,
+      "K": 2019,
+      "L": 2020,
+      "M": 2021,
+      "N": 2022,
+      "P": 2023,
+      "R": 2024,
+      "S": 2025
+    }
   },
   {
     "id": "honda-cr-v-1-5-vtec-turbo",
@@ -7847,6 +8987,29 @@
       }
     ],
     "kaynak_satir": "Honda CR-V 1.5 VTEC Turbo (2018-2023) - VIN WMI: JHM, Kasa: RW1",
-    "v6_maks_oem": true
+    "v6_maks_oem": true,
+    "vin_vds_listesi": [
+      "RW1",
+      "RW",
+      "RT"
+    ],
+    "vin_yil_haritasi": {
+      "A": 2010,
+      "B": 2011,
+      "C": 2012,
+      "D": 2013,
+      "E": 2014,
+      "F": 2015,
+      "G": 2016,
+      "H": 2017,
+      "J": 2018,
+      "K": 2019,
+      "L": 2020,
+      "M": 2021,
+      "N": 2022,
+      "P": 2023,
+      "R": 2024,
+      "S": 2025
+    }
   }
 ]
