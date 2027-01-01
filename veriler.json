@@ -10895,5 +10895,162 @@
     ],
     "kaynak_satir": "Fiat Punto 1.4 Fire (2006-2018) WMI: ZFA Kasa: 199",
     "v6_maks_oem": true
+  },
+  {
+    "id": "fiat-bravo-1-6-multijet",
+    "marka": "Fiat",
+    "model": "Bravo 1.6 Multijet",
+    "yil_baslangic": 2007,
+    "yil_bitis": 2014,
+    "vin_wmi": "ZFA",
+    "vin_kasa_kodu": "198",
+    "parcalar": [
+      {
+        "kategori": "Yağ",
+        "parca_adi": "5W-30 DPF Uyumlu Partiküllü Motor Yağı (5L) (Selenia / Petronas)",
+        "oem_kodu": "5W-30 ACEA C3",
+        "orijinal_marka": "Selenia / Petronas",
+        "orijinal_fiyat": 1450,
+        "muadil_marka": "Motul / Liqui Moly",
+        "muadil_fiyat": 1150,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Yağ Filtresi",
+        "parca_adi": "Orijinal Tip Yağ Filtresi (Opar Orijinal)",
+        "oem_kodu": "20082014",
+        "orijinal_marka": "Opar Orijinal",
+        "orijinal_fiyat": 630,
+        "muadil_marka": "Mann Filter",
+        "muadil_fiyat": 380,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Hava Filtresi",
+        "parca_adi": "Motor Hava Filtresi (Opar Orijinal)",
+        "oem_kodu": "20082014",
+        "orijinal_marka": "Opar Orijinal",
+        "orijinal_fiyat": 670,
+        "muadil_marka": "Mann / Filtron",
+        "muadil_fiyat": 390,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Fren Balatası",
+        "parca_adi": "Ön Fren Balata Takımı (Opar Orijinal)",
+        "oem_kodu": "20082013",
+        "orijinal_marka": "Opar Orijinal",
+        "orijinal_fiyat": 3580,
+        "muadil_marka": "TRW / Ferodo",
+        "muadil_fiyat": 2440,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Fren Diski",
+        "parca_adi": "Ön Fren Diski Takımı (Opar Orijinal)",
+        "oem_kodu": "46455892",
+        "orijinal_marka": "Opar Orijinal",
+        "orijinal_fiyat": 3400,
+        "muadil_marka": "Brembo / Bosch",
+        "muadil_fiyat": 2150,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Triger Seti",
+        "parca_adi": "Triger Kayış / Zincir Seti (Opar Orijinal)",
+        "oem_kodu": "198AXH1B",
+        "orijinal_marka": "Opar Orijinal",
+        "orijinal_fiyat": 4600,
+        "muadil_marka": "INA / Gates",
+        "muadil_fiyat": 2950,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Devirdaim",
+        "parca_adi": "Devirdaim Su Pompası (Opar Orijinal)",
+        "oem_kodu": "20082014",
+        "orijinal_marka": "Opar Orijinal",
+        "orijinal_fiyat": 1950,
+        "muadil_marka": "Graf / Valeo",
+        "muadil_fiyat": 1200,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Debriyaj Seti",
+        "parca_adi": "Debriyaj Baskı Balata Seti (Opar Orijinal)",
+        "oem_kodu": "55212655",
+        "orijinal_marka": "Opar Orijinal",
+        "orijinal_fiyat": 6700,
+        "muadil_marka": "LuK / Valeo",
+        "muadil_fiyat": 4340,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Manuel",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Volant (Otomatik)",
+        "parca_adi": "Otomatik Şanzıman Volantı (Opar Orijinal)",
+        "oem_kodu": "955A3000",
+        "orijinal_marka": "Opar Orijinal",
+        "orijinal_fiyat": 31760,
+        "muadil_marka": "LuK / Sachs",
+        "muadil_fiyat": 21600,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Otomatik",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Enjektör",
+        "parca_adi": "Enjektör (Opar Orijinal)",
+        "oem_kodu": "20082013",
+        "orijinal_marka": "Opar Orijinal",
+        "orijinal_fiyat": 16580,
+        "muadil_marka": "Bosch / Delphi",
+        "muadil_fiyat": 11270,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Motor Takozu",
+        "parca_adi": "Sağ / Üst Motor Takozu (Opar Orijinal)",
+        "oem_kodu": "51888093",
+        "orijinal_marka": "Opar Orijinal",
+        "orijinal_fiyat": 2400,
+        "muadil_marka": "Hutchinson / Corteco",
+        "muadil_fiyat": 1420,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Şanzıman Takozu",
+        "parca_adi": "Alt / Sol Şanzıman Takozu (Opar Orijinal)",
+        "oem_kodu": "20082014",
+        "orijinal_marka": "Opar Orijinal",
+        "orijinal_fiyat": 1750,
+        "muadil_marka": "Lemförder / Swag",
+        "muadil_fiyat": 1190,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      }
+    ],
+    "kaynak_satir": "Fiat Bravo 1.6 Multijet (2007-2014) WMI: ZFA Kasa: 198",
+    "v6_maks_oem": true
   }
 ]
