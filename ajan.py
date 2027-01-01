@@ -286,3 +286,5 @@ def main():
   print("Tüm 50 araç eksiksiz OEM kodları ve markalarıyla tamamlandı!")
 
 main()
+from eksik_tamamla_eklenti import kalan_eksikleri_tamamla
+kalan_eksikleri_tamamla()
