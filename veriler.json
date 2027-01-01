@@ -14349,5 +14349,162 @@
     ],
     "kaynak_satir": "Peugeot 301 1.6 HDi (2012-2017) WMI: VF3 Kasa: DD",
     "v6_maks_oem": true
+  },
+  {
+    "id": "peugeot-partner-tepee-1-6-hdi",
+    "marka": "Peugeot",
+    "model": "Partner Tepee 1.6 HDi",
+    "yil_baslangic": 2008,
+    "yil_bitis": 2018,
+    "vin_wmi": "VF3",
+    "vin_kasa_kodu": "B9",
+    "parcalar": [
+      {
+        "kategori": "Yağ",
+        "parca_adi": "5W-30 DPF Uyumlu Partiküllü Motor Yağı (5L) (Castrol / Mobil 1)",
+        "oem_kodu": "5W-30 ACEA C3",
+        "orijinal_marka": "Castrol / Mobil 1",
+        "orijinal_fiyat": 1450,
+        "muadil_marka": "Motul / Liqui Moly",
+        "muadil_fiyat": 1150,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Yağ Filtresi",
+        "parca_adi": "Orijinal Tip Yağ Filtresi (PSA Orijinal)",
+        "oem_kodu": "20082018",
+        "orijinal_marka": "PSA Orijinal",
+        "orijinal_fiyat": 580,
+        "muadil_marka": "Mann Filter",
+        "muadil_fiyat": 350,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Hava Filtresi",
+        "parca_adi": "Motor Hava Filtresi (PSA Orijinal)",
+        "oem_kodu": "9828002080",
+        "orijinal_marka": "PSA Orijinal",
+        "orijinal_fiyat": 670,
+        "muadil_marka": "Mann / Filtron",
+        "muadil_fiyat": 390,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Fren Balatası",
+        "parca_adi": "Ön Fren Balata Takımı (PSA Orijinal)",
+        "oem_kodu": "Sorgulanacak",
+        "orijinal_marka": "PSA Orijinal",
+        "orijinal_fiyat": 2000,
+        "muadil_marka": "TRW / Ferodo",
+        "muadil_fiyat": 1190,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Fren Diski",
+        "parca_adi": "Ön Fren Diski Takımı (PSA Orijinal)",
+        "oem_kodu": "20082018",
+        "orijinal_marka": "PSA Orijinal",
+        "orijinal_fiyat": 3300,
+        "muadil_marka": "Brembo / Bosch",
+        "muadil_fiyat": 2090,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Triger Seti",
+        "parca_adi": "Triger Kayış / Zincir Seti (PSA Orijinal)",
+        "oem_kodu": "19972025",
+        "orijinal_marka": "PSA Orijinal",
+        "orijinal_fiyat": 15710,
+        "muadil_marka": "INA / Gates",
+        "muadil_fiyat": 10680,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Devirdaim",
+        "parca_adi": "Devirdaim Su Pompası (PSA Orijinal)",
+        "oem_kodu": "1684447980",
+        "orijinal_marka": "PSA Orijinal",
+        "orijinal_fiyat": 2050,
+        "muadil_marka": "Graf / Valeo",
+        "muadil_fiyat": 1260,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Debriyaj Seti",
+        "parca_adi": "Debriyaj Baskı Balata Seti (PSA Orijinal)",
+        "oem_kodu": "3000951560",
+        "orijinal_marka": "PSA Orijinal",
+        "orijinal_fiyat": 9450,
+        "muadil_marka": "LuK / Valeo",
+        "muadil_fiyat": 6430,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Manuel",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Volant (Otomatik)",
+        "parca_adi": "Otomatik Şanzıman Volantı (PSA Orijinal)",
+        "oem_kodu": "9HN9H06",
+        "orijinal_marka": "PSA Orijinal",
+        "orijinal_fiyat": 11650,
+        "muadil_marka": "LuK / Sachs",
+        "muadil_fiyat": 7890,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Otomatik",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Enjektör",
+        "parca_adi": "Enjektör (PSA Orijinal)",
+        "oem_kodu": "0445110311",
+        "orijinal_marka": "PSA Orijinal",
+        "orijinal_fiyat": 10260,
+        "muadil_marka": "Bosch / Delphi",
+        "muadil_fiyat": 6980,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Motor Takozu",
+        "parca_adi": "Sağ / Üst Motor Takozu (PSA Orijinal)",
+        "oem_kodu": "20092012",
+        "orijinal_marka": "PSA Orijinal",
+        "orijinal_fiyat": 1320,
+        "muadil_marka": "Hutchinson / Corteco",
+        "muadil_fiyat": 900,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Şanzıman Takozu",
+        "parca_adi": "Alt / Sol Şanzıman Takozu (PSA Orijinal)",
+        "oem_kodu": "20092012",
+        "orijinal_marka": "PSA Orijinal",
+        "orijinal_fiyat": 1800,
+        "muadil_marka": "Lemförder / Swag",
+        "muadil_fiyat": 1020,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      }
+    ],
+    "kaynak_satir": "Peugeot Partner Tepee 1.6 HDi (2008-2018) WMI: VF3 Kasa: B9",
+    "v6_maks_oem": true
   }
 ]
