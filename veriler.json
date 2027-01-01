@@ -4394,5 +4394,162 @@
     ],
     "kaynak_satir": "Toyota Corolla 1.8 Hybrid (2019-2025) - VIN WMI: NMT, Kasa: ZWE211",
     "v6_maks_oem": true
+  },
+  {
+    "id": "toyota-yaris-1-5-hybrid",
+    "marka": "Toyota",
+    "model": "Yaris 1.5 Hybrid",
+    "yil_baslangic": 2020,
+    "yil_bitis": 2025,
+    "vin_wmi": "VNK",
+    "vin_kasa_kodu": "XP210",
+    "parcalar": [
+      {
+        "kategori": "Yağ",
+        "parca_adi": "0W-20 Tam Sentetik Hibrit Motor Yağı (4L) (Castrol / Mobil 1)",
+        "oem_kodu": "0W-20 API SP",
+        "orijinal_marka": "Castrol / Mobil 1",
+        "orijinal_fiyat": 1450,
+        "muadil_marka": "Motul / Liqui Moly",
+        "muadil_fiyat": 1150,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Yağ Filtresi",
+        "parca_adi": "Orijinal Tip Yağ Filtresi (Toyota Orijinal)",
+        "oem_kodu": "90915YZZF2",
+        "orijinal_marka": "Toyota Orijinal",
+        "orijinal_fiyat": 630,
+        "muadil_marka": "Mann Filter",
+        "muadil_fiyat": 380,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Hava Filtresi",
+        "parca_adi": "Motor Hava Filtresi (Toyota Orijinal)",
+        "oem_kodu": "17801F0050",
+        "orijinal_marka": "Toyota Orijinal",
+        "orijinal_fiyat": 570,
+        "muadil_marka": "Mann / Filtron",
+        "muadil_fiyat": 330,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Fren Balatası",
+        "parca_adi": "Ön Fren Balata Takımı (Toyota Orijinal)",
+        "oem_kodu": "20062020",
+        "orijinal_marka": "Toyota Orijinal",
+        "orijinal_fiyat": 2000,
+        "muadil_marka": "TRW / Ferodo",
+        "muadil_fiyat": 1190,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Fren Diski",
+        "parca_adi": "Ön Fren Diski Takımı (Toyota Orijinal)",
+        "oem_kodu": "20002026",
+        "orijinal_marka": "Toyota Orijinal",
+        "orijinal_fiyat": 3300,
+        "muadil_marka": "Brembo / Bosch",
+        "muadil_fiyat": 2090,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Triger Seti",
+        "parca_adi": "Triger Kayış / Zincir Seti (Toyota Orijinal)",
+        "oem_kodu": "Sorgulanacak",
+        "orijinal_marka": "Toyota Orijinal",
+        "orijinal_fiyat": 4550,
+        "muadil_marka": "INA / Gates",
+        "muadil_fiyat": 2920,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Devirdaim",
+        "parca_adi": "Devirdaim Su Pompası (Toyota Orijinal)",
+        "oem_kodu": "1603215190",
+        "orijinal_marka": "Toyota Orijinal",
+        "orijinal_fiyat": 1850,
+        "muadil_marka": "Graf / Valeo",
+        "muadil_fiyat": 1140,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Debriyaj Seti",
+        "parca_adi": "Debriyaj Baskı Balata Seti (Toyota Orijinal)",
+        "oem_kodu": "3579047020",
+        "orijinal_marka": "Toyota Orijinal",
+        "orijinal_fiyat": 6800,
+        "muadil_marka": "LuK / Valeo",
+        "muadil_fiyat": 4400,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Manuel",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Volant (Otomatik)",
+        "parca_adi": "Otomatik Şanzıman Volantı (Toyota Orijinal)",
+        "oem_kodu": "1305047040",
+        "orijinal_marka": "Toyota Orijinal",
+        "orijinal_fiyat": 11600,
+        "muadil_marka": "LuK / Sachs",
+        "muadil_fiyat": 7860,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Otomatik",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Buji Takımı",
+        "parca_adi": "Buji Takımı (Toyota Orijinal)",
+        "oem_kodu": "9091901247",
+        "orijinal_marka": "Toyota Orijinal",
+        "orijinal_fiyat": 1550,
+        "muadil_marka": "NGK / Bosch",
+        "muadil_fiyat": 950,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Motor Takozu",
+        "parca_adi": "Sağ / Üst Motor Takozu (Toyota Orijinal)",
+        "oem_kodu": "ADBP800572",
+        "orijinal_marka": "Toyota Orijinal",
+        "orijinal_fiyat": 2550,
+        "muadil_marka": "Hutchinson / Corteco",
+        "muadil_fiyat": 1510,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Şanzıman Takozu",
+        "parca_adi": "Alt / Sol Şanzıman Takozu (Toyota Orijinal)",
+        "oem_kodu": "19982004",
+        "orijinal_marka": "Toyota Orijinal",
+        "orijinal_fiyat": 1800,
+        "muadil_marka": "Lemförder / Swag",
+        "muadil_fiyat": 1020,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      }
+    ],
+    "kaynak_satir": "Toyota Yaris 1.5 Hybrid (2020-2025) - VIN WMI: VNK, Kasa: XP210",
+    "v6_maks_oem": true
   }
 ]
