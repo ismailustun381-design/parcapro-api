@@ -4708,5 +4708,162 @@
     ],
     "kaynak_satir": "Toyota C-HR 1.8 Hybrid (2017-2024) - VIN WMI: NMT, Kasa: ZYX10",
     "v6_maks_oem": true
+  },
+  {
+    "id": "hyundai-i20-1-4-mpi",
+    "marka": "Hyundai",
+    "model": "i20 1.4 MPI",
+    "yil_baslangic": 2014,
+    "yil_bitis": 2020,
+    "vin_wmi": "NLH",
+    "vin_kasa_kodu": "GB",
+    "parcalar": [
+      {
+        "kategori": "Yağ",
+        "parca_adi": "5W-30 Tam Sentetik Benzinli Motor Yağı (4L) (Castrol / Mobil 1)",
+        "oem_kodu": "5W-30 API SN/SP",
+        "orijinal_marka": "Castrol / Mobil 1",
+        "orijinal_fiyat": 1450,
+        "muadil_marka": "Motul / Liqui Moly",
+        "muadil_fiyat": 1150,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Yağ Filtresi",
+        "parca_adi": "Orijinal Tip Yağ Filtresi (Hyundai Mobis)",
+        "oem_kodu": "2630035505",
+        "orijinal_marka": "Hyundai Mobis",
+        "orijinal_fiyat": 380,
+        "muadil_marka": "Mann Filter",
+        "muadil_fiyat": 230,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Hava Filtresi",
+        "parca_adi": "Motor Hava Filtresi (Hyundai Mobis)",
+        "oem_kodu": "AP197263933",
+        "orijinal_marka": "Hyundai Mobis",
+        "orijinal_fiyat": 520,
+        "muadil_marka": "Mann / Filtron",
+        "muadil_fiyat": 300,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Fren Balatası",
+        "parca_adi": "Ön Fren Balata Takımı (Hyundai Mobis)",
+        "oem_kodu": "Sorgulanacak",
+        "orijinal_marka": "Hyundai Mobis",
+        "orijinal_fiyat": 1950,
+        "muadil_marka": "TRW / Ferodo",
+        "muadil_fiyat": 1160,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Fren Diski",
+        "parca_adi": "Ön Fren Diski Takımı (Hyundai Mobis)",
+        "oem_kodu": "DSK3015",
+        "orijinal_marka": "Hyundai Mobis",
+        "orijinal_fiyat": 3550,
+        "muadil_marka": "Brembo / Bosch",
+        "muadil_fiyat": 2240,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Triger Seti",
+        "parca_adi": "Triger Kayış / Zincir Seti (Hyundai Mobis)",
+        "oem_kodu": "Sorgulanacak",
+        "orijinal_marka": "Hyundai Mobis",
+        "orijinal_fiyat": 4750,
+        "muadil_marka": "INA / Gates",
+        "muadil_fiyat": 3040,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Devirdaim",
+        "parca_adi": "Devirdaim Su Pompası (Hyundai Mobis)",
+        "oem_kodu": "251002A200",
+        "orijinal_marka": "Hyundai Mobis",
+        "orijinal_fiyat": 6640,
+        "muadil_marka": "Graf / Valeo",
+        "muadil_fiyat": 4510,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Debriyaj Seti",
+        "parca_adi": "Debriyaj Baskı Balata Seti (Hyundai Mobis)",
+        "oem_kodu": "004215909",
+        "orijinal_marka": "Hyundai Mobis",
+        "orijinal_fiyat": 6900,
+        "muadil_marka": "LuK / Valeo",
+        "muadil_fiyat": 4460,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Manuel",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Volant (Otomatik)",
+        "parca_adi": "Otomatik Şanzıman Volantı (Hyundai Mobis)",
+        "oem_kodu": "2435003001",
+        "orijinal_marka": "Hyundai Mobis",
+        "orijinal_fiyat": 11450,
+        "muadil_marka": "LuK / Sachs",
+        "muadil_fiyat": 7770,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Otomatik",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Buji Takımı",
+        "parca_adi": "Buji Takımı (Hyundai Mobis)",
+        "oem_kodu": "1884310062",
+        "orijinal_marka": "Hyundai Mobis",
+        "orijinal_fiyat": 1650,
+        "muadil_marka": "NGK / Bosch",
+        "muadil_fiyat": 1010,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Motor Takozu",
+        "parca_adi": "Sağ / Üst Motor Takozu (Hyundai Mobis)",
+        "oem_kodu": "21950C8000",
+        "orijinal_marka": "Hyundai Mobis",
+        "orijinal_fiyat": 2550,
+        "muadil_marka": "Hutchinson / Corteco",
+        "muadil_fiyat": 1510,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Şanzıman Takozu",
+        "parca_adi": "Alt / Sol Şanzıman Takozu (Hyundai Mobis)",
+        "oem_kodu": "21950C8000",
+        "orijinal_marka": "Hyundai Mobis",
+        "orijinal_fiyat": 2000,
+        "muadil_marka": "Lemförder / Swag",
+        "muadil_fiyat": 1140,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      }
+    ],
+    "kaynak_satir": "Hyundai i20 1.4 MPI (2014-2020) - VIN WMI: NLH, Kasa: GB",
+    "v6_maks_oem": true
   }
 ]
