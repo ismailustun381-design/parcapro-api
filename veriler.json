@@ -349,7 +349,7 @@
       {
         "kategori": "Hava Filtresi",
         "parca_adi": "Motor Hava Filtresi (Mais Orijinal)",
-        "oem_kodu": "Sorgulanacak",
+        "oem_kodu": "165467674R",
         "orijinal_marka": "Mais Orijinal",
         "orijinal_fiyat": 520,
         "muadil_marka": "Mann / Filtron",
@@ -361,7 +361,7 @@
       {
         "kategori": "Fren Balatası",
         "parca_adi": "Ön Fren Balata Takımı (Mais Orijinal)",
-        "oem_kodu": "Sorgulanacak",
+        "oem_kodu": "410605536R",
         "orijinal_marka": "Mais Orijinal",
         "orijinal_fiyat": 1800,
         "muadil_marka": "TRW / Ferodo",
@@ -445,7 +445,7 @@
       {
         "kategori": "Motor Takozu",
         "parca_adi": "Sağ / Üst Motor Takozu (Mais Orijinal)",
-        "oem_kodu": "Sorgulanacak",
+        "oem_kodu": "R134376",
         "orijinal_marka": "Mais Orijinal",
         "orijinal_fiyat": 2500,
         "muadil_marka": "Hutchinson / Corteco",
