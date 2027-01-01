@@ -13564,5 +13564,162 @@
     ],
     "kaynak_satir": "Ford Connect 1.8 TDCi (2006-2013) WMI: WF0 Kasa: PU2",
     "v6_maks_oem": true
+  },
+  {
+    "id": "ford-mondeo-1-6-tdci",
+    "marka": "Ford",
+    "model": "Mondeo 1.6 TDCi",
+    "yil_baslangic": 2011,
+    "yil_bitis": 2015,
+    "vin_wmi": "WF0",
+    "vin_kasa_kodu": "BA7",
+    "parcalar": [
+      {
+        "kategori": "Yağ",
+        "parca_adi": "5W-30 DPF Uyumlu Partiküllü Motor Yağı (5L) (Castrol / Mobil 1)",
+        "oem_kodu": "5W-30 ACEA C3",
+        "orijinal_marka": "Castrol / Mobil 1",
+        "orijinal_fiyat": 1450,
+        "muadil_marka": "Motul / Liqui Moly",
+        "muadil_fiyat": 1150,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Yağ Filtresi",
+        "parca_adi": "Orijinal Tip Yağ Filtresi (FoMoCo Orijinal)",
+        "oem_kodu": "ADM52262",
+        "orijinal_marka": "FoMoCo Orijinal",
+        "orijinal_fiyat": 430,
+        "muadil_marka": "Mann Filter",
+        "muadil_fiyat": 260,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Hava Filtresi",
+        "parca_adi": "Motor Hava Filtresi (FoMoCo Orijinal)",
+        "oem_kodu": "1741900",
+        "orijinal_marka": "FoMoCo Orijinal",
+        "orijinal_fiyat": 670,
+        "muadil_marka": "Mann / Filtron",
+        "muadil_fiyat": 390,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Fren Balatası",
+        "parca_adi": "Ön Fren Balata Takımı (FoMoCo Orijinal)",
+        "oem_kodu": "20072014",
+        "orijinal_marka": "FoMoCo Orijinal",
+        "orijinal_fiyat": 1950,
+        "muadil_marka": "TRW / Ferodo",
+        "muadil_fiyat": 1160,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Fren Diski",
+        "parca_adi": "Ön Fren Diski Takımı (FoMoCo Orijinal)",
+        "oem_kodu": "20072013",
+        "orijinal_marka": "FoMoCo Orijinal",
+        "orijinal_fiyat": 3500,
+        "muadil_marka": "Brembo / Bosch",
+        "muadil_fiyat": 2210,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Triger Seti",
+        "parca_adi": "Triger Kayış / Zincir Seti (FoMoCo Orijinal)",
+        "oem_kodu": "1684448280",
+        "orijinal_marka": "FoMoCo Orijinal",
+        "orijinal_fiyat": 4550,
+        "muadil_marka": "INA / Gates",
+        "muadil_fiyat": 2920,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Devirdaim",
+        "parca_adi": "Devirdaim Su Pompası (FoMoCo Orijinal)",
+        "oem_kodu": "20072014",
+        "orijinal_marka": "FoMoCo Orijinal",
+        "orijinal_fiyat": 2100,
+        "muadil_marka": "Graf / Valeo",
+        "muadil_fiyat": 1430,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Debriyaj Seti",
+        "parca_adi": "Debriyaj Baskı Balata Seti (FoMoCo Orijinal)",
+        "oem_kodu": "FM517C623AB",
+        "orijinal_marka": "FoMoCo Orijinal",
+        "orijinal_fiyat": 6700,
+        "muadil_marka": "LuK / Valeo",
+        "muadil_fiyat": 4340,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Manuel",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Volant (Otomatik)",
+        "parca_adi": "Otomatik Şanzıman Volantı (FoMoCo Orijinal)",
+        "oem_kodu": "AV6Q6K108AA",
+        "orijinal_marka": "FoMoCo Orijinal",
+        "orijinal_fiyat": 11600,
+        "muadil_marka": "LuK / Sachs",
+        "muadil_fiyat": 7860,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Otomatik",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Enjektör",
+        "parca_adi": "Enjektör (FoMoCo Orijinal)",
+        "oem_kodu": "20072012",
+        "orijinal_marka": "FoMoCo Orijinal",
+        "orijinal_fiyat": 5300,
+        "muadil_marka": "Bosch / Delphi",
+        "muadil_fiyat": 3460,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Motor Takozu",
+        "parca_adi": "Sağ / Üst Motor Takozu (FoMoCo Orijinal)",
+        "oem_kodu": "405422404406",
+        "orijinal_marka": "FoMoCo Orijinal",
+        "orijinal_fiyat": 2350,
+        "muadil_marka": "Hutchinson / Corteco",
+        "muadil_fiyat": 1390,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Şanzıman Takozu",
+        "parca_adi": "Alt / Sol Şanzıman Takozu (FoMoCo Orijinal)",
+        "oem_kodu": "2497861",
+        "orijinal_marka": "FoMoCo Orijinal",
+        "orijinal_fiyat": 1850,
+        "muadil_marka": "Lemförder / Swag",
+        "muadil_fiyat": 1050,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      }
+    ],
+    "kaynak_satir": "Ford Mondeo 1.6 TDCi (2011-2015) WMI: WF0 Kasa: BA7",
+    "v6_maks_oem": true
   }
 ]
