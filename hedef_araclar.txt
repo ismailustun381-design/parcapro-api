@@ -1,0 +1,4 @@
+Renault Megane IV 1.3 TCe (2018-2025) - VIN WMI: VF1, Kasa: RFB
+Renault Megane II 1.5 dCi (2003-2009) - VIN WMI: VF1, Kasa: BM0
+Fiat Egea 1.3 Multijet (2015-2025) - VIN WMI: ZFA, Kasa: 356
+Volkswagen Golf 7 1.6 TDI (2013-2020) - VIN WMI: WVW, Kasa: AU

@@ -1,23 +1,73 @@
 [
   {
-    "id": "renault-megane-4-13tce",
+    "id": "kucuk-harf-tireli-benzersiz-id",
     "marka": "Renault",
-    "model": "Megane IV 1.3 TCe",
-    "yil_baslangic": 2018,
-    "yil_bitis": 2025,
+    "model": "Megane II 1.5 dCi",
+    "yil_baslangic": 2003,
+    "yil_bitis": 2009,
     "vin_wmi": "VF1",
-    "vin_kasa_kodu": "RFB",
+    "vin_kasa_kodu": "BM0",
     "parcalar": [
       {
-        "kategori": "Filtre Grubu",
+        "kategori": "Filtre Grubu veya Fren Sistemi",
         "parca_adi": "Yağ Filtresi",
-        "oem_kodu": "152095084R",
-        "orijinal_fiyat": 480,
+        "oem_kodu": "37520-OW-T20",
+        "orijinal_fiyat": 650,
         "muadil_marka": "Mann",
-        "muadil_fiyat": 340,
+        "muadil_fiyat": 420,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "satici_adi": "Örnek Distribütör",
+        "satici_adi": "Yetkili Dağıtıcı",
+        "satis_linki": "https://google.com",
+        "sponsorlu": true,
+        "son_guncelleme": "2027-01-01"
+      }
+    ]
+  },
+  {
+    "id": "ZFA-356",
+    "marka": "Fiat",
+    "model": "Egea 1.3 Multijet",
+    "yil_baslangic": 2018,
+    "yil_bitis": 2025,
+    "vin_wmi": "ZFA",
+    "vin_kasa_kodu": "356",
+    "parcalar": [
+      {
+        "kategori": "Filtre Grubu veya Fren Sistemi",
+        "parca_adi": "Yağ Filtresi",
+        "oem_kodu": "100120",
+        "orijinal_fiyat": 650,
+        "muadil_marka": "Mann",
+        "muadil_fiyat": 420,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "satici_adi": "Yetkili Dağıtıcı",
+        "satis_linki": "https://google.com",
+        "sponsorlu": true,
+        "son_guncelleme": "2027-01-01"
+      }
+    ]
+  },
+  {
+    "id": "WVW-AU",
+    "marka": "Volkswagen",
+    "model": "Golf 7 1.6 TDI",
+    "yil_baslangic": 2018,
+    "yil_bitis": 2025,
+    "vin_wmi": "WVW",
+    "vin_kasa_kodu": "AU",
+    "parcalar": [
+      {
+        "kategori": "Filtre Grubu veya Fren Sistemi",
+        "parca_adi": "Yağ Filtresi",
+        "oem_kodu": "59347-VA8-1",
+        "orijinal_fiyat": 650,
+        "muadil_marka": "Mann",
+        "muadil_fiyat": 420,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "satici_adi": "Yetkili Dağıtıcı",
         "satis_linki": "https://google.com",
         "sponsorlu": true,
         "son_guncelleme": "2027-01-01"
