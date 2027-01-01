@@ -12936,5 +12936,162 @@
     ],
     "kaynak_satir": "Seat Leon 1.6 TDI (2013-2020) WMI: VSS Kasa: 5F1",
     "v6_maks_oem": true
+  },
+  {
+    "id": "audi-a3-1-6-tdi",
+    "marka": "Audi",
+    "model": "A3 1.6 TDI",
+    "yil_baslangic": 2013,
+    "yil_bitis": 2020,
+    "vin_wmi": "WAU",
+    "vin_kasa_kodu": "8V1",
+    "parcalar": [
+      {
+        "kategori": "Yağ",
+        "parca_adi": "5W-30 DPF Uyumlu Partiküllü Motor Yağı (5L) (Castrol / Mobil 1)",
+        "oem_kodu": "5W-30 ACEA C3",
+        "orijinal_marka": "Castrol / Mobil 1",
+        "orijinal_fiyat": 1450,
+        "muadil_marka": "Motul / Liqui Moly",
+        "muadil_fiyat": 1150,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Yağ Filtresi",
+        "parca_adi": "Orijinal Tip Yağ Filtresi (VW / Audi Orijinal)",
+        "oem_kodu": "HU7020Z",
+        "orijinal_marka": "VW / Audi Orijinal",
+        "orijinal_fiyat": 530,
+        "muadil_marka": "Mann Filter",
+        "muadil_fiyat": 320,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Hava Filtresi",
+        "parca_adi": "Motor Hava Filtresi (VW / Audi Orijinal)",
+        "oem_kodu": "F026400287",
+        "orijinal_marka": "VW / Audi Orijinal",
+        "orijinal_fiyat": 520,
+        "muadil_marka": "Mann / Filtron",
+        "muadil_fiyat": 300,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Fren Balatası",
+        "parca_adi": "Ön Fren Balata Takımı (VW / Audi Orijinal)",
+        "oem_kodu": "20092013",
+        "orijinal_marka": "VW / Audi Orijinal",
+        "orijinal_fiyat": 2000,
+        "muadil_marka": "TRW / Ferodo",
+        "muadil_fiyat": 1190,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Fren Diski",
+        "parca_adi": "Ön Fren Diski Takımı (VW / Audi Orijinal)",
+        "oem_kodu": "5Q0615301H",
+        "orijinal_marka": "VW / Audi Orijinal",
+        "orijinal_fiyat": 3400,
+        "muadil_marka": "Brembo / Bosch",
+        "muadil_fiyat": 2150,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Triger Seti",
+        "parca_adi": "Triger Kayış / Zincir Seti (VW / Audi Orijinal)",
+        "oem_kodu": "04L198119A",
+        "orijinal_marka": "VW / Audi Orijinal",
+        "orijinal_fiyat": 4650,
+        "muadil_marka": "INA / Gates",
+        "muadil_fiyat": 2980,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Devirdaim",
+        "parca_adi": "Devirdaim Su Pompası (VW / Audi Orijinal)",
+        "oem_kodu": "04L966567",
+        "orijinal_marka": "VW / Audi Orijinal",
+        "orijinal_fiyat": 2100,
+        "muadil_marka": "Graf / Valeo",
+        "muadil_fiyat": 1290,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Debriyaj Seti",
+        "parca_adi": "Debriyaj Baskı Balata Seti (VW / Audi Orijinal)",
+        "oem_kodu": "Sorgulanacak",
+        "orijinal_marka": "VW / Audi Orijinal",
+        "orijinal_fiyat": 6950,
+        "muadil_marka": "LuK / Valeo",
+        "muadil_fiyat": 4490,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Manuel",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Volant (Otomatik)",
+        "parca_adi": "Otomatik Şanzıman Volantı (VW / Audi Orijinal)",
+        "oem_kodu": "415054509",
+        "orijinal_marka": "VW / Audi Orijinal",
+        "orijinal_fiyat": 24740,
+        "muadil_marka": "LuK / Sachs",
+        "muadil_fiyat": 16820,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Otomatik",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Enjektör",
+        "parca_adi": "Enjektör (VW / Audi Orijinal)",
+        "oem_kodu": "28565336",
+        "orijinal_marka": "VW / Audi Orijinal",
+        "orijinal_fiyat": 5250,
+        "muadil_marka": "Bosch / Delphi",
+        "muadil_fiyat": 3430,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Motor Takozu",
+        "parca_adi": "Sağ / Üst Motor Takozu (VW / Audi Orijinal)",
+        "oem_kodu": "5Q0199555AC",
+        "orijinal_marka": "VW / Audi Orijinal",
+        "orijinal_fiyat": 2500,
+        "muadil_marka": "Hutchinson / Corteco",
+        "muadil_fiyat": 1480,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Şanzıman Takozu",
+        "parca_adi": "Alt / Sol Şanzıman Takozu (VW / Audi Orijinal)",
+        "oem_kodu": "20032012",
+        "orijinal_marka": "VW / Audi Orijinal",
+        "orijinal_fiyat": 2000,
+        "muadil_marka": "Lemförder / Swag",
+        "muadil_fiyat": 1140,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      }
+    ],
+    "kaynak_satir": "Audi A3 1.6 TDI (2013-2020) WMI: WAU Kasa: 8V1",
+    "v6_maks_oem": true
   }
 ]
