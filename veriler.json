@@ -1,0 +1,27 @@
+[
+  {
+    "id": "renault-megane-4-13tce",
+    "marka": "Renault",
+    "model": "Megane IV 1.3 TCe",
+    "yil_baslangic": 2018,
+    "yil_bitis": 2025,
+    "vin_wmi": "VF1",
+    "vin_kasa_kodu": "RFB",
+    "parcalar": [
+      {
+        "kategori": "Filtre Grubu",
+        "parca_adi": "Yağ Filtresi",
+        "oem_kodu": "152095084R",
+        "orijinal_fiyat": 480,
+        "muadil_marka": "Mann",
+        "muadil_fiyat": 340,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "satici_adi": "Örnek Distribütör",
+        "satis_linki": "https://google.com",
+        "sponsorlu": true,
+        "son_guncelleme": "2027-01-01"
+      }
+    ]
+  }
+]
