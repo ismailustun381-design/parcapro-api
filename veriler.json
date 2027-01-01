@@ -3923,5 +3923,162 @@
     ],
     "kaynak_satir": "Opel Insignia B 1.6 CDTI (2017-2022) - VIN WMI: W0V, Kasa: Z18",
     "v6_maks_oem": true
+  },
+  {
+    "id": "toyota-corolla-1-6-valvematic",
+    "marka": "Toyota",
+    "model": "Corolla 1.6 Valvematic",
+    "yil_baslangic": 2013,
+    "yil_bitis": 2018,
+    "vin_wmi": "NMT",
+    "vin_kasa_kodu": "E180",
+    "parcalar": [
+      {
+        "kategori": "Yağ",
+        "parca_adi": "5W-30 Tam Sentetik Benzinli Motor Yağı (4L) (Castrol / Mobil 1)",
+        "oem_kodu": "5W-30 API SN/SP",
+        "orijinal_marka": "Castrol / Mobil 1",
+        "orijinal_fiyat": 1450,
+        "muadil_marka": "Motul / Liqui Moly",
+        "muadil_fiyat": 1150,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Yağ Filtresi",
+        "parca_adi": "Orijinal Tip Yağ Filtresi (Toyota Orijinal)",
+        "oem_kodu": "20072012",
+        "orijinal_marka": "Toyota Orijinal",
+        "orijinal_fiyat": 630,
+        "muadil_marka": "Mann Filter",
+        "muadil_fiyat": 380,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Hava Filtresi",
+        "parca_adi": "Motor Hava Filtresi (Toyota Orijinal)",
+        "oem_kodu": "20092018",
+        "orijinal_marka": "Toyota Orijinal",
+        "orijinal_fiyat": 720,
+        "muadil_marka": "Mann / Filtron",
+        "muadil_fiyat": 420,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Fren Balatası",
+        "parca_adi": "Ön Fren Balata Takımı (Toyota Orijinal)",
+        "oem_kodu": "1682307880",
+        "orijinal_marka": "Toyota Orijinal",
+        "orijinal_fiyat": 1850,
+        "muadil_marka": "TRW / Ferodo",
+        "muadil_fiyat": 1100,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Fren Diski",
+        "parca_adi": "Ön Fren Diski Takımı (Toyota Orijinal)",
+        "oem_kodu": "20072014",
+        "orijinal_marka": "Toyota Orijinal",
+        "orijinal_fiyat": 3300,
+        "muadil_marka": "Brembo / Bosch",
+        "muadil_fiyat": 2090,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Triger Seti",
+        "parca_adi": "Triger Kayış / Zincir Seti (Toyota Orijinal)",
+        "oem_kodu": "20072014",
+        "orijinal_marka": "Toyota Orijinal",
+        "orijinal_fiyat": 4750,
+        "muadil_marka": "INA / Gates",
+        "muadil_fiyat": 3040,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Devirdaim",
+        "parca_adi": "Devirdaim Su Pompası (Toyota Orijinal)",
+        "oem_kodu": "EBAY2007",
+        "orijinal_marka": "Toyota Orijinal",
+        "orijinal_fiyat": 2100,
+        "muadil_marka": "Graf / Valeo",
+        "muadil_fiyat": 1290,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Debriyaj Seti",
+        "parca_adi": "Debriyaj Baskı Balata Seti (Toyota Orijinal)",
+        "oem_kodu": "222A037025",
+        "orijinal_marka": "Toyota Orijinal",
+        "orijinal_fiyat": 6700,
+        "muadil_marka": "LuK / Valeo",
+        "muadil_fiyat": 4340,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Manuel",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Volant (Otomatik)",
+        "parca_adi": "Otomatik Şanzıman Volantı (Toyota Orijinal)",
+        "oem_kodu": "222A037025",
+        "orijinal_marka": "Toyota Orijinal",
+        "orijinal_fiyat": 11600,
+        "muadil_marka": "LuK / Sachs",
+        "muadil_fiyat": 7860,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Otomatik",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Buji Takımı",
+        "parca_adi": "Buji Takımı (Toyota Orijinal)",
+        "oem_kodu": "9091902252",
+        "orijinal_marka": "Toyota Orijinal",
+        "orijinal_fiyat": 1650,
+        "muadil_marka": "NGK / Bosch",
+        "muadil_fiyat": 1010,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Motor Takozu",
+        "parca_adi": "Sağ / Üst Motor Takozu (Toyota Orijinal)",
+        "oem_kodu": "1283339384",
+        "orijinal_marka": "Toyota Orijinal",
+        "orijinal_fiyat": 2600,
+        "muadil_marka": "Hutchinson / Corteco",
+        "muadil_fiyat": 1540,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Şanzıman Takozu",
+        "parca_adi": "Alt / Sol Şanzıman Takozu (Toyota Orijinal)",
+        "oem_kodu": "1236128240",
+        "orijinal_marka": "Toyota Orijinal",
+        "orijinal_fiyat": 1850,
+        "muadil_marka": "Lemförder / Swag",
+        "muadil_fiyat": 1050,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      }
+    ],
+    "kaynak_satir": "Toyota Corolla 1.6 Valvematic (2013-2018) - VIN WMI: NMT, Kasa: E180",
+    "v6_maks_oem": true
   }
 ]
