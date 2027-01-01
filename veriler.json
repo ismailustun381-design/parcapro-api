@@ -12308,5 +12308,162 @@
     ],
     "kaynak_satir": "Volkswagen Transporter T6 2.0 TDI (2015-2020) WMI: WV1 Kasa: SGH",
     "v6_maks_oem": true
+  },
+  {
+    "id": "skoda-octavia-1-6-tdi",
+    "marka": "Skoda",
+    "model": "Octavia 1.6 TDI",
+    "yil_baslangic": 2013,
+    "yil_bitis": 2020,
+    "vin_wmi": "TMB",
+    "vin_kasa_kodu": "5E3",
+    "parcalar": [
+      {
+        "kategori": "Yağ",
+        "parca_adi": "5W-30 DPF Uyumlu Partiküllü Motor Yağı (5L) (Castrol / Mobil 1)",
+        "oem_kodu": "5W-30 ACEA C3",
+        "orijinal_marka": "Castrol / Mobil 1",
+        "orijinal_fiyat": 1450,
+        "muadil_marka": "Motul / Liqui Moly",
+        "muadil_fiyat": 1150,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Yağ Filtresi",
+        "parca_adi": "Orijinal Tip Yağ Filtresi (VW / Skoda Orijinal)",
+        "oem_kodu": "03N115389A",
+        "orijinal_marka": "VW / Skoda Orijinal",
+        "orijinal_fiyat": 380,
+        "muadil_marka": "Mann Filter",
+        "muadil_fiyat": 230,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Hava Filtresi",
+        "parca_adi": "Motor Hava Filtresi (VW / Skoda Orijinal)",
+        "oem_kodu": "20042012",
+        "orijinal_marka": "VW / Skoda Orijinal",
+        "orijinal_fiyat": 620,
+        "muadil_marka": "Mann / Filtron",
+        "muadil_fiyat": 360,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Fren Balatası",
+        "parca_adi": "Ön Fren Balata Takımı (VW / Skoda Orijinal)",
+        "oem_kodu": "MHR00316",
+        "orijinal_marka": "VW / Skoda Orijinal",
+        "orijinal_fiyat": 1900,
+        "muadil_marka": "TRW / Ferodo",
+        "muadil_fiyat": 1130,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Fren Diski",
+        "parca_adi": "Ön Fren Diski Takımı (VW / Skoda Orijinal)",
+        "oem_kodu": "5Q0615301A",
+        "orijinal_marka": "VW / Skoda Orijinal",
+        "orijinal_fiyat": 3300,
+        "muadil_marka": "Brembo / Bosch",
+        "muadil_fiyat": 2090,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Triger Seti",
+        "parca_adi": "Triger Kayış / Zincir Seti (VW / Skoda Orijinal)",
+        "oem_kodu": "CT1168WP1",
+        "orijinal_marka": "VW / Skoda Orijinal",
+        "orijinal_fiyat": 4600,
+        "muadil_marka": "INA / Gates",
+        "muadil_fiyat": 2950,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Devirdaim",
+        "parca_adi": "Devirdaim Su Pompası (VW / Skoda Orijinal)",
+        "oem_kodu": "04L121011E",
+        "orijinal_marka": "VW / Skoda Orijinal",
+        "orijinal_fiyat": 2000,
+        "muadil_marka": "Graf / Valeo",
+        "muadil_fiyat": 1230,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Debriyaj Seti",
+        "parca_adi": "Debriyaj Baskı Balata Seti (VW / Skoda Orijinal)",
+        "oem_kodu": "3000970076",
+        "orijinal_marka": "VW / Skoda Orijinal",
+        "orijinal_fiyat": 6700,
+        "muadil_marka": "LuK / Valeo",
+        "muadil_fiyat": 4340,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Manuel",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Volant (Otomatik)",
+        "parca_adi": "Otomatik Şanzıman Volantı (VW / Skoda Orijinal)",
+        "oem_kodu": "Sorgulanacak",
+        "orijinal_marka": "VW / Skoda Orijinal",
+        "orijinal_fiyat": 11550,
+        "muadil_marka": "LuK / Sachs",
+        "muadil_fiyat": 7830,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Otomatik",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Enjektör",
+        "parca_adi": "Enjektör (VW / Skoda Orijinal)",
+        "oem_kodu": "04L130277D",
+        "orijinal_marka": "VW / Skoda Orijinal",
+        "orijinal_fiyat": 5200,
+        "muadil_marka": "Bosch / Delphi",
+        "muadil_fiyat": 3400,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Motor Takozu",
+        "parca_adi": "Sağ / Üst Motor Takozu (VW / Skoda Orijinal)",
+        "oem_kodu": "04L103603C",
+        "orijinal_marka": "VW / Skoda Orijinal",
+        "orijinal_fiyat": 2450,
+        "muadil_marka": "Hutchinson / Corteco",
+        "muadil_fiyat": 1450,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Şanzıman Takozu",
+        "parca_adi": "Alt / Sol Şanzıman Takozu (VW / Skoda Orijinal)",
+        "oem_kodu": "5Q0199555T",
+        "orijinal_marka": "VW / Skoda Orijinal",
+        "orijinal_fiyat": 2000,
+        "muadil_marka": "Lemförder / Swag",
+        "muadil_fiyat": 1140,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      }
+    ],
+    "kaynak_satir": "Skoda Octavia 1.6 TDI (2013-2020) WMI: TMB Kasa: 5E3",
+    "v6_maks_oem": true
   }
 ]
