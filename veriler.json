@@ -7377,5 +7377,162 @@
     ],
     "kaynak_satir": "Honda Civic FE1 1.5 VTEC Turbo (2021-2025) - VIN WMI: JHM, Kasa: FE1",
     "v6_maks_oem": true
+  },
+  {
+    "id": "honda-city-1-5-i-vtec",
+    "marka": "Honda",
+    "model": "City 1.5 i-VTEC",
+    "yil_baslangic": 2021,
+    "yil_bitis": 2025,
+    "vin_wmi": "MRH",
+    "vin_kasa_kodu": "GN2",
+    "parcalar": [
+      {
+        "kategori": "Yağ",
+        "parca_adi": "5W-30 Tam Sentetik Benzinli Motor Yağı (4L) (Castrol / Mobil 1)",
+        "oem_kodu": "5W-30 API SN/SP",
+        "orijinal_marka": "Castrol / Mobil 1",
+        "orijinal_fiyat": 1450,
+        "muadil_marka": "Motul / Liqui Moly",
+        "muadil_fiyat": 1150,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Yağ Filtresi",
+        "parca_adi": "Orijinal Tip Yağ Filtresi (Honda Orijinal)",
+        "oem_kodu": "15400PH1F04",
+        "orijinal_marka": "Honda Orijinal",
+        "orijinal_fiyat": 380,
+        "muadil_marka": "Mann Filter",
+        "muadil_fiyat": 230,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Hava Filtresi",
+        "parca_adi": "Motor Hava Filtresi (Honda Orijinal)",
+        "oem_kodu": "1722062FT01",
+        "orijinal_marka": "Honda Orijinal",
+        "orijinal_fiyat": 670,
+        "muadil_marka": "Mann / Filtron",
+        "muadil_fiyat": 390,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Fren Balatası",
+        "parca_adi": "Ön Fren Balata Takımı (Honda Orijinal)",
+        "oem_kodu": "0986494562",
+        "orijinal_marka": "Honda Orijinal",
+        "orijinal_fiyat": 2120,
+        "muadil_marka": "TRW / Ferodo",
+        "muadil_fiyat": 1440,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Fren Diski",
+        "parca_adi": "Ön Fren Diski Takımı (Honda Orijinal)",
+        "oem_kodu": "0986479R80",
+        "orijinal_marka": "Honda Orijinal",
+        "orijinal_fiyat": 3510,
+        "muadil_marka": "Brembo / Bosch",
+        "muadil_fiyat": 2380,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Triger Seti",
+        "parca_adi": "Triger Kayış / Zincir Seti (Honda Orijinal)",
+        "oem_kodu": "Sorgulanacak",
+        "orijinal_marka": "Honda Orijinal",
+        "orijinal_fiyat": 4650,
+        "muadil_marka": "INA / Gates",
+        "muadil_fiyat": 2980,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Devirdaim",
+        "parca_adi": "Devirdaim Su Pompası (Honda Orijinal)",
+        "oem_kodu": "192005R0003",
+        "orijinal_marka": "Honda Orijinal",
+        "orijinal_fiyat": 1950,
+        "muadil_marka": "Graf / Valeo",
+        "muadil_fiyat": 1200,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Debriyaj Seti",
+        "parca_adi": "Debriyaj Baskı Balata Seti (Honda Orijinal)",
+        "oem_kodu": "06001KSE000",
+        "orijinal_marka": "Honda Orijinal",
+        "orijinal_fiyat": 6900,
+        "muadil_marka": "LuK / Valeo",
+        "muadil_fiyat": 4460,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Manuel",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Volant (Otomatik)",
+        "parca_adi": "Otomatik Şanzıman Volantı (Honda Orijinal)",
+        "oem_kodu": "1421162FT00",
+        "orijinal_marka": "Honda Orijinal",
+        "orijinal_fiyat": 11400,
+        "muadil_marka": "LuK / Sachs",
+        "muadil_fiyat": 7740,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Otomatik",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Buji Takımı",
+        "parca_adi": "Buji Takımı (Honda Orijinal)",
+        "oem_kodu": "20022008",
+        "orijinal_marka": "Honda Orijinal",
+        "orijinal_fiyat": 1600,
+        "muadil_marka": "NGK / Bosch",
+        "muadil_fiyat": 980,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Motor Takozu",
+        "parca_adi": "Sağ / Üst Motor Takozu (Honda Orijinal)",
+        "oem_kodu": "50820TR2A92",
+        "orijinal_marka": "Honda Orijinal",
+        "orijinal_fiyat": 2450,
+        "muadil_marka": "Hutchinson / Corteco",
+        "muadil_fiyat": 1450,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Şanzıman Takozu",
+        "parca_adi": "Alt / Sol Şanzıman Takozu (Honda Orijinal)",
+        "oem_kodu": "50890T5A003",
+        "orijinal_marka": "Honda Orijinal",
+        "orijinal_fiyat": 2000,
+        "muadil_marka": "Lemförder / Swag",
+        "muadil_fiyat": 1140,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      }
+    ],
+    "kaynak_satir": "Honda City 1.5 i-VTEC (2021-2025) - VIN WMI: MRH, Kasa: GN2",
+    "v6_maks_oem": true
   }
 ]
