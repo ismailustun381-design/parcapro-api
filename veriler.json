@@ -9168,5 +9168,162 @@
     ],
     "kaynak_satir": "Renault Clio III 1.5 dCi (2006-2012) WMI: VF1 Kasa: BR0",
     "v6_maks_oem": true
+  },
+  {
+    "id": "renault-clio-iii-1-2-16v",
+    "marka": "Renault",
+    "model": "Clio III 1.2 16V",
+    "yil_baslangic": 2006,
+    "yil_bitis": 2012,
+    "vin_wmi": "VF1",
+    "vin_kasa_kodu": "BR0",
+    "parcalar": [
+      {
+        "kategori": "Yağ",
+        "parca_adi": "5W-30 Tam Sentetik Benzinli Motor Yağı (4L) (Elf / Castrol)",
+        "oem_kodu": "5W-30 API SN/SP",
+        "orijinal_marka": "Elf / Castrol",
+        "orijinal_fiyat": 1450,
+        "muadil_marka": "Motul / Liqui Moly",
+        "muadil_fiyat": 1150,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Yağ Filtresi",
+        "parca_adi": "Orijinal Tip Yağ Filtresi (Mais Orijinal)",
+        "oem_kodu": "8200257642",
+        "orijinal_marka": "Mais Orijinal",
+        "orijinal_fiyat": 380,
+        "muadil_marka": "Mann Filter",
+        "muadil_fiyat": 230,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Hava Filtresi",
+        "parca_adi": "Motor Hava Filtresi (Mais Orijinal)",
+        "oem_kodu": "7701064439",
+        "orijinal_marka": "Mais Orijinal",
+        "orijinal_fiyat": 5120,
+        "muadil_marka": "Mann / Filtron",
+        "muadil_fiyat": 3480,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Fren Balatası",
+        "parca_adi": "Ön Fren Balata Takımı (Mais Orijinal)",
+        "oem_kodu": "20052012",
+        "orijinal_marka": "Mais Orijinal",
+        "orijinal_fiyat": 1750,
+        "muadil_marka": "TRW / Ferodo",
+        "muadil_fiyat": 1040,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Fren Diski",
+        "parca_adi": "Ön Fren Diski Takımı (Mais Orijinal)",
+        "oem_kodu": "20062012",
+        "orijinal_marka": "Mais Orijinal",
+        "orijinal_fiyat": 12790,
+        "muadil_marka": "Brembo / Bosch",
+        "muadil_fiyat": 8690,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Triger Seti",
+        "parca_adi": "Triger Kayış / Zincir Seti (Mais Orijinal)",
+        "oem_kodu": "7701472726",
+        "orijinal_marka": "Mais Orijinal",
+        "orijinal_fiyat": 4600,
+        "muadil_marka": "INA / Gates",
+        "muadil_fiyat": 2950,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Devirdaim",
+        "parca_adi": "Devirdaim Su Pompası (Mais Orijinal)",
+        "oem_kodu": "20062012",
+        "orijinal_marka": "Mais Orijinal",
+        "orijinal_fiyat": 15660,
+        "muadil_marka": "Graf / Valeo",
+        "muadil_fiyat": 10650,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Debriyaj Seti",
+        "parca_adi": "Debriyaj Baskı Balata Seti (Mais Orijinal)",
+        "oem_kodu": "7701476816",
+        "orijinal_marka": "Mais Orijinal",
+        "orijinal_fiyat": 6950,
+        "muadil_marka": "LuK / Valeo",
+        "muadil_fiyat": 4490,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Manuel",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Volant (Otomatik)",
+        "parca_adi": "Otomatik Şanzıman Volantı (Mais Orijinal)",
+        "oem_kodu": "8200128449",
+        "orijinal_marka": "Mais Orijinal",
+        "orijinal_fiyat": 11400,
+        "muadil_marka": "LuK / Sachs",
+        "muadil_fiyat": 7740,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Otomatik",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Buji Takımı",
+        "parca_adi": "Buji Takımı (Mais Orijinal)",
+        "oem_kodu": "224015145R",
+        "orijinal_marka": "Mais Orijinal",
+        "orijinal_fiyat": 1650,
+        "muadil_marka": "NGK / Bosch",
+        "muadil_fiyat": 1010,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Motor Takozu",
+        "parca_adi": "Sağ / Üst Motor Takozu (Mais Orijinal)",
+        "oem_kodu": "20072014",
+        "orijinal_marka": "Mais Orijinal",
+        "orijinal_fiyat": 2550,
+        "muadil_marka": "Hutchinson / Corteco",
+        "muadil_fiyat": 1510,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Şanzıman Takozu",
+        "parca_adi": "Alt / Sol Şanzıman Takozu (Mais Orijinal)",
+        "oem_kodu": "8200352861",
+        "orijinal_marka": "Mais Orijinal",
+        "orijinal_fiyat": 1950,
+        "muadil_marka": "Lemförder / Swag",
+        "muadil_fiyat": 1110,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      }
+    ],
+    "kaynak_satir": "Renault Clio III 1.2 16V (2006-2012) WMI: VF1 Kasa: BR0",
+    "v6_maks_oem": true
   }
 ]
