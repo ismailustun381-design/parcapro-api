@@ -13250,5 +13250,162 @@
     ],
     "kaynak_satir": "Audi A4 2.0 TDI (2012-2019) WMI: WAU Kasa: B8",
     "v6_maks_oem": true
+  },
+  {
+    "id": "ford-transit-custom-2-0-ecoblue",
+    "marka": "Ford",
+    "model": "Transit Custom 2.0 EcoBlue",
+    "yil_baslangic": 2016,
+    "yil_bitis": 2023,
+    "vin_wmi": "WF0",
+    "vin_kasa_kodu": "TTF",
+    "parcalar": [
+      {
+        "kategori": "Yağ",
+        "parca_adi": "5W-30 DPF Uyumlu Partiküllü Motor Yağı (5L) (Castrol / Mobil 1)",
+        "oem_kodu": "5W-30 ACEA C3",
+        "orijinal_marka": "Castrol / Mobil 1",
+        "orijinal_fiyat": 1450,
+        "muadil_marka": "Motul / Liqui Moly",
+        "muadil_fiyat": 1150,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Yağ Filtresi",
+        "parca_adi": "Orijinal Tip Yağ Filtresi (FoMoCo Orijinal)",
+        "oem_kodu": "F026407245",
+        "orijinal_marka": "FoMoCo Orijinal",
+        "orijinal_fiyat": 480,
+        "muadil_marka": "Mann Filter",
+        "muadil_fiyat": 290,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Hava Filtresi",
+        "parca_adi": "Motor Hava Filtresi (FoMoCo Orijinal)",
+        "oem_kodu": "ALA18065",
+        "orijinal_marka": "FoMoCo Orijinal",
+        "orijinal_fiyat": 570,
+        "muadil_marka": "Mann / Filtron",
+        "muadil_fiyat": 330,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Fren Balatası",
+        "parca_adi": "Ön Fren Balata Takımı (FoMoCo Orijinal)",
+        "oem_kodu": "FU2Z2V001H",
+        "orijinal_marka": "FoMoCo Orijinal",
+        "orijinal_fiyat": 1850,
+        "muadil_marka": "TRW / Ferodo",
+        "muadil_fiyat": 1100,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Fren Diski",
+        "parca_adi": "Ön Fren Diski Takımı (FoMoCo Orijinal)",
+        "oem_kodu": "V362V363",
+        "orijinal_marka": "FoMoCo Orijinal",
+        "orijinal_fiyat": 3350,
+        "muadil_marka": "Brembo / Bosch",
+        "muadil_fiyat": 2120,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Triger Seti",
+        "parca_adi": "Triger Kayış / Zincir Seti (FoMoCo Orijinal)",
+        "oem_kodu": "2579729",
+        "orijinal_marka": "FoMoCo Orijinal",
+        "orijinal_fiyat": 4650,
+        "muadil_marka": "INA / Gates",
+        "muadil_fiyat": 2980,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Devirdaim",
+        "parca_adi": "Devirdaim Su Pompası (FoMoCo Orijinal)",
+        "oem_kodu": "GK2Q8501AC",
+        "orijinal_marka": "FoMoCo Orijinal",
+        "orijinal_fiyat": 1950,
+        "muadil_marka": "Graf / Valeo",
+        "muadil_fiyat": 1200,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Debriyaj Seti",
+        "parca_adi": "Debriyaj Baskı Balata Seti (FoMoCo Orijinal)",
+        "oem_kodu": "GK217540BA",
+        "orijinal_marka": "FoMoCo Orijinal",
+        "orijinal_fiyat": 6850,
+        "muadil_marka": "LuK / Valeo",
+        "muadil_fiyat": 4430,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Manuel",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Volant (Otomatik)",
+        "parca_adi": "Otomatik Şanzıman Volantı (FoMoCo Orijinal)",
+        "oem_kodu": "KK217C625AB",
+        "orijinal_marka": "FoMoCo Orijinal",
+        "orijinal_fiyat": 11550,
+        "muadil_marka": "LuK / Sachs",
+        "muadil_fiyat": 7830,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Otomatik",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Enjektör",
+        "parca_adi": "Enjektör (FoMoCo Orijinal)",
+        "oem_kodu": "GK2Q9K546AC",
+        "orijinal_marka": "FoMoCo Orijinal",
+        "orijinal_fiyat": 5350,
+        "muadil_marka": "Bosch / Delphi",
+        "muadil_fiyat": 3490,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Motor Takozu",
+        "parca_adi": "Sağ / Üst Motor Takozu (FoMoCo Orijinal)",
+        "oem_kodu": "GK216F012CC",
+        "orijinal_marka": "FoMoCo Orijinal",
+        "orijinal_fiyat": 2450,
+        "muadil_marka": "Hutchinson / Corteco",
+        "muadil_fiyat": 1450,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Şanzıman Takozu",
+        "parca_adi": "Alt / Sol Şanzıman Takozu (FoMoCo Orijinal)",
+        "oem_kodu": "MGA954936",
+        "orijinal_marka": "FoMoCo Orijinal",
+        "orijinal_fiyat": 2860,
+        "muadil_marka": "Lemförder / Swag",
+        "muadil_fiyat": 1940,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      }
+    ],
+    "kaynak_satir": "Ford Transit Custom 2.0 EcoBlue (2016-2023) WMI: WF0 Kasa: TTF",
+    "v6_maks_oem": true
   }
 ]
