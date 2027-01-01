@@ -2824,5 +2824,162 @@
     ],
     "kaynak_satir": "Ford Fiesta 1.4 TDCi (2009-2017) - VIN WMI: WF0, Kasa: JA8",
     "v6_maks_oem": true
+  },
+  {
+    "id": "ford-courier-1-5-tdci",
+    "marka": "Ford",
+    "model": "Courier 1.5 TDCi",
+    "yil_baslangic": 2014,
+    "yil_bitis": 2023,
+    "vin_wmi": "WF0",
+    "vin_kasa_kodu": "B460",
+    "parcalar": [
+      {
+        "kategori": "Yağ",
+        "parca_adi": "5W-30 DPF Uyumlu Partiküllü Motor Yağı (5L) (Castrol / Mobil 1)",
+        "oem_kodu": "5W-30 ACEA C3",
+        "orijinal_marka": "Castrol / Mobil 1",
+        "orijinal_fiyat": 1450,
+        "muadil_marka": "Motul / Liqui Moly",
+        "muadil_fiyat": 1150,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Yağ Filtresi",
+        "parca_adi": "Orijinal Tip Yağ Filtresi (FoMoCo Orijinal)",
+        "oem_kodu": "Sorgulanacak",
+        "orijinal_marka": "FoMoCo Orijinal",
+        "orijinal_fiyat": 630,
+        "muadil_marka": "Mann Filter",
+        "muadil_fiyat": 380,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Hava Filtresi",
+        "parca_adi": "Motor Hava Filtresi (FoMoCo Orijinal)",
+        "oem_kodu": "2601761",
+        "orijinal_marka": "FoMoCo Orijinal",
+        "orijinal_fiyat": 670,
+        "muadil_marka": "Mann / Filtron",
+        "muadil_fiyat": 390,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Fren Balatası",
+        "parca_adi": "Ön Fren Balata Takımı (FoMoCo Orijinal)",
+        "oem_kodu": "KB3Z2001A",
+        "orijinal_marka": "FoMoCo Orijinal",
+        "orijinal_fiyat": 2550,
+        "muadil_marka": "TRW / Ferodo",
+        "muadil_fiyat": 1740,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Fren Diski",
+        "parca_adi": "Ön Fren Diski Takımı (FoMoCo Orijinal)",
+        "oem_kodu": "Sorgulanacak",
+        "orijinal_marka": "FoMoCo Orijinal",
+        "orijinal_fiyat": 3550,
+        "muadil_marka": "Brembo / Bosch",
+        "muadil_fiyat": 2240,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Triger Seti",
+        "parca_adi": "Triger Kayış / Zincir Seti (FoMoCo Orijinal)",
+        "oem_kodu": "CT1203K1",
+        "orijinal_marka": "FoMoCo Orijinal",
+        "orijinal_fiyat": 4700,
+        "muadil_marka": "INA / Gates",
+        "muadil_fiyat": 3010,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Devirdaim",
+        "parca_adi": "Devirdaim Su Pompası (FoMoCo Orijinal)",
+        "oem_kodu": "1609417680",
+        "orijinal_marka": "FoMoCo Orijinal",
+        "orijinal_fiyat": 1850,
+        "muadil_marka": "Graf / Valeo",
+        "muadil_fiyat": 1140,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Debriyaj Seti",
+        "parca_adi": "Debriyaj Baskı Balata Seti (FoMoCo Orijinal)",
+        "oem_kodu": "3000950970",
+        "orijinal_marka": "FoMoCo Orijinal",
+        "orijinal_fiyat": 6750,
+        "muadil_marka": "LuK / Valeo",
+        "muadil_fiyat": 4370,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Manuel",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Volant (Otomatik)",
+        "parca_adi": "Otomatik Şanzıman Volantı (FoMoCo Orijinal)",
+        "oem_kodu": "9810698080",
+        "orijinal_marka": "FoMoCo Orijinal",
+        "orijinal_fiyat": 4160,
+        "muadil_marka": "LuK / Sachs",
+        "muadil_fiyat": 2830,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Otomatik",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Enjektör",
+        "parca_adi": "Enjektör (FoMoCo Orijinal)",
+        "oem_kodu": "0445110489",
+        "orijinal_marka": "FoMoCo Orijinal",
+        "orijinal_fiyat": 5250,
+        "muadil_marka": "Bosch / Delphi",
+        "muadil_fiyat": 3430,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Motor Takozu",
+        "parca_adi": "Sağ / Üst Motor Takozu (FoMoCo Orijinal)",
+        "oem_kodu": "929DV5C0104",
+        "orijinal_marka": "FoMoCo Orijinal",
+        "orijinal_fiyat": 2500,
+        "muadil_marka": "Hutchinson / Corteco",
+        "muadil_fiyat": 1480,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Şanzıman Takozu",
+        "parca_adi": "Alt / Sol Şanzıman Takozu (FoMoCo Orijinal)",
+        "oem_kodu": "1833752",
+        "orijinal_marka": "FoMoCo Orijinal",
+        "orijinal_fiyat": 1900,
+        "muadil_marka": "Lemförder / Swag",
+        "muadil_fiyat": 1080,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      }
+    ],
+    "kaynak_satir": "Ford Courier 1.5 TDCi (2014-2023) - VIN WMI: WF0, Kasa: B460",
+    "v6_maks_oem": true
   }
 ]
