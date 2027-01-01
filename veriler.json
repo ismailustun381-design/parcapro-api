@@ -2547,7 +2547,7 @@
       {
         "kategori": "Hava Filtresi",
         "parca_adi": "Motor Hava Filtresi (FoMoCo Orijinal)",
-        "oem_kodu": "Sorgulanacak",
+        "oem_kodu": "FILTER2008",
         "orijinal_marka": "FoMoCo Orijinal",
         "orijinal_fiyat": 520,
         "muadil_marka": "Mann / Filtron",
@@ -2571,7 +2571,7 @@
       {
         "kategori": "Fren Diski",
         "parca_adi": "Ön Fren Diski Takımı (FoMoCo Orijinal)",
-        "oem_kodu": "Sorgulanacak",
+        "oem_kodu": "100012429517",
         "orijinal_marka": "FoMoCo Orijinal",
         "orijinal_fiyat": 3400,
         "muadil_marka": "Brembo / Bosch",
@@ -2655,7 +2655,7 @@
       {
         "kategori": "Şanzıman Takozu",
         "parca_adi": "Alt / Sol Şanzıman Takozu (FoMoCo Orijinal)",
-        "oem_kodu": "Sorgulanacak",
+        "oem_kodu": "49219088",
         "orijinal_marka": "FoMoCo Orijinal",
         "orijinal_fiyat": 1850,
         "muadil_marka": "Lemförder / Swag",
