@@ -290,3 +290,5 @@ from eksik_tamamla_eklenti import kalan_eksikleri_tamamla
 kalan_eksikleri_tamamla()
 from vin_zenginlestir import verileri_vin_ile_zenginlestir
 verileri_vin_ile_zenginlestir()
+from fiyat_ve_oem_dogrula import fiyat_ve_sahte_kod_duzelt
+fiyat_ve_sahte_kod_duzelt()

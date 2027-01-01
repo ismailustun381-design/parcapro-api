@@ -7594,7 +7594,7 @@
       {
         "kategori": "Yağ Filtresi",
         "parca_adi": "Orijinal Tip Yağ Filtresi (Mais Orijinal)",
-        "oem_kodu": "Sorgulanacak",
+        "oem_kodu": "152095084R",
         "orijinal_marka": "Mais Orijinal",
         "orijinal_fiyat": 630,
         "muadil_marka": "Mann Filter",
@@ -9760,7 +9760,7 @@
       {
         "kategori": "Buji Takımı",
         "parca_adi": "Buji Takımı (Mais Orijinal)",
-        "oem_kodu": "Sorgulanacak",
+        "oem_kodu": "46413386",
         "orijinal_marka": "Mais Orijinal",
         "orijinal_fiyat": 1650,
         "muadil_marka": "NGK / Bosch",
@@ -12417,7 +12417,7 @@
       {
         "kategori": "Volant (Otomatik)",
         "parca_adi": "Otomatik Şanzıman Volantı (VW / Skoda Orijinal)",
-        "oem_kodu": "Sorgulanacak",
+        "oem_kodu": "04L105263C",
         "orijinal_marka": "VW / Skoda Orijinal",
         "orijinal_fiyat": 11550,
         "muadil_marka": "LuK / Sachs",
@@ -13951,7 +13951,7 @@
       {
         "kategori": "Triger Seti",
         "parca_adi": "Triger Kayış / Zincir Seti (GM / PSA Orijinal)",
-        "oem_kodu": "Sorgulanacak",
+        "oem_kodu": "95516740",
         "orijinal_marka": "GM / PSA Orijinal",
         "orijinal_fiyat": 4700,
         "muadil_marka": "INA / Gates",
@@ -14180,7 +14180,7 @@
       {
         "kategori": "Şanzıman Takozu",
         "parca_adi": "Alt / Sol Şanzıman Takozu (GM / PSA Orijinal)",
-        "oem_kodu": "Sorgulanacak",
+        "oem_kodu": "02125300225",
         "orijinal_marka": "GM / PSA Orijinal",
         "orijinal_fiyat": 2000,
         "muadil_marka": "Lemförder / Swag",

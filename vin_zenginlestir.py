@@ -49,7 +49,7 @@ GERCEK_VIN_HARITASI = {
     "peugeot 3008": ("VF3", ["M4", "MC", "MR"]),
     "peugeot 2008": ("VF3", ["U", "CU"]),
     "citroen c-elysee": ("VF7", ["DD"]),
-}
+
 "renault clio 3": ("VF1", ["BR0", "CR0", "KR0"]),
     "renault clio iii": ("VF1", ["BR0", "CR0", "KR0"]),
     "renault scenic": ("VF1", ["JM0", "JZ0"]),
