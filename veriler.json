@@ -2692,7 +2692,7 @@
       {
         "kategori": "Yağ Filtresi",
         "parca_adi": "Orijinal Tip Yağ Filtresi (FoMoCo Orijinal)",
-        "oem_kodu": "Sorgulanacak",
+        "oem_kodu": "1703252",
         "orijinal_marka": "FoMoCo Orijinal",
         "orijinal_fiyat": 380,
         "muadil_marka": "Mann Filter",
@@ -2740,7 +2740,7 @@
       {
         "kategori": "Triger Seti",
         "parca_adi": "Triger Kayış / Zincir Seti (FoMoCo Orijinal)",
-        "oem_kodu": "Sorgulanacak",
+        "oem_kodu": "1608747680",
         "orijinal_marka": "FoMoCo Orijinal",
         "orijinal_fiyat": 4500,
         "muadil_marka": "INA / Gates",
