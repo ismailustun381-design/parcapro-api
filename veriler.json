@@ -10424,5 +10424,162 @@
     ],
     "kaynak_satir": "Dacia Logan 1.5 dCi (2005-2012) WMI: UU1 Kasa: LS0",
     "v6_maks_oem": true
+  },
+  {
+    "id": "dacia-dokker-1-5-dci",
+    "marka": "Dacia",
+    "model": "Dokker 1.5 dCi",
+    "yil_baslangic": 2012,
+    "yil_bitis": 2021,
+    "vin_wmi": "UU1",
+    "vin_kasa_kodu": "FE0",
+    "parcalar": [
+      {
+        "kategori": "Yağ",
+        "parca_adi": "5W-30 DPF Uyumlu Partiküllü Motor Yağı (5L) (Elf / Castrol)",
+        "oem_kodu": "5W-30 ACEA C3",
+        "orijinal_marka": "Elf / Castrol",
+        "orijinal_fiyat": 1450,
+        "muadil_marka": "Motul / Liqui Moly",
+        "muadil_fiyat": 1150,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Yağ Filtresi",
+        "parca_adi": "Orijinal Tip Yağ Filtresi (Mais Orijinal)",
+        "oem_kodu": "152085488R",
+        "orijinal_marka": "Mais Orijinal",
+        "orijinal_fiyat": 430,
+        "muadil_marka": "Mann Filter",
+        "muadil_fiyat": 260,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Hava Filtresi",
+        "parca_adi": "Motor Hava Filtresi (Mais Orijinal)",
+        "oem_kodu": "F026400343",
+        "orijinal_marka": "Mais Orijinal",
+        "orijinal_fiyat": 620,
+        "muadil_marka": "Mann / Filtron",
+        "muadil_fiyat": 360,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Fren Balatası",
+        "parca_adi": "Ön Fren Balata Takımı (Mais Orijinal)",
+        "oem_kodu": "MGA55152",
+        "orijinal_marka": "Mais Orijinal",
+        "orijinal_fiyat": 2000,
+        "muadil_marka": "TRW / Ferodo",
+        "muadil_fiyat": 1190,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Fren Diski",
+        "parca_adi": "Ön Fren Diski Takımı (Mais Orijinal)",
+        "oem_kodu": "402061200R",
+        "orijinal_marka": "Mais Orijinal",
+        "orijinal_fiyat": 3450,
+        "muadil_marka": "Brembo / Bosch",
+        "muadil_fiyat": 2180,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Triger Seti",
+        "parca_adi": "Triger Kayış / Zincir Seti (Mais Orijinal)",
+        "oem_kodu": "K015578XS",
+        "orijinal_marka": "Mais Orijinal",
+        "orijinal_fiyat": 4060,
+        "muadil_marka": "INA / Gates",
+        "muadil_fiyat": 2760,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Devirdaim",
+        "parca_adi": "Devirdaim Su Pompası (Mais Orijinal)",
+        "oem_kodu": "7701478031",
+        "orijinal_marka": "Mais Orijinal",
+        "orijinal_fiyat": 1900,
+        "muadil_marka": "Graf / Valeo",
+        "muadil_fiyat": 1170,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Debriyaj Seti",
+        "parca_adi": "Debriyaj Baskı Balata Seti (Mais Orijinal)",
+        "oem_kodu": "302058324R",
+        "orijinal_marka": "Mais Orijinal",
+        "orijinal_fiyat": 6750,
+        "muadil_marka": "LuK / Valeo",
+        "muadil_fiyat": 4370,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Manuel",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Volant (Otomatik)",
+        "parca_adi": "Otomatik Şanzıman Volantı (Mais Orijinal)",
+        "oem_kodu": "K9KC612",
+        "orijinal_marka": "Mais Orijinal",
+        "orijinal_fiyat": 11600,
+        "muadil_marka": "LuK / Sachs",
+        "muadil_fiyat": 7860,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Otomatik",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Enjektör",
+        "parca_adi": "Enjektör (Mais Orijinal)",
+        "oem_kodu": "0445110485",
+        "orijinal_marka": "Mais Orijinal",
+        "orijinal_fiyat": 5150,
+        "muadil_marka": "Bosch / Delphi",
+        "muadil_fiyat": 3370,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Motor Takozu",
+        "parca_adi": "Sağ / Üst Motor Takozu (Mais Orijinal)",
+        "oem_kodu": "K9KC612",
+        "orijinal_marka": "Mais Orijinal",
+        "orijinal_fiyat": 7780,
+        "muadil_marka": "Hutchinson / Corteco",
+        "muadil_fiyat": 5290,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Şanzıman Takozu",
+        "parca_adi": "Alt / Sol Şanzıman Takozu (Mais Orijinal)",
+        "oem_kodu": "1292088408",
+        "orijinal_marka": "Mais Orijinal",
+        "orijinal_fiyat": 1900,
+        "muadil_marka": "Lemförder / Swag",
+        "muadil_fiyat": 1080,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      }
+    ],
+    "kaynak_satir": "Dacia Dokker 1.5 dCi (2012-2021) WMI: UU1 Kasa: FE0",
+    "v6_maks_oem": true
   }
 ]
