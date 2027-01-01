@@ -14820,5 +14820,162 @@
     ],
     "kaynak_satir": "Citroen C4 1.6 HDi (2011-2018) WMI: VF7 Kasa: NC",
     "v6_maks_oem": true
+  },
+  {
+    "id": "hyundai-accent-blue-1-6-crdi",
+    "marka": "Hyundai",
+    "model": "Accent Blue 1.6 CRDi",
+    "yil_baslangic": 2011,
+    "yil_bitis": 2018,
+    "vin_wmi": "NLH",
+    "vin_kasa_kodu": "RB",
+    "parcalar": [
+      {
+        "kategori": "Yağ",
+        "parca_adi": "5W-30 DPF Uyumlu Partiküllü Motor Yağı (5L) (Castrol / Mobil 1)",
+        "oem_kodu": "5W-30 ACEA C3",
+        "orijinal_marka": "Castrol / Mobil 1",
+        "orijinal_fiyat": 1450,
+        "muadil_marka": "Motul / Liqui Moly",
+        "muadil_fiyat": 1150,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Yağ Filtresi",
+        "parca_adi": "Orijinal Tip Yağ Filtresi (Hyundai Mobis)",
+        "oem_kodu": "20082019",
+        "orijinal_marka": "Hyundai Mobis",
+        "orijinal_fiyat": 530,
+        "muadil_marka": "Mann Filter",
+        "muadil_fiyat": 320,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Hava Filtresi",
+        "parca_adi": "Motor Hava Filtresi (Hyundai Mobis)",
+        "oem_kodu": "405422484410",
+        "orijinal_marka": "Hyundai Mobis",
+        "orijinal_fiyat": 770,
+        "muadil_marka": "Mann / Filtron",
+        "muadil_fiyat": 450,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Fren Balatası",
+        "parca_adi": "Ön Fren Balata Takımı (Hyundai Mobis)",
+        "oem_kodu": "1682312880",
+        "orijinal_marka": "Hyundai Mobis",
+        "orijinal_fiyat": 1950,
+        "muadil_marka": "TRW / Ferodo",
+        "muadil_fiyat": 1160,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Fren Diski",
+        "parca_adi": "Ön Fren Diski Takımı (Hyundai Mobis)",
+        "oem_kodu": "TDF2050",
+        "orijinal_marka": "Hyundai Mobis",
+        "orijinal_fiyat": 3450,
+        "muadil_marka": "Brembo / Bosch",
+        "muadil_fiyat": 2180,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Triger Seti",
+        "parca_adi": "Triger Kayış / Zincir Seti (Hyundai Mobis)",
+        "oem_kodu": "252812A100",
+        "orijinal_marka": "Hyundai Mobis",
+        "orijinal_fiyat": 16510,
+        "muadil_marka": "INA / Gates",
+        "muadil_fiyat": 11230,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Devirdaim",
+        "parca_adi": "Devirdaim Su Pompası (Hyundai Mobis)",
+        "oem_kodu": "2510026016",
+        "orijinal_marka": "Hyundai Mobis",
+        "orijinal_fiyat": 2000,
+        "muadil_marka": "Graf / Valeo",
+        "muadil_fiyat": 1230,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Debriyaj Seti",
+        "parca_adi": "Debriyaj Baskı Balata Seti (Hyundai Mobis)",
+        "oem_kodu": "20062008",
+        "orijinal_marka": "Hyundai Mobis",
+        "orijinal_fiyat": 6750,
+        "muadil_marka": "LuK / Valeo",
+        "muadil_fiyat": 4370,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Manuel",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Volant (Otomatik)",
+        "parca_adi": "Otomatik Şanzıman Volantı (Hyundai Mobis)",
+        "oem_kodu": "1249367345",
+        "orijinal_marka": "Hyundai Mobis",
+        "orijinal_fiyat": 11650,
+        "muadil_marka": "LuK / Sachs",
+        "muadil_fiyat": 7890,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Otomatik",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Enjektör",
+        "parca_adi": "Enjektör (Hyundai Mobis)",
+        "oem_kodu": "353102B150",
+        "orijinal_marka": "Hyundai Mobis",
+        "orijinal_fiyat": 5250,
+        "muadil_marka": "Bosch / Delphi",
+        "muadil_fiyat": 3430,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Motor Takozu",
+        "parca_adi": "Sağ / Üst Motor Takozu (Hyundai Mobis)",
+        "oem_kodu": "218101R100",
+        "orijinal_marka": "Hyundai Mobis",
+        "orijinal_fiyat": 2350,
+        "muadil_marka": "Hutchinson / Corteco",
+        "muadil_fiyat": 1390,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Şanzıman Takozu",
+        "parca_adi": "Alt / Sol Şanzıman Takozu (Hyundai Mobis)",
+        "oem_kodu": "1276133260",
+        "orijinal_marka": "Hyundai Mobis",
+        "orijinal_fiyat": 7110,
+        "muadil_marka": "Lemförder / Swag",
+        "muadil_fiyat": 4840,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      }
+    ],
+    "kaynak_satir": "Hyundai Accent Blue 1.6 CRDi (2011-2018) WMI: NLH Kasa: RB",
+    "v6_maks_oem": true
   }
 ]
