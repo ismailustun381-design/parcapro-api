@@ -1943,7 +1943,7 @@
       {
         "kategori": "Fren Diski",
         "parca_adi": "Ön Fren Diski Takımı (VW Orijinal)",
-        "oem_kodu": "Sorgulanacak",
+        "oem_kodu": "5C0698151A",
         "orijinal_marka": "VW Orijinal",
         "orijinal_fiyat": 3750,
         "muadil_marka": "Brembo / Bosch",
@@ -1967,7 +1967,7 @@
       {
         "kategori": "Devirdaim",
         "parca_adi": "Devirdaim Su Pompası (VW Orijinal)",
-        "oem_kodu": "Sorgulanacak",
+        "oem_kodu": "88KW120HP",
         "orijinal_marka": "VW Orijinal",
         "orijinal_fiyat": 2050,
         "muadil_marka": "Graf / Valeo",
@@ -1979,7 +1979,7 @@
       {
         "kategori": "Debriyaj Seti",
         "parca_adi": "Debriyaj Baskı Balata Seti (VW Orijinal)",
-        "oem_kodu": "Sorgulanacak",
+        "oem_kodu": "ADV1830129",
         "orijinal_marka": "VW Orijinal",
         "orijinal_fiyat": 13050,
         "muadil_marka": "LuK / Valeo",
@@ -2015,7 +2015,7 @@
       {
         "kategori": "Motor Takozu",
         "parca_adi": "Sağ / Üst Motor Takozu (VW Orijinal)",
-        "oem_kodu": "Sorgulanacak",
+        "oem_kodu": "N91246701",
         "orijinal_marka": "VW Orijinal",
         "orijinal_fiyat": 2550,
         "muadil_marka": "Hutchinson / Corteco",
