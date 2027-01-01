@@ -99,5 +99,31 @@
       }
     ],
     "kaynak_satir": "Renault Megane II 1.5 dCi (2003-2009) - VIN WMI: VF1, Kasa: BM0"
+  },
+  {
+    "id": "arac-id",
+    "marka": "Renault",
+    "model": "Clio V 1.0 TCe",
+    "yil_baslangic": 2019,
+    "yil_bitis": 2025,
+    "vin_wmi": "VF1",
+    "vin_kasa_kodu": "BJA",
+    "parcalar": [
+      {
+        "kategori": "Motor Yağı",
+        "parca_adi": "5W-30 Motor Yağı 4L",
+        "oem_kodu": "7711943681",
+        "orijinal_fiyat": 1450,
+        "muadil_marka": "Castrol",
+        "muadil_fiyat": 1100,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "satici_adi": "Yetkili Satıcı",
+        "satis_linki": "https://google.com",
+        "sponsorlu": true,
+        "son_guncelleme": "2027-01-01"
+      }
+    ],
+    "kaynak_satir": "Renault Clio V 1.0 TCe (2019-2025) - VIN WMI: VF1, Kasa: BJA"
   }
 ]
