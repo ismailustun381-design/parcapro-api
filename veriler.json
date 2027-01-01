@@ -1774,7 +1774,7 @@
       {
         "kategori": "Fren Balatası",
         "parca_adi": "Ön Fren Balata Takımı (VW Orijinal)",
-        "oem_kodu": "Sorgulanacak",
+        "oem_kodu": "5C0698151A",
         "orijinal_marka": "VW Orijinal",
         "orijinal_fiyat": 5450,
         "muadil_marka": "TRW / Ferodo",
@@ -1798,7 +1798,7 @@
       {
         "kategori": "Triger Seti",
         "parca_adi": "Triger Kayış / Zincir Seti (VW Orijinal)",
-        "oem_kodu": "Sorgulanacak",
+        "oem_kodu": "05C198119",
         "orijinal_marka": "VW Orijinal",
         "orijinal_fiyat": 19010,
         "muadil_marka": "INA / Gates",
@@ -1834,7 +1834,7 @@
       {
         "kategori": "Volant (Otomatik)",
         "parca_adi": "Otomatik Şanzıman Volantı (VW Orijinal)",
-        "oem_kodu": "Sorgulanacak",
+        "oem_kodu": "5H0419089",
         "orijinal_marka": "VW Orijinal",
         "orijinal_fiyat": 11650,
         "muadil_marka": "LuK / Sachs",
@@ -1846,7 +1846,7 @@
       {
         "kategori": "Buji Takımı",
         "parca_adi": "Buji Takımı (VW Orijinal)",
-        "oem_kodu": "Sorgulanacak",
+        "oem_kodu": "05E905602B",
         "orijinal_marka": "VW Orijinal",
         "orijinal_fiyat": 1750,
         "muadil_marka": "NGK / Bosch",
@@ -1858,7 +1858,7 @@
       {
         "kategori": "Motor Takozu",
         "parca_adi": "Sağ / Üst Motor Takozu (VW Orijinal)",
-        "oem_kodu": "Sorgulanacak",
+        "oem_kodu": "05C199207",
         "orijinal_marka": "VW Orijinal",
         "orijinal_fiyat": 2400,
         "muadil_marka": "Hutchinson / Corteco",
@@ -1870,7 +1870,7 @@
       {
         "kategori": "Şanzıman Takozu",
         "parca_adi": "Alt / Sol Şanzıman Takozu (VW Orijinal)",
-        "oem_kodu": "Sorgulanacak",
+        "oem_kodu": "05C199207",
         "orijinal_marka": "VW Orijinal",
         "orijinal_fiyat": 7250,
         "muadil_marka": "Lemförder / Swag",
