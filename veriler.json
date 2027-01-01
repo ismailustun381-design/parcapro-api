@@ -14663,5 +14663,162 @@
     ],
     "kaynak_satir": "Citroen Berlingo 1.6 HDi (2008-2018) WMI: VF7 Kasa: B9",
     "v6_maks_oem": true
+  },
+  {
+    "id": "citroen-c4-1-6-hdi",
+    "marka": "Citroen",
+    "model": "C4 1.6 HDi",
+    "yil_baslangic": 2011,
+    "yil_bitis": 2018,
+    "vin_wmi": "VF7",
+    "vin_kasa_kodu": "NC",
+    "parcalar": [
+      {
+        "kategori": "Yağ",
+        "parca_adi": "5W-30 DPF Uyumlu Partiküllü Motor Yağı (5L) (Castrol / Mobil 1)",
+        "oem_kodu": "5W-30 ACEA C3",
+        "orijinal_marka": "Castrol / Mobil 1",
+        "orijinal_fiyat": 1450,
+        "muadil_marka": "Motul / Liqui Moly",
+        "muadil_fiyat": 1150,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Yağ Filtresi",
+        "parca_adi": "Orijinal Tip Yağ Filtresi (PSA Orijinal)",
+        "oem_kodu": "CI561Z013S",
+        "orijinal_marka": "PSA Orijinal",
+        "orijinal_fiyat": 630,
+        "muadil_marka": "Mann Filter",
+        "muadil_fiyat": 380,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Hava Filtresi",
+        "parca_adi": "Motor Hava Filtresi (PSA Orijinal)",
+        "oem_kodu": "DV6DTED9H06",
+        "orijinal_marka": "PSA Orijinal",
+        "orijinal_fiyat": 520,
+        "muadil_marka": "Mann / Filtron",
+        "muadil_fiyat": 300,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Fren Balatası",
+        "parca_adi": "Ön Fren Balata Takımı (PSA Orijinal)",
+        "oem_kodu": "20092018",
+        "orijinal_marka": "PSA Orijinal",
+        "orijinal_fiyat": 1950,
+        "muadil_marka": "TRW / Ferodo",
+        "muadil_fiyat": 1160,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Fren Diski",
+        "parca_adi": "Ön Fren Diski Takımı (PSA Orijinal)",
+        "oem_kodu": "20052011",
+        "orijinal_marka": "PSA Orijinal",
+        "orijinal_fiyat": 3350,
+        "muadil_marka": "Brembo / Bosch",
+        "muadil_fiyat": 2120,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Triger Seti",
+        "parca_adi": "Triger Kayış / Zincir Seti (PSA Orijinal)",
+        "oem_kodu": "11985106RMP",
+        "orijinal_marka": "PSA Orijinal",
+        "orijinal_fiyat": 4500,
+        "muadil_marka": "INA / Gates",
+        "muadil_fiyat": 2890,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Devirdaim",
+        "parca_adi": "Devirdaim Su Pompası (PSA Orijinal)",
+        "oem_kodu": "1684447980",
+        "orijinal_marka": "PSA Orijinal",
+        "orijinal_fiyat": 2050,
+        "muadil_marka": "Graf / Valeo",
+        "muadil_fiyat": 1260,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Debriyaj Seti",
+        "parca_adi": "Debriyaj Baskı Balata Seti (PSA Orijinal)",
+        "oem_kodu": "1729914",
+        "orijinal_marka": "PSA Orijinal",
+        "orijinal_fiyat": 6950,
+        "muadil_marka": "LuK / Valeo",
+        "muadil_fiyat": 4490,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Manuel",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Volant (Otomatik)",
+        "parca_adi": "Otomatik Şanzıman Volantı (PSA Orijinal)",
+        "oem_kodu": "98039712ZD",
+        "orijinal_marka": "PSA Orijinal",
+        "orijinal_fiyat": 4560,
+        "muadil_marka": "LuK / Sachs",
+        "muadil_fiyat": 3100,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Otomatik",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Enjektör",
+        "parca_adi": "Enjektör (PSA Orijinal)",
+        "oem_kodu": "9802448680",
+        "orijinal_marka": "PSA Orijinal",
+        "orijinal_fiyat": 23820,
+        "muadil_marka": "Bosch / Delphi",
+        "muadil_fiyat": 16200,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Motor Takozu",
+        "parca_adi": "Sağ / Üst Motor Takozu (PSA Orijinal)",
+        "oem_kodu": "1623485",
+        "orijinal_marka": "PSA Orijinal",
+        "orijinal_fiyat": 10620,
+        "muadil_marka": "Hutchinson / Corteco",
+        "muadil_fiyat": 7220,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Şanzıman Takozu",
+        "parca_adi": "Alt / Sol Şanzıman Takozu (PSA Orijinal)",
+        "oem_kodu": "1610113080",
+        "orijinal_marka": "PSA Orijinal",
+        "orijinal_fiyat": 1750,
+        "muadil_marka": "Lemförder / Swag",
+        "muadil_fiyat": 990,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      }
+    ],
+    "kaynak_satir": "Citroen C4 1.6 HDi (2011-2018) WMI: VF7 Kasa: NC",
+    "v6_maks_oem": true
   }
 ]
