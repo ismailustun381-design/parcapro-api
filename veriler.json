@@ -626,5 +626,162 @@
     ],
     "kaynak_satir": "Renault Clio V 1.0 TCe (2019-2025) - VIN WMI: VF1, Kasa: BJA",
     "v2_kategoriler": true
+  },
+  {
+    "id": "renault-fluence-1-5-dci",
+    "marka": "Renault",
+    "model": "Fluence 1.5 dCi",
+    "yil_baslangic": 2009,
+    "yil_bitis": 2016,
+    "vin_wmi": "VF1",
+    "vin_kasa_kodu": "L30",
+    "parcalar": [
+      {
+        "kategori": "Yağ",
+        "parca_adi": "Motor Yağı (araca uygun viskozite 5W-30 / 0W-20 / 5W-40 belirterek)",
+        "oem_kodu": "OEM-8841",
+        "orijinal_marka": "...",
+        "orijinal_fiyat": 1500,
+        "muadil_marka": "...",
+        "muadil_fiyat": 950,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Yağ Filtresi",
+        "parca_adi": "Yağ Filtresi",
+        "oem_kodu": "OEM-8841",
+        "orijinal_marka": "...",
+        "orijinal_fiyat": 1500,
+        "muadil_marka": "...",
+        "muadil_fiyat": 950,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Hava Filtresi",
+        "parca_adi": "Hava Filtresi",
+        "oem_kodu": "OEM-8841",
+        "orijinal_marka": "...",
+        "orijinal_fiyat": 1500,
+        "muadil_marka": "...",
+        "muadil_fiyat": 950,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Fren Balatası",
+        "parca_adi": "Ön Fren Balata Takımı",
+        "oem_kodu": "OEM-8841",
+        "orijinal_marka": "...",
+        "orijinal_fiyat": 1500,
+        "muadil_marka": "...",
+        "muadil_fiyat": 950,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Fren Diski",
+        "parca_adi": "Ön Fren Diski Takımı",
+        "oem_kodu": "OEM-8841",
+        "orijinal_marka": "...",
+        "orijinal_fiyat": 1500,
+        "muadil_marka": "...",
+        "muadil_fiyat": 950,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Triger Seti",
+        "parca_adi": "Triger Seti",
+        "oem_kodu": "OEM-8841",
+        "orijinal_marka": "...",
+        "orijinal_fiyat": 1500,
+        "muadil_marka": "...",
+        "muadil_fiyat": 950,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Devirdaim",
+        "parca_adi": "Devirdaim (Su Pompası)",
+        "oem_kodu": "OEM-8841",
+        "orijinal_marka": "...",
+        "orijinal_fiyat": 1500,
+        "muadil_marka": "...",
+        "muadil_fiyat": 950,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Debriyaj Seti",
+        "parca_adi": "Debriyaj Baskı Balata Seti",
+        "oem_kodu": "OEM-8841",
+        "orijinal_marka": "...",
+        "orijinal_fiyat": 1500,
+        "muadil_marka": "...",
+        "muadil_fiyat": 950,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Manuel",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Volant (Otomatik)",
+        "parca_adi": "Otomatik Şanzıman Volantı",
+        "oem_kodu": "OEM-8841",
+        "orijinal_marka": "...",
+        "orijinal_fiyat": 1500,
+        "muadil_marka": "...",
+        "muadil_fiyat": 950,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Otomatik",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Enjektör",
+        "parca_adi": "Enjektör",
+        "oem_kodu": "OEM-8841",
+        "orijinal_marka": "...",
+        "orijinal_fiyat": 1500,
+        "muadil_marka": "...",
+        "muadil_fiyat": 950,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Motor Takozu",
+        "parca_adi": "Motor Takozu",
+        "oem_kodu": "OEM-8841",
+        "orijinal_marka": "...",
+        "orijinal_fiyat": 1500,
+        "muadil_marka": "...",
+        "muadil_fiyat": 950,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Şanzıman Takozu",
+        "parca_adi": "Şanzıman Takozu",
+        "oem_kodu": "OEM-8841",
+        "orijinal_marka": "...",
+        "orijinal_fiyat": 1500,
+        "muadil_marka": "...",
+        "muadil_fiyat": 950,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      }
+    ],
+    "kaynak_satir": "Renault Fluence 1.5 dCi (2009-2016) - VIN WMI: VF1, Kasa: L30",
+    "v2_kategoriler": true
   }
 ]
