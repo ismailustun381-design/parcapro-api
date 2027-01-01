@@ -783,5 +783,162 @@
     ],
     "kaynak_satir": "Renault Fluence 1.5 dCi (2009-2016) - VIN WMI: VF1, Kasa: L30",
     "v5_tam_veri": true
+  },
+  {
+    "id": "fiat-egea-1-3-multijet",
+    "marka": "Fiat",
+    "model": "Egea 1.3 Multijet",
+    "yil_baslangic": 2015,
+    "yil_bitis": 2025,
+    "vin_wmi": "ZFA",
+    "vin_kasa_kodu": "356",
+    "parcalar": [
+      {
+        "kategori": "Yağ",
+        "parca_adi": "5W-30 DPF Uyumlu Partiküllü Motor Yağı (5L)",
+        "oem_kodu": "5W-30 ACEA C3",
+        "orijinal_marka": "Selenia / Petronas",
+        "orijinal_fiyat": 1450,
+        "muadil_marka": "Motul / Liqui Moly",
+        "muadil_fiyat": 1150,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Yağ Filtresi",
+        "parca_adi": "Orijinal Tip Yağ Filtresi",
+        "oem_kodu": "6000626025E",
+        "orijinal_marka": "Opar Orijinal",
+        "orijinal_fiyat": 580,
+        "muadil_marka": "Mann Filter",
+        "muadil_fiyat": 350,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Hava Filtresi",
+        "parca_adi": "Motor Hava Filtresi",
+        "oem_kodu": "52069663E",
+        "orijinal_marka": "Opar Orijinal",
+        "orijinal_fiyat": 520,
+        "muadil_marka": "Mann / Filtron",
+        "muadil_fiyat": 300,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Fren Balatası",
+        "parca_adi": "Ön Fren Balata Takımı (4'lü)",
+        "oem_kodu": "Sorgulanacak",
+        "orijinal_marka": "Opar Orijinal",
+        "orijinal_fiyat": 1860,
+        "muadil_marka": "TRW / Ferodo",
+        "muadil_fiyat": 1270,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Fren Diski",
+        "parca_adi": "Ön Fren Diski Takımı (2 Adet)",
+        "oem_kodu": "52015291",
+        "orijinal_marka": "Opar Orijinal",
+        "orijinal_fiyat": 3750,
+        "muadil_marka": "Brembo / Bosch",
+        "muadil_fiyat": 2550,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Triger Seti",
+        "parca_adi": "Triger Kayış / Zincir Seti",
+        "oem_kodu": "55177460EY",
+        "orijinal_marka": "Opar Orijinal",
+        "orijinal_fiyat": 4530,
+        "muadil_marka": "INA / Gates",
+        "muadil_fiyat": 3080,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Devirdaim",
+        "parca_adi": "Devirdaim Su Pompası",
+        "oem_kodu": "Sorgulanacak",
+        "orijinal_marka": "Opar Orijinal",
+        "orijinal_fiyat": 1850,
+        "muadil_marka": "Graf / Valeo",
+        "muadil_fiyat": 1140,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Debriyaj Seti",
+        "parca_adi": "Debriyaj Baskı Balata Seti",
+        "oem_kodu": "55236438",
+        "orijinal_marka": "Opar Orijinal",
+        "orijinal_fiyat": 6700,
+        "muadil_marka": "LuK / Valeo",
+        "muadil_fiyat": 4340,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Manuel",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Volant (Otomatik)",
+        "parca_adi": "Otomatik Şanzıman Volantı",
+        "oem_kodu": "Sorgulanacak",
+        "orijinal_marka": "Opar Orijinal",
+        "orijinal_fiyat": 11650,
+        "muadil_marka": "LuK / Sachs",
+        "muadil_fiyat": 7890,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Otomatik",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Enjektör",
+        "parca_adi": "Enjektör (4 Adet / Takım)",
+        "oem_kodu": "55219886",
+        "orijinal_marka": "Opar Orijinal",
+        "orijinal_fiyat": 5350,
+        "muadil_marka": "Bosch / Delphi",
+        "muadil_fiyat": 3490,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Motor Takozu",
+        "parca_adi": "Sağ / Üst Motor Kulağı Takozu",
+        "oem_kodu": "Sorgulanacak",
+        "orijinal_marka": "Opar Orijinal",
+        "orijinal_fiyat": 2350,
+        "muadil_marka": "Hutchinson / Corteco",
+        "muadil_fiyat": 1390,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Şanzıman Takozu",
+        "parca_adi": "Alt / Sol Şanzıman Takozu",
+        "oem_kodu": "51983880",
+        "orijinal_marka": "Opar Orijinal",
+        "orijinal_fiyat": 2430,
+        "muadil_marka": "Lemförder / Swag",
+        "muadil_fiyat": 1650,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      }
+    ],
+    "kaynak_satir": "Fiat Egea 1.3 Multijet (2015-2025) - VIN WMI: ZFA, Kasa: 356",
+    "v5_tam_veri": true
   }
 ]
