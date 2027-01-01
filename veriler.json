@@ -1568,5 +1568,162 @@
     ],
     "kaynak_satir": "Fiat Fiorino 1.3 Multijet (2008-2024) - VIN WMI: ZFA, Kasa: 225",
     "v6_maks_oem": true
+  },
+  {
+    "id": "volkswagen-golf-7-1-6-tdi",
+    "marka": "Volkswagen",
+    "model": "Golf 7 1.6 TDI",
+    "yil_baslangic": 2013,
+    "yil_bitis": 2020,
+    "vin_wmi": "WVW",
+    "vin_kasa_kodu": "AU",
+    "parcalar": [
+      {
+        "kategori": "Yağ",
+        "parca_adi": "5W-30 DPF Uyumlu Partiküllü Motor Yağı (5L) (Castrol / Mobil 1)",
+        "oem_kodu": "5W-30 ACEA C3",
+        "orijinal_marka": "Castrol / Mobil 1",
+        "orijinal_fiyat": 1450,
+        "muadil_marka": "Motul / Liqui Moly",
+        "muadil_fiyat": 1150,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Yağ Filtresi",
+        "parca_adi": "Orijinal Tip Yağ Filtresi (VW Orijinal)",
+        "oem_kodu": "03N115562",
+        "orijinal_marka": "VW Orijinal",
+        "orijinal_fiyat": 630,
+        "muadil_marka": "Mann Filter",
+        "muadil_fiyat": 380,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Hava Filtresi",
+        "parca_adi": "Motor Hava Filtresi (VW Orijinal)",
+        "oem_kodu": "F026400287",
+        "orijinal_marka": "VW Orijinal",
+        "orijinal_fiyat": 770,
+        "muadil_marka": "Mann / Filtron",
+        "muadil_fiyat": 450,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Fren Balatası",
+        "parca_adi": "Ön Fren Balata Takımı (VW Orijinal)",
+        "oem_kodu": "20092014",
+        "orijinal_marka": "VW Orijinal",
+        "orijinal_fiyat": 1850,
+        "muadil_marka": "TRW / Ferodo",
+        "muadil_fiyat": 1100,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Fren Diski",
+        "parca_adi": "Ön Fren Diski Takımı (VW Orijinal)",
+        "oem_kodu": "Sorgulanacak",
+        "orijinal_marka": "VW Orijinal",
+        "orijinal_fiyat": 7160,
+        "muadil_marka": "Brembo / Bosch",
+        "muadil_fiyat": 4870,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Triger Seti",
+        "parca_adi": "Triger Kayış / Zincir Seti (VW Orijinal)",
+        "oem_kodu": "Sorgulanacak",
+        "orijinal_marka": "VW Orijinal",
+        "orijinal_fiyat": 4550,
+        "muadil_marka": "INA / Gates",
+        "muadil_fiyat": 2920,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Devirdaim",
+        "parca_adi": "Devirdaim Su Pompası (VW Orijinal)",
+        "oem_kodu": "04L121011E",
+        "orijinal_marka": "VW Orijinal",
+        "orijinal_fiyat": 23750,
+        "muadil_marka": "Graf / Valeo",
+        "muadil_fiyat": 16150,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Debriyaj Seti",
+        "parca_adi": "Debriyaj Baskı Balata Seti (VW Orijinal)",
+        "oem_kodu": "3000970069",
+        "orijinal_marka": "VW Orijinal",
+        "orijinal_fiyat": 6850,
+        "muadil_marka": "LuK / Valeo",
+        "muadil_fiyat": 4430,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Manuel",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Volant (Otomatik)",
+        "parca_adi": "Otomatik Şanzıman Volantı (VW Orijinal)",
+        "oem_kodu": "3021600288",
+        "orijinal_marka": "VW Orijinal",
+        "orijinal_fiyat": 11600,
+        "muadil_marka": "LuK / Sachs",
+        "muadil_fiyat": 7860,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Otomatik",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Enjektör",
+        "parca_adi": "Enjektör (VW Orijinal)",
+        "oem_kodu": "04L130277D",
+        "orijinal_marka": "VW Orijinal",
+        "orijinal_fiyat": 5150,
+        "muadil_marka": "Bosch / Delphi",
+        "muadil_fiyat": 3370,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Motor Takozu",
+        "parca_adi": "Sağ / Üst Motor Takozu (VW Orijinal)",
+        "oem_kodu": "Sorgulanacak",
+        "orijinal_marka": "VW Orijinal",
+        "orijinal_fiyat": 2350,
+        "muadil_marka": "Hutchinson / Corteco",
+        "muadil_fiyat": 1390,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      },
+      {
+        "kategori": "Şanzıman Takozu",
+        "parca_adi": "Alt / Sol Şanzıman Takozu (VW Orijinal)",
+        "oem_kodu": "5Q0199855N",
+        "orijinal_marka": "VW Orijinal",
+        "orijinal_fiyat": 4470,
+        "muadil_marka": "Lemförder / Swag",
+        "muadil_fiyat": 3040,
+        "kasa_uyumu": "Tümü",
+        "sanziman_uyumu": "Tümü",
+        "son_guncelleme": "2027-01-01"
+      }
+    ],
+    "kaynak_satir": "Volkswagen Golf 7 1.6 TDI (2013-2020) - VIN WMI: WVW, Kasa: AU",
+    "v6_maks_oem": true
   }
 ]
