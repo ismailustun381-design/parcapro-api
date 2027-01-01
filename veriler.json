@@ -20422,10 +20422,10 @@
         "orijinal_marka": "Castrol / Mobil 1",
         "orijinal_fiyat": 2600,
         "muadil_marka": "Motul / Liqui Moly",
-        "muadil_fiyat": 2950,
+        "muadil_fiyat": 1625,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Yağ Filtresi",
@@ -20437,7 +20437,7 @@
         "muadil_fiyat": 420,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Hava Filtresi",
@@ -20449,7 +20449,7 @@
         "muadil_fiyat": 520,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Fren Balatası",
@@ -20461,7 +20461,7 @@
         "muadil_fiyat": 1450,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Fren Diski",
@@ -20470,10 +20470,10 @@
         "orijinal_marka": "Hyundai Mobis",
         "orijinal_fiyat": 4600,
         "muadil_marka": "Brembo / Bosch",
-        "muadil_fiyat": 2900,
+        "muadil_fiyat": 1349,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Triger Seti",
@@ -20482,10 +20482,10 @@
         "orijinal_marka": "Hyundai Mobis",
         "orijinal_fiyat": 6200,
         "muadil_marka": "INA / Gates",
-        "muadil_fiyat": 3950,
+        "muadil_fiyat": 1582,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Devirdaim",
@@ -20497,19 +20497,19 @@
         "muadil_fiyat": 1650,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Debriyaj Seti",
         "parca_adi": "Debriyaj Baskı Balata Seti (Hyundai Mobis)",
         "oem_kodu": "3000950632",
         "orijinal_marka": "Hyundai Mobis",
-        "orijinal_fiyat": 9200,
+        "orijinal_fiyat": 13750,
         "muadil_marka": "LuK / Valeo",
         "muadil_fiyat": 5800,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Manuel",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Volant (Otomatik)",
@@ -20521,19 +20521,19 @@
         "muadil_fiyat": 10200,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Otomatik",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Enjektör",
         "parca_adi": "Enjektör (Hyundai Mobis)",
         "oem_kodu": "EBAY20122017",
         "orijinal_marka": "Hyundai Mobis",
-        "orijinal_fiyat": 7800,
+        "orijinal_fiyat": 9149,
         "muadil_marka": "Bosch / Delphi",
         "muadil_fiyat": 4900,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Motor Takozu",
@@ -20545,7 +20545,7 @@
         "muadil_fiyat": 1950,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       },
       {
         "kategori": "Şanzıman Takozu",
@@ -20557,7 +20557,7 @@
         "muadil_fiyat": 1450,
         "kasa_uyumu": "Tümü",
         "sanziman_uyumu": "Tümü",
-        "son_guncelleme": "2027-01-01"
+        "son_guncelleme": "2027-01-02"
       }
     ],
     "kaynak_satir": "Hyundai Accent Blue 1.6 CRDi (2011-2018) - VIN WMI: KMH, Kasa: RB",
@@ -20583,7 +20583,8 @@
       "P": 2023,
       "R": 2024,
       "S": 2025
-    }
+    },
+    "marka_bazli_piyasa_fiyat": true
   },
   {
     "id": "hyundai-accent-blue-1-6-crdi-mc",
